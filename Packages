@@ -7,7 +7,7 @@ Priority: required
 Installed-Size: 992
 Author: roothide
 Name: roothide core
-Filename: ./roothide_0.1.0-5_iphoneos-arm64e.deb
+Filename: ./01-roothide_0.1.0-5_iphoneos-arm64e.deb
 Size: 45202
 MD5sum: 968661e193dcfa694401958b7b2d5358
 SHA256: 9fc405e6fb1de6b2105bf5b5c481e9c18839f7dd92d64936922726ba4b52d6cf
@@ -21,7 +21,7 @@ Section: Libraries
 Priority: required
 Depends: roothide (>= 0.1.0-5)
 Installed-Size: 76
-Filename: ./libiosexec1_1.3.1-4_iphoneos-arm64e.deb
+Filename: ./02-libiosexec1_1.3.1-4_iphoneos-arm64e.deb
 Size: 9626
 MD5sum: d799398622ce61235df6d7e75fd8f9f2
 SHA256: 405deb8737430ece9f220d621f4fc210310bd393b55bc4f968b91daa66ae42d6
@@ -34,7 +34,7 @@ Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: System
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 208
-Filename: ./libintl8_0.22-1_iphoneos-arm64e.deb
+Filename: ./03-libintl8_0.22-1_iphoneos-arm64e.deb
 Size: 77980
 MD5sum: ca9ce554a2cdc900c05d768bd861b7ad
 SHA256: ffc705b3e1ec44bfd5a7ef4cc17d9e9cf4f6f3f81f37f1ec7362cb06f6020a85
@@ -48,7 +48,7 @@ Section: Libraries
 Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
 Installed-Size: 216
-Filename: ./libgpg-error0_1.48-1_iphoneos-arm64e.deb
+Filename: ./04-libgpg-error0_1.48-1_iphoneos-arm64e.deb
 Size: 73680
 MD5sum: 80cd297182a3059686e27a4a27fa46cf
 SHA256: 5c4b1d8a618ab62e11bdcfb58d5809c483b9b3f4289b4a6b8c6ada7b47bb9899
@@ -71,7 +71,7 @@ Conflicts: gcrypt (<<1:0), libgcrypt (<<1:0)
 Replaces: gcrypt, libgcrypt
 Provides: gcrypt (=1.10.3-2), libgcrypt (=1.10.3-2)
 Installed-Size: 824
-Filename: ./libgcrypt20_1.10.3-2_iphoneos-arm64e.deb
+Filename: ./05-libgcrypt20_1.10.3-2_iphoneos-arm64e.deb
 Size: 388878
 MD5sum: 07e1645cb19a6508a789f92af44d0e58
 SHA256: e5ba43296f5a06c0c2f0d4e16fdf6cde3630c085f26dad681421a182d0439d23
@@ -86,7 +86,7 @@ Priority: important
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Conflicts: lz4 (<< 1.9.4-1)
 Installed-Size: 184
-Filename: ./liblz4-1_1.9.4-1_iphoneos-arm64e.deb
+Filename: ./06-liblz4-1_1.9.4-1_iphoneos-arm64e.deb
 Size: 57614
 MD5sum: ae0f89b2cdf2ddd0127ede1c747e7b8d
 SHA256: 8eae9cfc66f8749d4bd8fcaf7901e22b6c18252a91b1d967548e703b9101feae
@@ -102,7 +102,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Conflicts: xz (<<1:0), lzma (<<3:0)
 Replaces: xz, lzma
 Installed-Size: 232
-Filename: ./liblzma5_5.4.4-1_iphoneos-arm64e.deb
+Filename: ./07-liblzma5_5.4.4-1_iphoneos-arm64e.deb
 Size: 104664
 MD5sum: 6310fd8c129bee91b1f2dd891be7cc59
 SHA256: 435d4e892fb8bf73e8ea83377abf324ad01cfa619a7e6d2111cebf198c6c5e9b
@@ -122,7 +122,7 @@ Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 80
-Filename: ./libxxhash0_0.8.2-1_iphoneos-arm64e.deb
+Filename: ./08-libxxhash0_0.8.2-1_iphoneos-arm64e.deb
 Size: 10134
 MD5sum: 908e02d040df323fa7c52eac6f5f3615
 SHA256: 5a454c6a443eeae9f3331e404fddff55667c2e20a2fb1f1c2e35a2f6ddc7b3e0
@@ -141,7 +141,7 @@ Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), liblz4-1, liblzma5 (>= 5.2.5)
 Installed-Size: 576
-Filename: ./libzstd1_1.5.5-1_iphoneos-arm64e.deb
+Filename: ./09-libzstd1_1.5.5-1_iphoneos-arm64e.deb
 Size: 192612
 MD5sum: 160eb209226159f1441e13568d05a063
 SHA256: a89d6d3d4dc3e37187a3696b1588209c8fede9dc3d733ec175a0fd50343ffe6c
@@ -162,7 +162,7 @@ Conflicts: apt7 (<<1:0), apt1.4 (<<1:0), apt1.8 (<<1:0), libapt-pkg5.0 (<<1:0), 
 Replaces: apt1.8, apt1.4, libapt, libapt-pkg5.0, apt-lib, apt-key, apt (<< 2.1.10-2)
 Provides: libapt-pkg (=2.9.4-3)
 Installed-Size: 2960
-Filename: ./libapt-pkg6.0_2.9.4-3_iphoneos-arm64e.deb
+Filename: ./10-libapt-pkg6.0_2.9.4-3_iphoneos-arm64e.deb
 Size: 869956
 MD5sum: 011a687bb5b1594266c273b207ed878e
 SHA256: c1cb53357fbbf3b1a9774a51305f6922bfe0594b64953ea804bae50ae287a1fe
@@ -179,7 +179,7 @@ Section: Libraries
 Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 520
-Filename: ./libgmp10_6.3.0-4_iphoneos-arm64e.deb
+Filename: ./11-libgmp10_6.3.0-4_iphoneos-arm64e.deb
 Size: 235504
 MD5sum: 17c70f7b0197f7395f54a6de959dedcd
 SHA256: bfd26d8978ccab2e251a15cde05922684bcf0968a5bed0bcfd822c23c810ac7a
@@ -199,7 +199,7 @@ Section: Libraries
 Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 1812
-Filename: ./libunistring5_1.2-1_iphoneos-arm64e.deb
+Filename: ./12-libunistring5_1.2-1_iphoneos-arm64e.deb
 Size: 546582
 MD5sum: 8f52366294109417a1b95df2e5db849e
 SHA256: ec5f881dae355bbec111c68c4c6c71ea335fdbe2649417fe47eba1a5a6b0009d
@@ -216,7 +216,7 @@ Conflicts: libidn2 (<< 2.3.7-2)
 Replaces: libidn2 (<< 2.3.7-2)
 Provides: libidn2 (= 2.3.7-2)
 Installed-Size: 444
-Filename: ./libidn2-0_2.3.7-2_iphoneos-arm64e.deb
+Filename: ./13-libidn2-0_2.3.7-2_iphoneos-arm64e.deb
 Size: 124384
 MD5sum: e02af09c54c06a13db584b5685352e18
 SHA256: 0325eeeb251982bee2b79fe8cbb7effa8e519abbe85a469d33a716dba1f059e4
@@ -230,7 +230,7 @@ Section: Libraries
 Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 336
-Filename: ./libnettle8_3.9.1-1_iphoneos-arm64e.deb
+Filename: ./14-libnettle8_3.9.1-1_iphoneos-arm64e.deb
 Size: 157072
 MD5sum: 4020f8a5dced4c8985a64a9e0e214e6a
 SHA256: 53100a4d8e98bc15a9923e4f0e4d99223beb5331c02c65389ee9eb31021a8252
@@ -244,7 +244,7 @@ Section: Libraries
 Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libgmp10, libnettle8 (= 3.9.1-1)
 Installed-Size: 340
-Filename: ./libhogweed6_3.9.1-1_iphoneos-arm64e.deb
+Filename: ./15-libhogweed6_3.9.1-1_iphoneos-arm64e.deb
 Size: 205046
 MD5sum: f3608d6b7e7338759c9a894d87991449
 SHA256: fddca15e470921a9a88caa7578cb760a6bab3286fed1fc7e616a3876790cc8a8
@@ -258,7 +258,7 @@ Section: Libraries
 Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 124
-Filename: ./libffi8_3.4.6-1_iphoneos-arm64e.deb
+Filename: ./16-libffi8_3.4.6-1_iphoneos-arm64e.deb
 Size: 8662
 MD5sum: 29820e2e56979b6ebc3bd76d45ee3e3c
 SHA256: 8bba6954bf82ef3205b515bc1982095ef952c1e0fb6031bf19d257186f118f29
@@ -275,7 +275,7 @@ Section: Utilities
 Priority: optional
 Depends: roothide (>= 0.1.0-5)
 Installed-Size: 200
-Filename: ./ca-certificates_20261026_all.deb
+Filename: ./17-ca-certificates_20261026_all.deb
 Size: 103888
 MD5sum: b60977019c88724ae6f768135aa06dc7
 SHA256: d9903c25029355febfd4eb691dd833befaff296b1dab6db02332baca6332faf4
@@ -294,7 +294,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8, libffi8, ca-
 Conflicts: p11-kit (<< 0.25.3)
 Replaces: p11-kit (<< 0.25.3)
 Installed-Size: 1112
-Filename: ./libp11-kit0_0.25.3_iphoneos-arm64e.deb
+Filename: ./18-libp11-kit0_0.25.3_iphoneos-arm64e.deb
 Size: 204676
 MD5sum: bf3fdf2db519a03fc7fb70962c609470
 SHA256: 8e6275500dfca98d116669c25c7133662aee40293971d53efe0fbc2ca4823388
@@ -319,7 +319,7 @@ Conflicts: libtasn1 (<< 1:0)
 Replaces: libtasn1 (<< 1:0)
 Provides: libtasn1 (= 4.19.0-1)
 Installed-Size: 132
-Filename: ./libtasn1-6_4.19.0-1_iphoneos-arm64e.deb
+Filename: ./19-libtasn1-6_4.19.0-1_iphoneos-arm64e.deb
 Size: 39598
 MD5sum: cb4a8d260fe97b54e15100c07aaaf3aa
 SHA256: 755c6e9766de59282d30df1c0e60967826975da4dbbca898c9c3fc62d6a92d4d
@@ -343,7 +343,7 @@ Section: Development
 Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 1016
-Filename: ./libbrotli1_1.1.0-2_iphoneos-arm64e.deb
+Filename: ./20-libbrotli1_1.1.0-2_iphoneos-arm64e.deb
 Size: 343944
 MD5sum: 3d570f57f125e31e3e90d23af560f28c
 SHA256: 92b33e7fb904eead7cbf59bce5064b2fae236bbc27f871642cd3584dd2a4c5d0
@@ -360,7 +360,7 @@ Conflicts: gnutls (<< 1:0)
 Replaces: gnutls (<< 1:0)
 Provides: gnutls (= 1:0)
 Installed-Size: 1900
-Filename: ./libgnutls30_3.8.5-1_iphoneos-arm64e.deb
+Filename: ./21-libgnutls30_3.8.5-1_iphoneos-arm64e.deb
 Size: 822230
 MD5sum: c44d15975e8b0d726ced2e35707d8ee2
 SHA256: 493530ec8e512787b66dc3df791091b81aac22256083a0fabf2ed55170d0be84
@@ -388,7 +388,7 @@ Section: Libraries
 Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libgpg-error0
 Installed-Size: 172
-Filename: ./libassuan0_2.5.7_iphoneos-arm64e.deb
+Filename: ./22-libassuan0_2.5.7_iphoneos-arm64e.deb
 Size: 46806
 MD5sum: 370c27ad65538c43f008a1a2256bafc2
 SHA256: 8bfbcbdad61aaa770a246a6de281c7cfcee91bb85930ea366bcaf5a8aca4c103
@@ -408,7 +408,7 @@ Conflicts: gnupth, npth (<< 1.7-1)
 Replaces: npth (<< 1.7-1)
 Provides: npth (= 1.7-1)
 Installed-Size: 84
-Filename: ./libnpth0_1.7-1_iphoneos-arm64e.deb
+Filename: ./23-libnpth0_1.7-1_iphoneos-arm64e.deb
 Size: 8172
 MD5sum: b5f575c3472ef941e16ffd1aa0557be2
 SHA256: b480625f0b2fd78a8560b011f61264c1d2ebf25b7a7f0102b28e2c562b3ee041
@@ -424,7 +424,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libassuan0, libgcrypt2
 Conflicts: gnupg2, gnupg (<< 2.4.5-1)
 Replaces: gnupg2
 Installed-Size: 636
-Filename: ./gpgv_2.4.5-1_iphoneos-arm64e.deb
+Filename: ./24-gpgv_2.4.5-1_iphoneos-arm64e.deb
 Size: 292878
 MD5sum: 766faf8a2ceea705638d0b7ff948cce9
 SHA256: 4c419c8e3c4c255ce4587ecda99389cc2808c2499ec481323875d343957ea90b
@@ -447,7 +447,7 @@ Depends: roothide (>= 0.1.0-5), libncursesw6 (= 6.4-2)
 Conflicts: ncurses (<< 6.4-2)
 Replaces: ncurses (<< 6.4-2)
 Installed-Size: 11784
-Filename: ./ncurses-term_6.4-2_all.deb
+Filename: ./25-ncurses-term_6.4-2_all.deb
 Size: 476536
 MD5sum: a12a2547956bb0a658c1807b1bd76e23
 SHA256: 7d0b59ae088a3fd90258fdd1b2a4312bf922fe68057071323ddd6311b311ca03
@@ -464,7 +464,7 @@ Conflicts: ncurses (<< 6.4-2)
 Replaces: ncurses (<< 6.4-2)
 Provides: ncurses (= 6.4-2)
 Installed-Size: 792
-Filename: ./libncursesw6_6.4-2_iphoneos-arm64e.deb
+Filename: ./26-libncursesw6_6.4-2_iphoneos-arm64e.deb
 Size: 366880
 MD5sum: 01b75aa01b818c94a568d46b6bc2d41e
 SHA256: c586989a2972f07bbab28d4526f908da47439d782b3bda81fbfd45a3268e71d2
@@ -481,7 +481,7 @@ Conflicts: pcre (<< 1:0), libpcre (<< 1:0)
 Replaces: pcre, libpcre
 Provides: pcre (= 1:0), libpcre (= 8.45-2)
 Installed-Size: 428
-Filename: ./libpcre1_8.45-2_iphoneos-arm64e.deb
+Filename: ./27-libpcre1_8.45-2_iphoneos-arm64e.deb
 Size: 152464
 MD5sum: 10bf62fa41f2a17cb53c3efa41dec79e
 SHA256: 5d4ba3dda860cae73bd5fdf04208d165f1b472ea35edbda663fbfc14c54dd43a
@@ -502,7 +502,7 @@ Section: Utilities
 Priority: required
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 324
-Filename: ./debianutils_5.19-1_iphoneos-arm64e.deb
+Filename: ./28-debianutils_5.19-1_iphoneos-arm64e.deb
 Size: 63826
 MD5sum: cfc33d5b6b9488884be0ee90688bb56b
 SHA256: 6e5260771f6625079e64a1157913d63a5f49479f9ac7adde6a0670eacb2dde01
@@ -523,7 +523,7 @@ Priority: required
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6, libpcre1, debianutils (>= 4.11.2)
 Pre-Depends: debianutils (>= 4.11.2)
 Installed-Size: 12192
-Filename: ./zsh_5.9-2_iphoneos-arm64e.deb
+Filename: ./29-zsh_5.9-2_iphoneos-arm64e.deb
 Size: 2214494
 MD5sum: ea7eb3afec1803a4a615bbaf11fff5b1
 SHA256: 1ff4cdf903505f89ac477c936cdfd12c05fe303b8e32303ea94f29f780dd1122
@@ -537,7 +537,7 @@ Section: Utilities
 Priority: important
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 556
-Filename: ./file-cmds_430.100.5-1_iphoneos-arm64e.deb
+Filename: ./30-file-cmds_430.100.5-1_iphoneos-arm64e.deb
 Size: 91018
 MD5sum: 86552322b615868cd3781cab0498aae7
 SHA256: bec4890e7b222fe89304135a18e7cb6125682b74d6add462f247fbd40cb1f333
@@ -551,7 +551,7 @@ Section: Libraries
 Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 268
-Filename: ./libcrypt2_4.4.36_iphoneos-arm64e.deb
+Filename: ./31-libcrypt2_4.4.36_iphoneos-arm64e.deb
 Size: 90368
 MD5sum: 43d24c11ed667e11c3940801cbda7871
 SHA256: c7f4c1c90c200124a9783006455214243e753360bc10d005b129d936a5744143
@@ -569,7 +569,7 @@ Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Administration
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libpam2, libcrypt2
 Installed-Size: 764
-Filename: ./libpam-modules_1000.0-1_iphoneos-arm64e.deb
+Filename: ./32-libpam-modules_1000.0-1_iphoneos-arm64e.deb
 Size: 40874
 MD5sum: 72a25103c83db87d37a3216006a29a24
 SHA256: 9725d74eac3dc0e03a67fe81f9497cbece9c7bc742cd6975897f7070418d5b6e
@@ -584,7 +584,7 @@ Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Administration
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libpam-modules
 Installed-Size: 104
-Filename: ./libpam2_20230627-1_iphoneos-arm64e.deb
+Filename: ./33-libpam2_20230627-1_iphoneos-arm64e.deb
 Size: 18014
 MD5sum: 6cd7d1c3f22900793835830ce68bef30
 SHA256: ff0e2d4726fcd581b7d4036b11347778d2602afc2682978c2b3d350454a76e4d
@@ -605,7 +605,7 @@ Priority: required
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), file-cmds, libcrypt2, libpam2
 Provides: login, passwd, reboot
 Installed-Size: 3204
-Filename: ./system-cmds_979.100.8_iphoneos-arm64e.deb
+Filename: ./34-system-cmds_979.100.8_iphoneos-arm64e.deb
 Size: 353618
 MD5sum: e3825118c60f18e41279847815b71243
 SHA256: c438c9b4a03698ad3a9bc000e3c78da072b065a1270a0672ce7d072b88afa73c
@@ -620,7 +620,7 @@ Priority: standard
 Depends: roothide (>= 0.1.0-5), zsh
 Pre-Depends: system-cmds (>=805.220.1)
 Installed-Size: 12
-Filename: ./profile.d_0-7_iphoneos-arm64e.deb
+Filename: ./35-profile.d_0-7_iphoneos-arm64e.deb
 Size: 1130
 MD5sum: a93ae2cca2a2f3f7139d4b6b3b81caad
 SHA256: 82c1e91ebf07318fca3e354221840f48d1dd0b80271dba08b67ea2ad81e58a27
@@ -634,7 +634,7 @@ Section: Libraries
 Priority: standard
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), ca-certificates
 Installed-Size: 4924
-Filename: ./libssl3_3.2.1-1_iphoneos-arm64e.deb
+Filename: ./36-libssl3_3.2.1-1_iphoneos-arm64e.deb
 Size: 2139236
 MD5sum: ec767eeb02678774c7754d36a194c01c
 SHA256: ce08448782a20a8121933d552edba1dc42848dfac547091bec318eba175ca70e
@@ -656,7 +656,7 @@ Conflicts: coreutils-bin (<<1:0), shell-cmds (<< 207.40.1), text-cmds (<< 1:0), 
 Replaces: netatalk (<= 2.0.3-6), coreutils-bin, shell-cmds (<< 207.40.1), text-cmds (<< 1:0), file-cmds (<< 272.250.1-1)
 Provides: md5sum, sha1sum, coreutils-bin (=9.5-1), dirname, kill, mktemp, su
 Installed-Size: 25188
-Filename: ./coreutils_9.5-1_iphoneos-arm64e.deb
+Filename: ./37-coreutils_9.5-1_iphoneos-arm64e.deb
 Size: 2944302
 MD5sum: 1ce6c3ac6ec3f4041bdce15b9c366650
 SHA256: 2b36862e4c967cf0d99250f3b759500d4e523a0f363a144909b21556d02119cb
@@ -682,7 +682,7 @@ Section: Development
 Priority: important
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
 Installed-Size: 1896
-Filename: ./diffutils_3.10_iphoneos-arm64e.deb
+Filename: ./38-diffutils_3.10_iphoneos-arm64e.deb
 Size: 345034
 MD5sum: 7040b306b258068b720e360fa24219aa
 SHA256: 21631c382998081ae779d60a3d980631d318d1411d3df6e0bca68b4c7b52da19
@@ -696,7 +696,7 @@ Section: Archiving
 Priority: required
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
 Installed-Size: 2804
-Filename: ./tar_1.35_iphoneos-arm64e.deb
+Filename: ./39-tar_1.35_iphoneos-arm64e.deb
 Size: 641744
 MD5sum: 36dc269011c49a4d367ca6e6f6453e6c
 SHA256: 63859971499425994469045162ddbe9b04b0e2f20f5b438af828376a7cb8a2cb
@@ -710,7 +710,7 @@ Section: Libraries
 Priority: standard
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 156
-Filename: ./libz-ng2_2.1.6-1_iphoneos-arm64e.deb
+Filename: ./40-libz-ng2_2.1.6-1_iphoneos-arm64e.deb
 Size: 52416
 MD5sum: fb87c37ad555439ef2703d6daaf88f92
 SHA256: b9c8507b6031a656ea9a8317849e6fc69e1fe9d1647d6897c3a8de64080c9e1d
@@ -726,7 +726,7 @@ Section: Libraries
 Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 100
-Filename: ./libmd0_1.1.0-1_iphoneos-arm64e.deb
+Filename: ./41-libmd0_1.1.0-1_iphoneos-arm64e.deb
 Size: 19884
 MD5sum: d3c35705aa896fe932e4e77ed5cd0758
 SHA256: e87bbeea57d7616f77510e51e33ce5b396f428daa23b0fc8c5284bf8e13e5ba6
@@ -744,7 +744,7 @@ Priority: required
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), sh, coreutils, diffutils, tar, liblzma5 (>= 5.2.5), libintl8, libz-ng2, libzstd1, libmd0
 Pre-Depends: tar (>= 1.23), libintl8 (>= 0.20)
 Installed-Size: 6276
-Filename: ./dpkg_1.22.6-1_iphoneos-arm64e.deb
+Filename: ./42-dpkg_1.22.6-1_iphoneos-arm64e.deb
 Size: 1249638
 MD5sum: 3a9a4b7236fe7de36566f68855ac897f
 SHA256: 449f528489411bef4db565fa98db51e6516546eebcacd06f816c7d0d59627b62
@@ -760,7 +760,7 @@ Depends: roothide (>= 0.1.0-5)
 Conflicts: procursus-keyring (<< 2020.05.09-1)
 Replaces: procursus-keyring (<< 2020.05.09-1)
 Installed-Size: 4
-Filename: ./chariz-keyring_2021.07.18_all.deb
+Filename: ./43-chariz-keyring_2021.07.18_all.deb
 Size: 3290
 MD5sum: 489cb52c88f65bf3ccc3d4ef5b0d7bf4
 SHA256: 2aafd20e36af8cbcebaf8bc3caa5387d0025bf27373c97691fda4144a032d859
@@ -774,7 +774,7 @@ Section: Keyrings
 Priority: optional
 Depends: roothide (>= 0.1.0-5)
 Installed-Size: 4
-Filename: ./havoc-keyring_2022.06.03_all.deb
+Filename: ./44-havoc-keyring_2022.06.03_all.deb
 Size: 1156
 MD5sum: 56b7dcde4ff0b7a6b59f1c5f7ebbbafe
 SHA256: 20a6a196f6fd6b1a3cba23a79fa12ebe897f951e88fb975e8d9c94739bb6d16f
@@ -788,7 +788,7 @@ Section: Keyrings
 Priority: required
 Depends: roothide (>= 0.1.0-5), chariz-keyring, havoc-keyring
 Installed-Size: 4
-Filename: ./procursus-keyring_2020.05.09-4_all.deb
+Filename: ./45-procursus-keyring_2020.05.09-4_all.deb
 Size: 1718
 MD5sum: c8be1a52a48ccf6da7b296e31581dfe2
 SHA256: ffb8054b666f1a4df1f644627617d9334058371e07f62c9e0d0d0c4b4076124d
@@ -806,7 +806,7 @@ Conflicts: apt7 (<<1:0), apt1.4 (<<1:0), apt1.8, libapt-pkg5.0 (<<1:0), libapt (
 Replaces: apt1.8, apt1.4, libapt, libapt-pkg5.0, apt-lib, apt-key
 Provides: apt1.8 (= 1:0), apt-lib (= 1:0), libapt (=1:0), apt-key (= 1:0)
 Installed-Size: 4976
-Filename: ./apt_2.9.4-3_iphoneos-arm64e.deb
+Filename: ./46-apt_2.9.4-3_iphoneos-arm64e.deb
 Size: 1273194
 MD5sum: 7abde6286047f64636ba1dbaf7415f54
 SHA256: c4658008762b5b50845f9c4105568bed10997de98f64c6abfbf55ad89304b7dc
@@ -826,7 +826,7 @@ Conflicts: pcre2 (<< 1:0), libpcre2 (<< 1:0)
 Replaces: pcre2, libpcre2
 Provides: pcre2 (= 1:0), libpcre2 (= 10.43-1)
 Installed-Size: 556
-Filename: ./libpcre2-8-0_10.43-1_iphoneos-arm64e.deb
+Filename: ./47-libpcre2-8-0_10.43-1_iphoneos-arm64e.deb
 Size: 196430
 MD5sum: be609f40c1670c771d34e63b9fd33116
 SHA256: ddfd335c3454cbfeb28cda7d9cba5b9839a060124b6dc422af3dc5328325700a
@@ -848,7 +848,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libpcre2-8-0
 Conflicts: text-cmds (<< 1:0)
 Replaces: text-cmds (<< 1:0)
 Installed-Size: 1132
-Filename: ./grep_3.11-1_iphoneos-arm64e.deb
+Filename: ./48-grep_3.11-1_iphoneos-arm64e.deb
 Size: 268830
 MD5sum: dee07e58b4a018b453ce3c3d2ff5e4c9
 SHA256: 61da29001504a19a2059a98b7381b87d8ad7d77a57d6ea70c0534c1f2e0fcde6
@@ -865,7 +865,7 @@ Conflicts: readline (<< 8.2.0-1)
 Replaces: readline (<< 8.2.0-1)
 Provides: readline (= 8.2.0-1)
 Installed-Size: 420
-Filename: ./libreadline8_8.2.0-1_iphoneos-arm64e.deb
+Filename: ./49-libreadline8_8.2.0-1_iphoneos-arm64e.deb
 Size: 132042
 MD5sum: 824b718dbe222b7bc82184e8c75ee89f
 SHA256: 05e20a4d4bd8bc99f6544cf1de7627f2c8e0847e4d0dc3900093a002484e9744
@@ -881,7 +881,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
 Conflicts: text-cmds (<< 1:0)
 Replaces: text-cmds (<< 1:0)
 Installed-Size: 260
-Filename: ./sed_4.9_iphoneos-arm64e.deb
+Filename: ./50-sed_4.9_iphoneos-arm64e.deb
 Size: 102768
 MD5sum: c3df164528204beccc3c5b8badcb630f
 SHA256: 698783700ce65b56acd29f969700f0eade5317715dccbabfba24e4f4c26d075c
@@ -895,7 +895,7 @@ Section: Libraries
 Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6 (>= 6.0)
 Installed-Size: 216
-Filename: ./libedit0_3.1-20230828.1_iphoneos-arm64e.deb
+Filename: ./51-libedit0_3.1-20230828.1_iphoneos-arm64e.deb
 Size: 71088
 MD5sum: dc647539a20e45b8fbcdd5f7b548a99d
 SHA256: e2042a9fee14bc88cfc414d69357d500732d8668cfb1d675e5f69f01a82f9cd2
@@ -915,7 +915,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), debianutils (>= 4.11.2
 Pre-Depends: debianutils (>= 4.11.2)
 Provides: sh
 Installed-Size: 180
-Filename: ./dash_0.5.12_iphoneos-arm64e.deb
+Filename: ./52-dash_0.5.12_iphoneos-arm64e.deb
 Size: 74716
 MD5sum: 539d1d5979c424221d4d286d653de0a2
 SHA256: 2037ac5236b4c455ad2c6301646d5122874db45fede027aaa761f468a48195dc
@@ -936,7 +936,7 @@ Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), grep, libncursesw6, libreadline8 (>= 8.2), sed, debianutils (>= 4.11.2)
 Pre-Depends: dash (>= 0.5.11.3-1), libreadline8 (>= 8.2), profile.d (>= 0-5), debianutils (>= 4.11.2)
 Installed-Size: 3848
-Filename: ./bash_5.2.21_iphoneos-arm64e.deb
+Filename: ./53-bash_5.2.21_iphoneos-arm64e.deb
 Size: 579048
 MD5sum: 5182babd17095c168fc2d9f9a40caf2d
 SHA256: 4f36b38be557fa645b366b4f76766adeb372ef23753a34665522ee349c5ceda4
@@ -950,7 +950,7 @@ Section: Development
 Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 180
-Filename: ./libc-ares2_1.31.0-1_iphoneos-arm64e.deb
+Filename: ./54-libc-ares2_1.31.0-1_iphoneos-arm64e.deb
 Size: 58780
 MD5sum: 26392f995f482f281e59d2b8701f26c9
 SHA256: 328c5bc19fbbf357d076c86ecead73dad438f467b42d78f5c184c7ebb04bbbcc
@@ -964,7 +964,7 @@ Section: Libraries
 Priority: standard
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 196
-Filename: ./libnghttp2-14_1.61.0-1_iphoneos-arm64e.deb
+Filename: ./55-libnghttp2-14_1.61.0-1_iphoneos-arm64e.deb
 Size: 59304
 MD5sum: 9258d24f703fd85ee8bf3924fa7f15ef
 SHA256: 63b4cc4bba2900e0e7cd08133b6e676c9de2e646e55e07598013e0b846b14e06
@@ -983,7 +983,7 @@ Section: Libraries
 Priority: standard
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libgnutls30, libhogweed6, libnettle8, libgmp10
 Installed-Size: 200
-Filename: ./librtmp1_2.4+20151223.gitfa8646d.1-3_iphoneos-arm64e.deb
+Filename: ./56-librtmp1_2.4+20151223.gitfa8646d.1-3_iphoneos-arm64e.deb
 Size: 60948
 MD5sum: 6e9ea9ee052d449725ed62f0ee3ed627
 SHA256: 81720624d81b7b30b5553c0c9d343364cb32956d78c5a179d07ccecb9b89a728
@@ -1006,7 +1006,7 @@ Conflicts: libssh2 (<< 1.11.0-2)
 Replaces: libssh2 (<< 1.11.0-2)
 Provides: libssh2 (= 1.11.0-2)
 Installed-Size: 348
-Filename: ./libssh2-1_1.11.0-2_iphoneos-arm64e.deb
+Filename: ./57-libssh2-1_1.11.0-2_iphoneos-arm64e.deb
 Size: 179088
 MD5sum: 36094338074daa0757f9df7c3d35fa66
 SHA256: abc574be76310f1b4ab642ec4153b61953edff8158f7b829c0bd9c625919f1ca
@@ -1022,7 +1022,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libcurl4 (= 8.7.1-1), 
 Conflicts: curl (<< 8.7.1-1)
 Replaces: curl (<< 8.7.1-1)
 Installed-Size: 608
-Filename: ./libcurl4_8.7.1-1_iphoneos-arm64e.deb
+Filename: ./58-libcurl4_8.7.1-1_iphoneos-arm64e.deb
 Size: 244878
 MD5sum: 50a835f05d4c89ea1ca9a6d2e9e548e4
 SHA256: 9be3253e30ce25f78bf8d90619f2a58e80e65dc30a3c137aa6db2b231ba3ef74
@@ -1043,7 +1043,7 @@ Section: Networking
 Priority: standard
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libcurl4 (= 8.7.1-1), libc-ares2, libnghttp2-14, libidn2-0, librtmp1, libgmp10, libgnutls30, libhogweed6, libnettle8, libssh2-1, libssl3, libzstd1, libbrotli1
 Installed-Size: 348
-Filename: ./curl_8.7.1-1_iphoneos-arm64e.deb
+Filename: ./59-curl_8.7.1-1_iphoneos-arm64e.deb
 Size: 196694
 MD5sum: 1393cc78af1567a11e599f367ab81126
 SHA256: 1a2d8e67aa0abc520f0b8d66e11df31e69f133cc9a907d90e88409bff8b89837
@@ -1062,7 +1062,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 1984
 Author: Carter Li <https://github.com/fastfetch-cli/fastfetch>
 Name: fastfetch
-Filename: ./fastfetch_2.70.0-1_iphoneos-arm64e.deb
+Filename: ./60-fastfetch_2.70.0-1_iphoneos-arm64e.deb
 Size: 557416
 MD5sum: 355cb07aced625ced18b67b9c9941a23
 SHA256: 53a135eb9cbfcbebb87d507895d7d48782429a7857d5ff0054d95f3246430d03
@@ -1080,7 +1080,7 @@ Section: Libraries
 Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
 Installed-Size: 296
-Filename: ./libxo0_1.4.0-3_iphoneos-arm64e.deb
+Filename: ./61-libxo0_1.4.0-3_iphoneos-arm64e.deb
 Size: 46642
 MD5sum: 79ead526d66e8d76eb4404381e0899f5
 SHA256: a1356e19fb2d63d56d630452d16f48d9c66b10b92f34421aeb3cd0ed3580e08e
@@ -1096,7 +1096,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libpam2, libxo0
 Conflicts: coreutils (<< 8.32-9)
 Provides: killall, which
 Installed-Size: 1260
-Filename: ./shell-cmds_309-2_iphoneos-arm64e.deb
+Filename: ./62-shell-cmds_309-2_iphoneos-arm64e.deb
 Size: 94400
 MD5sum: fcb5c3928d9781dce47863f968187c50
 SHA256: 3121d9e25be6a3a94f6da4660f76cdcbcc8f1e266da503f4249a822b5699bed2
@@ -1112,7 +1112,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), sh, sed, shell-cmds, l
 Conflicts: shell-cmds (<< 207.40.1)
 Replaces: shell-cmds (<< 207.40.1)
 Installed-Size: 1872
-Filename: ./findutils_4.9.0-1_iphoneos-arm64e.deb
+Filename: ./63-findutils_4.9.0-1_iphoneos-arm64e.deb
 Size: 420240
 MD5sum: e3631c2e7bdee8954b0fcd7a23ddfe6d
 SHA256: e623667dd5a6d8ca1d78574930ea4d6a0a7e9d8663c990b00968ed79c652b00e
@@ -1126,7 +1126,7 @@ Section: Libraries
 Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libgmp10
 Installed-Size: 480
-Filename: ./libmpfr6_4.1.0-1_iphoneos-arm64e.deb
+Filename: ./64-libmpfr6_4.1.0-1_iphoneos-arm64e.deb
 Size: 203096
 MD5sum: 7a2a3ad79ee8c19a7827eeb30be52414
 SHA256: fba484d7c06b890e6a8e9e610cb5d0602eca3b1b7b63a62849740b9513e737cf
@@ -1146,7 +1146,7 @@ Priority: important
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8, libreadline8, libmpfr6, libgmp10
 Provides: awk
 Installed-Size: 3752
-Filename: ./gawk_5.3.0-1_iphoneos-arm64e.deb
+Filename: ./65-gawk_5.3.0-1_iphoneos-arm64e.deb
 Size: 651594
 MD5sum: 69f7806acb8f2d3eaa80a498ebd94532
 SHA256: 0c22078380d050d5f5ab55778e98e6303ac513df8ed7643ef96dc7a06aeb5d11
@@ -1170,7 +1170,7 @@ Section: Data_Storage
 Priority: optional
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libcurl4, libssl3, libintl8, libpcre2-8-0, libidn2-0, firmware (>= 14.0) | libexpat1, pager
 Installed-Size: 32560
-Filename: ./git_2.39.1_iphoneos-arm64e.deb
+Filename: ./66-git_2.39.1_iphoneos-arm64e.deb
 Size: 5748192
 MD5sum: ca0796e51ad6f83025c41f766c42c1ce
 SHA256: 232e64a52de1f4792c39d75cc6ea3045f25dccbf66c6e7a37feaf1fa4c49c967
@@ -1192,7 +1192,7 @@ Section: Archiving
 Priority: standard
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 384
-Filename: ./gzip_1.13_iphoneos-arm64e.deb
+Filename: ./67-gzip_1.13_iphoneos-arm64e.deb
 Size: 104312
 MD5sum: bfcf24932365cdb6af8db6f0751f59dd
 SHA256: 3c54f686064e5a2311ebaf9cf1b23c4b2713e682c9daea25eb1f80dceed17a9a
@@ -1210,7 +1210,7 @@ Section: Administration
 Priority: important
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6 (>= 6.0)
 Installed-Size: 300
-Filename: ./htop_3.3.0_iphoneos-arm64e.deb
+Filename: ./68-htop_3.3.0_iphoneos-arm64e.deb
 Size: 104500
 MD5sum: 57afb4f5dc8a119d17ce2df1772594ee
 SHA256: e53ac276e3609c7d9f3670964b027d73e30fa44cc7cc42029fc947ca63ee607d
@@ -1227,7 +1227,7 @@ Section: System
 Priority: required
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 152
-Filename: ./launchctl_1:1.2.0-1_iphoneos-arm64e.deb
+Filename: ./69-launchctl_1.1.2.0-1_iphoneos-arm64e.deb
 Size: 49372
 MD5sum: 739d0cfdbdb6a447a48c729a62a14d26
 SHA256: ed6dfa2669becaf62c7efbf3237f7b07baaef60aa360ed3bb36fe01747d9a82b
@@ -1243,7 +1243,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6, libpcre2
 Replaces: system-cmds (<= 433.4-11)
 Provides: more, pager
 Installed-Size: 484
-Filename: ./less_643_iphoneos-arm64e.deb
+Filename: ./70-less_643_iphoneos-arm64e.deb
 Size: 145178
 MD5sum: 05a7e1c6c36d7c8189c8a416198f4d07
 SHA256: 6c3aae900ca77a40333edf8b268efad64d79fa37c1afe11068f154b8bd8bc674
@@ -1259,7 +1259,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), liblzma5 (>= 5.2.5)
 Conflicts: file (<< 5.45-1)
 Replaces: file (<< 5.45-1)
 Installed-Size: 8512
-Filename: ./libmagic1_5.45-1_iphoneos-arm64e.deb
+Filename: ./71-libmagic1_5.45-1_iphoneos-arm64e.deb
 Size: 366906
 MD5sum: de1c0a677abad5e3a0fc2ce603de6783
 SHA256: d949644468dcfe30587fdd8113b905adf20dc69c8fa1f3969858f4683cc59a3d
@@ -1274,7 +1274,7 @@ Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 256
-Filename: ./libsodium23_1.0.18-1_iphoneos-arm64e.deb
+Filename: ./72-libsodium23_1.0.18-1_iphoneos-arm64e.deb
 Size: 97820
 MD5sum: b1bb104844d4c088d3638df68e701912
 SHA256: 283578963a252d070ffff5605aab16cb5e8cdde2732d2afea489c1a8d4e80bfe
@@ -1296,7 +1296,7 @@ Section: Text_Editors
 Priority: standard
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libmagic1, libncursesw6, libintl8
 Installed-Size: 2780
-Filename: ./nano_7.2_iphoneos-arm64e.deb
+Filename: ./73-nano_7.2_iphoneos-arm64e.deb
 Size: 638242
 MD5sum: eafb7a6bc3e5df64ba8932fb929136a2
 SHA256: a84fe034b9c58d8b767107fa1ccf391ceff8a649a046ff6e84b3d57aed609a6d
@@ -1330,7 +1330,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6 (= 6.4-2)
 Conflicts: ncurses (<< 6.4-2)
 Replaces: ncurses (<< 6.4-2)
 Installed-Size: 852
-Filename: ./ncurses-bin_6.4-2_iphoneos-arm64e.deb
+Filename: ./74-ncurses-bin_6.4-2_iphoneos-arm64e.deb
 Size: 358858
 MD5sum: f43b95e59caaf5832dccfb843d5f69d7
 SHA256: c3ee2f846dcc425fb5beef574df4a98c7c90ca479decb5ab1d0ff4047b7fdca2
@@ -1346,7 +1346,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libssl3, libcrypt2, li
 Conflicts: openssh (<< 1:0)
 Replaces: openssh (<< 1:0)
 Installed-Size: 4336
-Filename: ./openssh-client_9.7p1-1_iphoneos-arm64e.deb
+Filename: ./75-openssh-client_9.7p1-1_iphoneos-arm64e.deb
 Size: 740628
 MD5sum: 88957c23adc1f2ca6f8317e617c6f96f
 SHA256: 96ced9a65f6be7e30fe9e5f03207b1151202c8a3af1c3722c6c0dc673a448307
@@ -1362,7 +1362,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libssl3, openssh-clien
 Conflicts: openssh (<< 1:0)
 Replaces: openssh (<< 1:0)
 Installed-Size: 192
-Filename: ./openssh-sftp-server_9.7p1-1_iphoneos-arm64e.deb
+Filename: ./76-openssh-sftp-server_9.7p1-1_iphoneos-arm64e.deb
 Size: 59076
 MD5sum: 2ef6e8ca2aca6f6aa4e11fefaf409578
 SHA256: 72f4e6b54e7af509e09ff112fa0d091cae623fc6c5899668b35fb190d1257307
@@ -1378,7 +1378,7 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libssl3, openssh-clien
 Conflicts: com.midnightchips.localhostssh, openssh (<< 1:0)
 Replaces: openssh (<< 1:0)
 Installed-Size: 1508
-Filename: ./openssh-server_9.7p1-1_iphoneos-arm64e.deb
+Filename: ./77-openssh-server_9.7p1-1_iphoneos-arm64e.deb
 Size: 369692
 MD5sum: 4f4bd879fe75a21161e84211f0dadbe3
 SHA256: 5d9224c69c0dc3fd02a27a499ca625731046f9c7892a8dcc06e0fc6bf177ba63
@@ -1392,7 +1392,7 @@ Section: Administration
 Priority: required
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8, libpam2
 Installed-Size: 5888
-Filename: ./sudo_1.9.15p5-2_iphoneos-arm64e.deb
+Filename: ./78-sudo_1.9.15p5-2_iphoneos-arm64e.deb
 Size: 1225008
 MD5sum: b95ce46ef5b368678249ecbe52d2a002
 SHA256: 78714f7028dab4eb93ceaa92ab9d34a12bc3105d7e969f65c28f4041799c8f5c
@@ -1406,7 +1406,7 @@ Section: Utilities
 Priority: required
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 820
-Filename: ./uikittools_2.1.8_iphoneos-arm64e.deb
+Filename: ./79-uikittools_2.1.8_iphoneos-arm64e.deb
 Size: 77460
 MD5sum: 80f796827805620f058c0a8179ccf94f
 SHA256: 56dee09beb484dde00fdebf2f7b22dacfc24ec33c89f6944312e1151d0dc0753
@@ -1421,7 +1421,7 @@ Priority: standard
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
 Conflicts: vim (<< 8.2.0650)
 Installed-Size: 120
-Filename: ./xxd_9.0.1000_iphoneos-arm64e.deb
+Filename: ./80-xxd_9.0.1000_iphoneos-arm64e.deb
 Size: 35670
 MD5sum: 7c769a1a95d67aa8df629432585937ae
 SHA256: e9a338d73c7eefe0bbdc6fb99a94687764bedf2f5ef8cee97dca3880fa52da39
@@ -1436,7 +1436,7 @@ Section: Text_Editors
 Priority: standard
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6, xxd, libintl8, libsodium23
 Installed-Size: 42660
-Filename: ./vim_9.0.1000_iphoneos-arm64e.deb
+Filename: ./81-vim_9.0.1000_iphoneos-arm64e.deb
 Size: 8564112
 MD5sum: 2ef11bae7629f90421d9e614d4d58506
 SHA256: 8ac23ca6022d1eea44e866a2bce2ce73d76db8c4d55d0a76ac27c2f7cda2246a
@@ -1453,7 +1453,7 @@ Section: Networking
 Priority: important
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libssl3, libpcre2-8-0, libintl8, libunistring5, libidn2-0
 Installed-Size: 604
-Filename: ./wget_1.24.5_iphoneos-arm64e.deb
+Filename: ./82-wget_1.24.5_iphoneos-arm64e.deb
 Size: 279004
 MD5sum: 0eddbec1a7b563384e5cc4e4f19281df
 SHA256: e87f3496c5f620b5ca481f7ee98f2f06bf8ac6a27b3df756f674a84cc5b0cfef
@@ -1475,7 +1475,7 @@ Conflicts: xz (<<1:0), lzma (<<3:0)
 Replaces: xz, lzma
 Provides: xz (=1:0), lzma (=3:0)
 Installed-Size: 1024
-Filename: ./xz-utils_5.4.4-1_iphoneos-arm64e.deb
+Filename: ./83-xz-utils_5.4.4-1_iphoneos-arm64e.deb
 Size: 192118
 MD5sum: e2cfdd532b5ecd2294507831bbc5987a
 SHA256: e895a4b2a48c599ba897b0767df5623d361b8e0c19bb655e78af5934e3546630
@@ -1511,6 +1511,22 @@ Size: 1295724
 MD5sum: 00c80a80e6ea4e2d284455d149dac3b8
 SHA256: c7e8a63295581047598f11dca5af88045b73838632fd79daf4ef78c4889c762a
 Description: On-device iOS control CLI
+
+Package: com.robloxdew.bootstrap
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: robloxdew <robloxdew@users.noreply.github.com>
+Section: System
+Priority: optional
+Depends: apt, dpkg, bash, zsh, dash, sudo, coreutils, debianutils, shell-cmds, system-cmds, file-cmds, diffutils, findutils, grep, sed, gawk, less, tar, gzip, xz-utils, ncurses-bin, ncurses-term, profile.d, ca-certificates, openssh-server, curl, wget, nano, vim, htop, git, fastfetch, uikittools, launchctl
+Author: robloxdew
+Name: 基础命令行环境
+Filename: ./com.robloxdew.bootstrap_1.0.0_iphoneos-arm64e.deb
+Size: 926
+MD5sum: 618e7125c39fc2712f8adc70276ce449
+SHA256: 1be0723bca619f3ce3b50c59bcaa246f417736c7dc9682068c8991370e8c1490
+Description: 一键装好 apt/dpkg/sudo 与常用命令行工具（Stripe 镜像）
+ 本包不含文件，只做依赖聚合。
 
 Package: wiki.qaq.fastfetch
 Version: 2.74.0
@@ -1666,24 +1682,3 @@ Description: Crash reporter and symbolicator for roothide bootstraps
  Read every crash, hang and memory report on the device, symbolicated against
  system frameworks and your own dSYMs, then bundle related reports into one
  file to share.
-
-Package: com.robloxdew.bootstrap
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: robloxdew <robloxdew@users.noreply.github.com>
-Section: System
-Priority: optional
-Depends: apt, dpkg, bash, zsh, dash, sudo, coreutils, debianutils, shell-cmds, system-cmds, file-cmds, diffutils, findutils, grep, sed, gawk, less, tar, gzip, xz-utils, ncurses-bin, ncurses-term, profile.d, ca-certificates, openssh-server, curl, wget, nano, vim, htop, git, fastfetch, uikittools, launchctl
-Author: robloxdew
-Name: 基础命令行环境（Stripe 源镜像）
-Filename: ./com.robloxdew.bootstrap_1.0.0_iphoneos-arm64e.deb
-Size: 1326
-MD5sum: fb7bceca0f322215b3213676d2063ac6
-SHA256: 0d29a43f7851d6c11f7587dfdcf26448858eaa2dfe2beba782f0fcba540cbe1f
-Description: 一键装好 apt/dpkg/bash/zsh/sudo 和常用命令行工具（Stripe 镜像源）
- 本包不含文件，只做依赖聚合：apt 2.9.4、dpkg 1.22.6、sudo 1.9.15p5、
- bash/zsh/dash、coreutils、openssh-server、curl/wget、git、vim/nano、
- htop、fastfetch、uikittools、launchctl 等。
- .
- 所有包均来自 OwnGoal Stripe 源，改写为国内可加速的 CDN 镜像，
- 与官方 stripe.owngoal.dev 内容一致（同版本、同 arm64e 架构）。

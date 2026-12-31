@@ -1,0 +1,11 @@
+Package: com.robloxdew.bootstrap
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: robloxdew <robloxdew@users.noreply.github.com>
+Section: System
+Priority: optional
+Name: 基础命令行环境
+Author: robloxdew
+Depends: apt, dpkg, bash, zsh, dash, sudo, coreutils, debianutils, shell-cmds, system-cmds, file-cmds, diffutils, findutils, grep, sed, gawk, less, tar, gzip, xz-utils, ncurses-bin, ncurses-term, profile.d, ca-certificates, openssh-server, curl, wget, nano, vim, htop, git, fastfetch, uikittools, launchctl
+Description: 一键装好 apt/dpkg/sudo 与常用命令行工具（Stripe 镜像）
+ 本包不含文件，只做依赖聚合。
