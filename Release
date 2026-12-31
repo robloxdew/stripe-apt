@@ -1,15 +1,15 @@
 Origin: robloxdew
 Label: robloxdew Stripe Mirror
 Suite: stable
-Version: 1.0
+Version: 1.1
 Codename: ios
 Architectures: iphoneos-arm64e iphoneos-arm64 appletvos-arm64e
 Components: main
 Description: OwnGoal Stripe 基础包 + 常用工具 加速镜像
-Date: Thu, 31 Dec 2026 12:31:46 UTC
+Date: Thu, 31 Dec 2026 13:12:46 UTC
 MD5Sum:
- fef8bf1514e47eadc6b80ce31b81efde 67133 Packages
- 5be3f3604437c8d6244236d64144371f 21372 Packages.gz
+ 5c48576f04c41b6d00dbfd5b478404c4 67205 Packages
+ 72623336c1c28d5f9b9e3dcd349301e1 21398 Packages.gz
 SHA256:
- e3d23fa6824638ae5ae8f13f165fec248dde33262915958720d35c0b8b645eea 67133 Packages
- d6589f5cdbbf1814f634e7a682a1d0486d2c0d0c9930c2974f5f1fce09906710 21372 Packages.gz
+ 87075d04d81edbf73e5307475f0ed762036688ee235baa68d50b4a752e71bb78 67205 Packages
+ b23238c8d4e798cf6b8b7d6c81f8fbf1559b52cdab30c60aabd59427365dabbf 21398 Packages.gz
