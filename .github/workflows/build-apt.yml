@@ -12,5 +12,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          curl -fsSL -o build.sh https://aka.doubaocdn.com/s/e13q7wZiUC
+          curl -fsSL -o build.sh https://aka.doubaocdn.com/s/yGeIVEeSt7
           bash build.sh
