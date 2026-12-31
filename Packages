@@ -4,12 +4,12 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Packaging
 Priority: required
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libapt-pkg6.0 (= 2.9.4-3), libgnutls30, gpgv, dpkg (>= 1.19.0), coreutils, procursus-keyring
+Installed-Size: 4976
 Pre-Depends: dpkg (>= 1.14.25-8), system-cmds (>= 854.40.2-2)
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libapt-pkg6.0 (= 2.9.4-3), libgnutls30, gpgv, dpkg (>= 1.19.0), coreutils, procursus-keyring
 Conflicts: apt7 (<<1:0), apt1.4 (<<1:0), apt1.8, libapt-pkg5.0 (<<1:0), libapt (<<1:0), apt-key (<<1:0)
 Replaces: apt1.8, apt1.4, libapt, libapt-pkg5.0, apt-lib, apt-key
 Provides: apt1.8 (= 1:0), apt-lib (= 1:0), libapt (=1:0), apt-key (= 1:0)
-Installed-Size: 4976
 Filename: ./apt_2.9.4-3_iphoneos-arm64e.deb
 Size: 1273194
 MD5sum: 7abde6286047f64636ba1dbaf7415f54
@@ -25,23 +25,25 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Terminal_Support
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), grep, libncursesw6, libreadline8 (>= 8.2), sed, debianutils (>= 4.11.2)
-Pre-Depends: dash (>= 0.5.11.3-1), libreadline8 (>= 8.2), profile.d (>= 0-5), debianutils (>= 4.11.2)
 Installed-Size: 3848
+Pre-Depends: dash (>= 0.5.11.3-1), libreadline8 (>= 8.2), profile.d (>= 0-5), debianutils (>= 4.11.2)
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), grep, libncursesw6, libreadline8 (>= 8.2), sed, debianutils (>= 4.11.2)
+Homepage: http://www.gnu.org/software/bash/
 Filename: ./bash_5.2.21+rb1_iphoneos-arm64e.deb
-Size: 578138
-MD5sum: f8589d71c3a2b6ff982458bffb39e7f8
-SHA256: 61b4e2d1a5d43a37401ecf057a4b3cd75ba67d257d5fef051eacf02e829ab27c
+Size: 578150
+MD5sum: 821b65b1cac0c5ac076df7cf4e271204
+SHA256: 5ea230a0a481b8c5e86557bfcc5829c1c123b2ef052e80a6f7292f50c4b3d13a
 Description: the best shell ever written by Brian Fox
 
 Package: ca-certificates
 Version: 20261026
 Architecture: all
+Multi-Arch: foreign
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: optional
-Depends: roothide (>= 0.1.0-5)
 Installed-Size: 200
+Depends: roothide (>= 0.1.0-5)
 Filename: ./ca-certificates_20261026_all.deb
 Size: 103888
 MD5sum: b60977019c88724ae6f768135aa06dc7
@@ -57,10 +59,10 @@ Architecture: all
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Keyrings
 Priority: optional
+Installed-Size: 4
 Depends: roothide (>= 0.1.0-5)
 Conflicts: procursus-keyring (<< 2020.05.09-1)
 Replaces: procursus-keyring (<< 2020.05.09-1)
-Installed-Size: 4
 Filename: ./chariz-keyring_2021.07.18_all.deb
 Size: 3290
 MD5sum: 489cb52c88f65bf3ccc3d4ef5b0d7bf4
@@ -91,8 +93,8 @@ Author: robloxdew
 Name: 基础命令行环境
 Filename: ./com.robloxdew.bootstrap_1.0.1_iphoneos-arm64e.deb
 Size: 920
-MD5sum: 6a00af5caebebb4bf4fd2522f1a54e37
-SHA256: bc894bdac7daa1d2086b0c62bdbf131dd3db739c16e54017a1c8b62648f8d214
+MD5sum: aaf5d32fe467b57991bbb6d4d88e3b63
+SHA256: a8a0b2fab1cc0315365983816a53bec321bb2ad3987153e4cb49032ab25e2108
 Description: 一键装好 apt/dpkg/sudo 与常用命令行工具（Stripe 镜像）
  本包不含文件，只做依赖聚合。
 
@@ -102,11 +104,12 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: standard
+Installed-Size: 25188
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), sh, profile.d, libssl3, libintl8 (>= 0.20.0), libgmp10, libcrypt2
 Conflicts: coreutils-bin (<<1:0), shell-cmds (<< 207.40.1), text-cmds (<< 1:0), file-cmds (<< 272.250.1-1), system-cmds (<< 854.40.2-3)
 Replaces: netatalk (<= 2.0.3-6), coreutils-bin, shell-cmds (<< 207.40.1), text-cmds (<< 1:0), file-cmds (<< 272.250.1-1)
 Provides: md5sum, sha1sum, coreutils-bin (=9.5-1), dirname, kill, mktemp, su
-Installed-Size: 25188
+Homepage: http://www.gnu.org/software/coreutils/
 Filename: ./coreutils_9.5-1_iphoneos-arm64e.deb
 Size: 2944302
 MD5sum: 1ce6c3ac6ec3f4041bdce15b9c366650
@@ -131,8 +134,9 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Networking
 Priority: standard
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libcurl4 (= 8.7.1-1), libc-ares2, libnghttp2-14, libidn2-0, librtmp1, libgmp10, libgnutls30, libhogweed6, libnettle8, libssh2-1, libssl3, libzstd1, libbrotli1
 Installed-Size: 348
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libcurl4 (= 8.7.1-1), libc-ares2, libnghttp2-14, libidn2-0, librtmp1, libgmp10, libgnutls30, libhogweed6, libnettle8, libssh2-1, libssl3, libzstd1, libbrotli1
+Homepage: http://curl.haxx.se/
 Filename: ./curl_8.7.1-1_iphoneos-arm64e.deb
 Size: 196694
 MD5sum: 1393cc78af1567a11e599f367ab81126
@@ -145,17 +149,19 @@ Description: command line tool for transferring data with URL syntax
 Package: dash
 Version: 0.5.12+rb1
 Architecture: iphoneos-arm64e
+Essential: yes
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Terminal_Support
 Priority: required
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), debianutils (>= 4.11.2), libedit0
-Pre-Depends: debianutils (>= 4.11.2)
-Provides: sh
 Installed-Size: 180
+Pre-Depends: debianutils (>= 4.11.2)
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), debianutils (>= 4.11.2), libedit0
+Provides: sh
+Homepage: http://gondor.apana.org.au/~herbert/dash/
 Filename: ./dash_0.5.12+rb1_iphoneos-arm64e.deb
-Size: 74398
-MD5sum: 1f74cce9d512b33774a9564d4bc03f7f
-SHA256: f067959b82282a3b1f36791f817c7b317dec4b848c8ec70bb5fe8f931eaf223c
+Size: 74388
+MD5sum: 1ccbb7d741f8f54d7609ba4f1788cbba
+SHA256: d782807836e79ef6df2b38d263cfef7a06cc92caec406bb3627d57abdc9ef75e
 Description: POSIX-compliant shell
  The Debian Almquist Shell (dash) is a POSIX-compliant shell derived
  from ash.
@@ -167,15 +173,16 @@ Description: POSIX-compliant shell
 Package: debianutils
 Version: 5.19-1+rb1
 Architecture: iphoneos-arm64e
+Essential: yes
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: required
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 324
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Filename: ./debianutils_5.19-1+rb1_iphoneos-arm64e.deb
-Size: 63950
-MD5sum: 06e3aba47c8ab87efac8862a346cc2ba
-SHA256: ca884f082ae3ea5f60d99aa00ae08e96f04e0073b647b36e06c72862f67ed1d1
+Size: 63940
+MD5sum: f35e3ff7e12eb45319ac29d1be9623a1
+SHA256: 8e2486619003dd05c14b040b53b7eed5d478e676584404cee7b09c6a7f7f203a
 Description: Miscellaneous utilities specific to Debian
  This package provides a number of small utilities which are used
  primarily by the installation scripts of Debian packages, although
@@ -187,11 +194,13 @@ Description: Miscellaneous utilities specific to Debian
 Package: diffutils
 Version: 3.10
 Architecture: iphoneos-arm64e
+Multi-Arch: foreign
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Development
 Priority: important
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
 Installed-Size: 1896
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
+Homepage: http://www.gnu.org/software/diffutils/
 Filename: ./diffutils_3.10_iphoneos-arm64e.deb
 Size: 345034
 MD5sum: 7040b306b258068b720e360fa24219aa
@@ -201,12 +210,14 @@ Description: compare two files for differences
 Package: dpkg
 Version: 1.22.6-1
 Architecture: iphoneos-arm64e
+Essential: yes
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Packaging
 Priority: required
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), sh, coreutils, diffutils, tar, liblzma5 (>= 5.2.5), libintl8, libz-ng2, libzstd1, libmd0
-Pre-Depends: tar (>= 1.23), libintl8 (>= 0.20)
 Installed-Size: 6276
+Pre-Depends: tar (>= 1.23), libintl8 (>= 0.20)
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), sh, coreutils, diffutils, tar, liblzma5 (>= 5.2.5), libintl8, libz-ng2, libzstd1, libmd0
+Homepage: http://wiki.debian.org/Teams/Dpkg
 Filename: ./dpkg_1.22.6-1_iphoneos-arm64e.deb
 Size: 1249638
 MD5sum: 3a9a4b7236fe7de36566f68855ac897f
@@ -219,8 +230,9 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 1984
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
+Homepage: https://github.com/fastfetch-cli/fastfetch
 Author: Carter Li <https://github.com/fastfetch-cli/fastfetch>
 Name: fastfetch
 Filename: ./fastfetch_2.70.0-1_iphoneos-arm64e.deb
@@ -239,8 +251,8 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: important
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 556
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Filename: ./file-cmds_430.100.5-1_iphoneos-arm64e.deb
 Size: 91018
 MD5sum: 86552322b615868cd3781cab0498aae7
@@ -250,13 +262,15 @@ Description: chflags, compress, ipcrm, ipcs, pax, shar, xattr
 Package: findutils
 Version: 4.9.0-1
 Architecture: iphoneos-arm64e
+Multi-Arch: foreign
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: important
+Installed-Size: 1872
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), sh, sed, shell-cmds, libintl8
 Conflicts: shell-cmds (<< 207.40.1)
 Replaces: shell-cmds (<< 207.40.1)
-Installed-Size: 1872
+Homepage: http://www.gnu.org/software/findutils/
 Filename: ./findutils_4.9.0-1_iphoneos-arm64e.deb
 Size: 420240
 MD5sum: e3631c2e7bdee8954b0fcd7a23ddfe6d
@@ -266,16 +280,18 @@ Description: indexes and searches filesystems
 Package: gawk
 Version: 5.3.0-1+rb1
 Architecture: iphoneos-arm64e
+Multi-Arch: foreign
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: important
+Installed-Size: 3752
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8, libreadline8, libmpfr6, libgmp10
 Provides: awk
-Installed-Size: 3752
+Homepage: http://www.gnu.org/software/gawk/
 Filename: ./gawk_5.3.0-1+rb1_iphoneos-arm64e.deb
-Size: 646586
-MD5sum: 882d5bf09d1c1b3055872a4719185cb6
-SHA256: eb02e30ff70102e1160f7cdebfb6b1e7d721dae927cf7eac8f57316575023bf2
+Size: 646394
+MD5sum: b128364f920a1cad9f035500b5306f78
+SHA256: c1f11785b38fabe33688899ff7a0ba16ae25d9befe940fc687c703112e0b2c36
 Description: GNU awk, a pattern scanning and processing language
  `awk', a program that you can use to select particular records in a
  file and perform operations upon them.
@@ -294,8 +310,8 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Data_Storage
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libcurl4, libssl3, libintl8, libpcre2-8-0, libidn2-0, firmware (>= 14.0) | libexpat1, pager
 Installed-Size: 32560
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libcurl4, libssl3, libintl8, libpcre2-8-0, libidn2-0, firmware (>= 14.0) | libexpat1, pager
 Filename: ./git_2.39.1_iphoneos-arm64e.deb
 Size: 5748192
 MD5sum: ca0796e51ad6f83025c41f766c42c1ce
@@ -316,10 +332,10 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Security
 Priority: standard
+Installed-Size: 636
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libassuan0, libgcrypt20 (>= 1.10.3), libgpg-error0, libintl8, libnpth0
 Conflicts: gnupg2, gnupg (<< 2.4.5-1)
 Replaces: gnupg2
-Installed-Size: 636
 Filename: ./gpgv_2.4.5-1_iphoneos-arm64e.deb
 Size: 292878
 MD5sum: 766faf8a2ceea705638d0b7ff948cce9
@@ -336,13 +352,16 @@ Description: GNU privacy guard - signature verification tool
 Package: grep
 Version: 3.11-1
 Architecture: iphoneos-arm64e
+Multi-Arch: foreign
+Essential: yes
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: important
+Installed-Size: 1132
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libpcre2-8-0
 Conflicts: text-cmds (<< 1:0)
 Replaces: text-cmds (<< 1:0)
-Installed-Size: 1132
+Homepage: http://www.gnu.org/software/grep/
 Filename: ./grep_3.11-1_iphoneos-arm64e.deb
 Size: 268830
 MD5sum: dee07e58b4a018b453ce3c3d2ff5e4c9
@@ -352,11 +371,13 @@ Description: searches files for regular expressions
 Package: gzip
 Version: 1.13
 Architecture: iphoneos-arm64e
+Multi-Arch: foreign
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Archiving
 Priority: standard
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 384
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
+Homepage: http://www.gzip.org/
 Filename: ./gzip_1.13_iphoneos-arm64e.deb
 Size: 104312
 MD5sum: bfcf24932365cdb6af8db6f0751f59dd
@@ -373,8 +394,8 @@ Architecture: all
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Keyrings
 Priority: optional
-Depends: roothide (>= 0.1.0-5)
 Installed-Size: 4
+Depends: roothide (>= 0.1.0-5)
 Filename: ./havoc-keyring_2022.06.03_all.deb
 Size: 1156
 MD5sum: 56b7dcde4ff0b7a6b59f1c5f7ebbbafe
@@ -387,8 +408,8 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Administration
 Priority: important
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6 (>= 6.0)
 Installed-Size: 300
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6 (>= 6.0)
 Filename: ./htop_3.3.0_iphoneos-arm64e.deb
 Size: 104500
 MD5sum: 57afb4f5dc8a119d17ce2df1772594ee
@@ -401,11 +422,13 @@ Description: interactive processes viewer
 Package: launchctl
 Version: 1:1.2.0-1
 Architecture: iphoneos-arm64e
+Essential: yes
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: System
 Priority: required
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 152
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
+Homepage: https://github.com/ProcursusTeam/launchctl
 Filename: ./launchctl_1:1.2.0-1_iphoneos-arm64e.deb
 Size: 49372
 MD5sum: 739d0cfdbdb6a447a48c729a62a14d26
@@ -418,14 +441,14 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: important
+Installed-Size: 484
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6, libpcre2-8-0
 Replaces: system-cmds (<= 433.4-11)
 Provides: more, pager
-Installed-Size: 484
 Filename: ./less_643+rb1_iphoneos-arm64e.deb
-Size: 145142
-MD5sum: 5e9e5a7121c39b775f0309b4f6ec95e0
-SHA256: 73983eede25a75c870547de2637cd48c51b5e7dffe4f07c2dd522ab6801b3522
+Size: 145136
+MD5sum: 3b0ee00e821072d5aafbf6bbf5820f0d
+SHA256: 1d467e2629f6a248146d578743e348ae08c9fdc7d54706455c3fe79bffb6a41b
 Description: provides less information than more does
 
 Package: libapt-pkg6.0
@@ -434,11 +457,11 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: required
+Installed-Size: 2960
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libgcrypt20, liblz4-1, liblzma5 (>= 5.2.5), libxxhash0, libzstd1
 Conflicts: apt7 (<<1:0), apt1.4 (<<1:0), apt1.8 (<<1:0), libapt-pkg5.0 (<<1:0), libapt (<<1:0), apt-key (<<1:0), apt (<< 2.1.10-2)
 Replaces: apt1.8, apt1.4, libapt, libapt-pkg5.0, apt-lib, apt-key, apt (<< 2.1.10-2)
 Provides: libapt-pkg (=2.9.4-3)
-Installed-Size: 2960
 Filename: ./libapt-pkg6.0_2.9.4-3_iphoneos-arm64e.deb
 Size: 869956
 MD5sum: 011a687bb5b1594266c273b207ed878e
@@ -454,8 +477,8 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libgpg-error0
 Installed-Size: 172
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libgpg-error0
 Filename: ./libassuan0_2.5.7_iphoneos-arm64e.deb
 Size: 46806
 MD5sum: 370c27ad65538c43f008a1a2256bafc2
@@ -471,8 +494,9 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Development
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 1016
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
+Homepage: https://www.brotli.org/
 Filename: ./libbrotli1_1.1.0-2_iphoneos-arm64e.deb
 Size: 343944
 MD5sum: 3d570f57f125e31e3e90d23af560f28c
@@ -485,8 +509,9 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Development
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 180
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
+Homepage: https://c-ares.haxx.se/
 Filename: ./libc-ares2_1.31.0-1_iphoneos-arm64e.deb
 Size: 58780
 MD5sum: 26392f995f482f281e59d2b8701f26c9
@@ -499,8 +524,8 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 268
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Filename: ./libcrypt2_4.4.36_iphoneos-arm64e.deb
 Size: 90368
 MD5sum: 43d24c11ed667e11c3940801cbda7871
@@ -518,10 +543,11 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: standard
+Installed-Size: 608
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libcurl4 (= 8.7.1-1), libc-ares2, libnghttp2-14, libidn2-0, librtmp1, libgmp10, libgnutls30, libhogweed6, libnettle8, libssh2-1, libssl3, libzstd1, libbrotli1
 Conflicts: curl (<< 8.7.1-1)
 Replaces: curl (<< 8.7.1-1)
-Installed-Size: 608
+Homepage: http://curl.haxx.se/
 Filename: ./libcurl4_8.7.1-1_iphoneos-arm64e.deb
 Size: 244878
 MD5sum: 50a835f05d4c89ea1ca9a6d2e9e548e4
@@ -541,8 +567,8 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6 (>= 6.0)
 Installed-Size: 216
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6 (>= 6.0)
 Filename: ./libedit0_3.1-20230828.1_iphoneos-arm64e.deb
 Size: 71088
 MD5sum: dc647539a20e45b8fbcdd5f7b548a99d
@@ -556,11 +582,12 @@ Description: BSD editline and history libraries
 Package: libffi8
 Version: 3.4.6-1
 Architecture: iphoneos-arm64e
+Multi-Arch: foreign
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 124
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Filename: ./libffi8_3.4.6-1_iphoneos-arm64e.deb
 Size: 8662
 MD5sum: 29820e2e56979b6ebc3bd76d45ee3e3c
@@ -573,14 +600,15 @@ Description: Foreign Function Interface library runtime
 Package: libgcrypt20
 Version: 1.10.3-2
 Architecture: iphoneos-arm64e
+Multi-Arch: foreign
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
+Installed-Size: 824
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libgpg-error0 (>= 1.37)
 Conflicts: gcrypt (<<1:0), libgcrypt (<<1:0)
 Replaces: gcrypt, libgcrypt
 Provides: gcrypt (=1.10.3-2), libgcrypt (=1.10.3-2)
-Installed-Size: 824
 Filename: ./libgcrypt20_1.10.3-2_iphoneos-arm64e.deb
 Size: 388878
 MD5sum: 07e1645cb19a6508a789f92af44d0e58
@@ -593,8 +621,9 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 520
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
+Homepage: https://gmplib.org/
 Filename: ./libgmp10_6.3.0-4_iphoneos-arm64e.deb
 Size: 235504
 MD5sum: 17c70f7b0197f7395f54a6de959dedcd
@@ -613,11 +642,12 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
+Installed-Size: 1900
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8 (>= 0.20.0), libgmp10, libidn2-0, libunistring5, libnettle8 (>= 3.9), libhogweed6, libp11-kit0, libtasn1-6, libzstd1, libbrotli1
 Conflicts: gnutls (<< 1:0)
 Replaces: gnutls (<< 1:0)
 Provides: gnutls (= 1:0)
-Installed-Size: 1900
+Homepage: http://www.gnu.org/software/gnutls/
 Filename: ./libgnutls30_3.8.5-1_iphoneos-arm64e.deb
 Size: 822230
 MD5sum: c44d15975e8b0d726ced2e35707d8ee2
@@ -644,8 +674,8 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
 Installed-Size: 216
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
 Filename: ./libgpg-error0_1.48-1_iphoneos-arm64e.deb
 Size: 73680
 MD5sum: 80cd297182a3059686e27a4a27fa46cf
@@ -664,8 +694,9 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libgmp10, libnettle8 (= 3.9.1-1)
 Installed-Size: 340
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libgmp10, libnettle8 (= 3.9.1-1)
+Homepage: http://www.lysator.liu.se/~nisse/nettle/
 Filename: ./libhogweed6_3.9.1-1_iphoneos-arm64e.deb
 Size: 205046
 MD5sum: f3608d6b7e7338759c9a894d87991449
@@ -675,14 +706,16 @@ Description: low level cryptographic library (public-key cryptos)
 Package: libidn2-0
 Version: 2.3.7-2
 Architecture: iphoneos-arm64e
+Multi-Arch: foreign
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
+Installed-Size: 444
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8, libunistring5
 Conflicts: libidn2 (<< 2.3.7-2)
 Replaces: libidn2 (<< 2.3.7-2)
 Provides: libidn2 (= 2.3.7-2)
-Installed-Size: 444
+Homepage: https://www.gnu.org/software/libidn/#libidn2
 Filename: ./libidn2-0_2.3.7-2_iphoneos-arm64e.deb
 Size: 124384
 MD5sum: e02af09c54c06a13db584b5685352e18
@@ -694,8 +727,10 @@ Version: 0.22-1
 Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: System
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 208
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
+Homepage: http://www.gnu.org/software/gettext/
+Essental: yes
 Filename: ./libintl8_0.22-1_iphoneos-arm64e.deb
 Size: 77980
 MD5sum: ca9ce554a2cdc900c05d768bd861b7ad
@@ -705,11 +740,13 @@ Description: internationalization helper for strings
 Package: libiosexec1
 Version: 1.3.1-4
 Architecture: iphoneos-arm64e
+Essential: yes
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: required
-Depends: roothide (>= 0.1.0-5)
 Installed-Size: 76
+Depends: roothide (>= 0.1.0-5)
+Homepage: http://github.com/ProcursusTeam/libiosexec
 Filename: ./libiosexec1_1.3.1-4_iphoneos-arm64e.deb
 Size: 9626
 MD5sum: d799398622ce61235df6d7e75fd8f9f2
@@ -722,9 +759,10 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: important
+Installed-Size: 184
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Conflicts: lz4 (<< 1.9.4-1)
-Installed-Size: 184
+Homepage: https://lz4.org/
 Filename: ./liblz4-1_1.9.4-1_iphoneos-arm64e.deb
 Size: 57614
 MD5sum: ae0f89b2cdf2ddd0127ede1c747e7b8d
@@ -737,10 +775,11 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: standard
+Installed-Size: 232
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Conflicts: xz (<<1:0), lzma (<<3:0)
 Replaces: xz, lzma
-Installed-Size: 232
+Homepage: https://tukaani.org/xz/
 Filename: ./liblzma5_5.4.4-1_iphoneos-arm64e.deb
 Size: 104664
 MD5sum: 6310fd8c129bee91b1f2dd891be7cc59
@@ -760,10 +799,10 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: important
+Installed-Size: 8512
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), liblzma5 (>= 5.2.5)
 Conflicts: file (<< 5.45-1)
 Replaces: file (<< 5.45-1)
-Installed-Size: 8512
 Filename: ./libmagic1_5.45-1_iphoneos-arm64e.deb
 Size: 366906
 MD5sum: de1c0a677abad5e3a0fc2ce603de6783
@@ -778,8 +817,8 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 100
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Filename: ./libmd0_1.1.0-1_iphoneos-arm64e.deb
 Size: 19884
 MD5sum: d3c35705aa896fe932e4e77ed5cd0758
@@ -795,8 +834,9 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libgmp10
 Installed-Size: 480
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libgmp10
+Homepage: https://www.mpfr.org
 Filename: ./libmpfr6_4.1.0-1_iphoneos-arm64e.deb
 Size: 203096
 MD5sum: 7a2a3ad79ee8c19a7827eeb30be52414
@@ -814,11 +854,11 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: required
+Installed-Size: 792
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), ncurses-term (= 6.4-2)
 Conflicts: ncurses (<< 6.4-2)
 Replaces: ncurses (<< 6.4-2)
 Provides: ncurses (= 6.4-2)
-Installed-Size: 792
 Filename: ./libncursesw6_6.4-2_iphoneos-arm64e.deb
 Size: 366880
 MD5sum: 01b75aa01b818c94a568d46b6bc2d41e
@@ -831,8 +871,9 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 336
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
+Homepage: http://www.lysator.liu.se/~nisse/nettle/
 Filename: ./libnettle8_3.9.1-1_iphoneos-arm64e.deb
 Size: 157072
 MD5sum: 4020f8a5dced4c8985a64a9e0e214e6a
@@ -845,8 +886,9 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: standard
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 196
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
+Homepage: https://nghttp2.org/
 Filename: ./libnghttp2-14_1.61.0-1_iphoneos-arm64e.deb
 Size: 59304
 MD5sum: 9258d24f703fd85ee8bf3924fa7f15ef
@@ -861,14 +903,15 @@ Description: library implementing HTTP/2 protocol (shared library)
 Package: libnpth0
 Version: 1.7-1
 Architecture: iphoneos-arm64e
+Multi-Arch: foreign
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
+Installed-Size: 84
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Conflicts: gnupth, npth (<< 1.7-1)
 Replaces: npth (<< 1.7-1)
 Provides: npth (= 1.7-1)
-Installed-Size: 84
 Filename: ./libnpth0_1.7-1_iphoneos-arm64e.deb
 Size: 8172
 MD5sum: b5f575c3472ef941e16ffd1aa0557be2
@@ -878,13 +921,15 @@ Description: replacement for GNU Pth using system threads
 Package: libp11-kit0
 Version: 0.25.3
 Architecture: iphoneos-arm64e
+Multi-Arch: foreign
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: standard
+Installed-Size: 1112
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8, libffi8, ca-certificates
 Conflicts: p11-kit (<< 0.25.3)
 Replaces: p11-kit (<< 0.25.3)
-Installed-Size: 1112
+Homepage: https://p11-glue.github.io/p11-glue/p11-kit.html
 Filename: ./libp11-kit0_0.25.3_iphoneos-arm64e.deb
 Size: 204676
 MD5sum: bf3fdf2db519a03fc7fb70962c609470
@@ -904,8 +949,8 @@ Version: 1000.0-1
 Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Administration
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libpam2, libcrypt2
 Installed-Size: 764
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libpam2, libcrypt2
 Filename: ./libpam-modules_1000.0-1_iphoneos-arm64e.deb
 Size: 40874
 MD5sum: 72a25103c83db87d37a3216006a29a24
@@ -919,8 +964,8 @@ Version: 20230627-1
 Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Administration
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libpam-modules
 Installed-Size: 104
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libpam-modules
 Filename: ./libpam2_20230627-1_iphoneos-arm64e.deb
 Size: 18014
 MD5sum: 6cd7d1c3f22900793835830ce68bef30
@@ -936,14 +981,15 @@ Description: Pluggable Authentication Modules library
 Package: libpcre1
 Version: 8.45-2
 Architecture: iphoneos-arm64e
+Multi-Arch: foreign
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: standard
+Installed-Size: 428
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Conflicts: pcre (<< 1:0), libpcre (<< 1:0)
 Replaces: pcre, libpcre
 Provides: pcre (= 1:0), libpcre (= 8.45-2)
-Installed-Size: 428
 Filename: ./libpcre1_8.45-2_iphoneos-arm64e.deb
 Size: 152464
 MD5sum: 10bf62fa41f2a17cb53c3efa41dec79e
@@ -960,14 +1006,15 @@ Description: Old Perl 5 Compatible Regular Expression Library - runtime library
 Package: libpcre2-8-0
 Version: 10.43-1
 Architecture: iphoneos-arm64e
+Multi-Arch: foreign
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: standard
+Installed-Size: 556
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Conflicts: pcre2 (<< 1:0), libpcre2 (<< 1:0)
 Replaces: pcre2, libpcre2
 Provides: pcre2 (= 1:0), libpcre2 (= 10.43-1)
-Installed-Size: 556
 Filename: ./libpcre2-8-0_10.43-1_iphoneos-arm64e.deb
 Size: 196430
 MD5sum: be609f40c1670c771d34e63b9fd33116
@@ -986,11 +1033,11 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: required
+Installed-Size: 420
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6
 Conflicts: readline (<< 8.2.0-1)
 Replaces: readline (<< 8.2.0-1)
 Provides: readline (= 8.2.0-1)
-Installed-Size: 420
 Filename: ./libreadline8_8.2.0-1_iphoneos-arm64e.deb
 Size: 132042
 MD5sum: 824b718dbe222b7bc82184e8c75ee89f
@@ -1003,8 +1050,8 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: standard
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libgnutls30, libhogweed6, libnettle8, libgmp10
 Installed-Size: 200
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libgnutls30, libhogweed6, libnettle8, libgmp10
 Filename: ./librtmp1_2.4+20151223.gitfa8646d.1-3_iphoneos-arm64e.deb
 Size: 60948
 MD5sum: 6e9ea9ee052d449725ed62f0ee3ed627
@@ -1022,8 +1069,9 @@ Version: 1.0.18-1
 Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 256
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
+Homepage: https://doc.libsodium.org/
 Filename: ./libsodium23_1.0.18-1_iphoneos-arm64e.deb
 Size: 97820
 MD5sum: b1bb104844d4c088d3638df68e701912
@@ -1044,11 +1092,12 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
+Installed-Size: 348
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libssl3
 Conflicts: libssh2 (<< 1.11.0-2)
 Replaces: libssh2 (<< 1.11.0-2)
 Provides: libssh2 (= 1.11.0-2)
-Installed-Size: 348
+Homepage: https://www.libssh2.org/
 Filename: ./libssh2-1_1.11.0-2_iphoneos-arm64e.deb
 Size: 179088
 MD5sum: 36094338074daa0757f9df7c3d35fa66
@@ -1061,8 +1110,8 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: standard
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), ca-certificates
 Installed-Size: 4924
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), ca-certificates
 Filename: ./libssl3_3.2.1-1_iphoneos-arm64e.deb
 Size: 2139236
 MD5sum: ec767eeb02678774c7754d36a194c01c
@@ -1077,14 +1126,16 @@ Description: Secure Sockets Layer toolkit - shared libraries
 Package: libtasn1-6
 Version: 4.19.0-1
 Architecture: iphoneos-arm64e
+Multi-Arch: foreign
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
+Installed-Size: 132
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Conflicts: libtasn1 (<< 1:0)
 Replaces: libtasn1 (<< 1:0)
 Provides: libtasn1 (= 4.19.0-1)
-Installed-Size: 132
+Homepage: https://www.gnu.org/software/libtasn1
 Filename: ./libtasn1-6_4.19.0-1_iphoneos-arm64e.deb
 Size: 39598
 MD5sum: cb4a8d260fe97b54e15100c07aaaf3aa
@@ -1104,11 +1155,13 @@ Description: Manage ASN.1 structures (runtime)
 Package: libunistring5
 Version: 1.2-1
 Architecture: iphoneos-arm64e
+Multi-Arch: foreign
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 1812
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
+Homepage: https://www.gnu.org/software/libunistring/
 Filename: ./libunistring5_1.2-1_iphoneos-arm64e.deb
 Size: 546582
 MD5sum: 8f52366294109417a1b95df2e5db849e
@@ -1121,8 +1174,9 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: optional
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
 Installed-Size: 296
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
+Homepage: https://github.com/Juniper/libxo
 Filename: ./libxo0_1.4.0-3_iphoneos-arm64e.deb
 Size: 46642
 MD5sum: 79ead526d66e8d76eb4404381e0899f5
@@ -1134,8 +1188,8 @@ Version: 0.8.2-1
 Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 80
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Filename: ./libxxhash0_0.8.2-1_iphoneos-arm64e.deb
 Size: 10134
 MD5sum: 908e02d040df323fa7c52eac6f5f3615
@@ -1154,8 +1208,8 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
 Priority: standard
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 156
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Filename: ./libz-ng2_2.1.6-1_iphoneos-arm64e.deb
 Size: 52416
 MD5sum: fb87c37ad555439ef2703d6daaf88f92
@@ -1169,8 +1223,8 @@ Version: 1.5.5-1
 Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Libraries
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), liblz4-1, liblzma5 (>= 5.2.5)
 Installed-Size: 576
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), liblz4-1, liblzma5 (>= 5.2.5)
 Filename: ./libzstd1_1.5.5-1_iphoneos-arm64e.deb
 Size: 192612
 MD5sum: 160eb209226159f1441e13568d05a063
@@ -1187,12 +1241,13 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Text_Editors
 Priority: standard
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libmagic1, libncursesw6, libintl8
 Installed-Size: 2780
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libmagic1, libncursesw6, libintl8
+Homepage: https://www.nano-editor.org/
 Filename: ./nano_7.2+rb1_iphoneos-arm64e.deb
-Size: 628672
-MD5sum: 3a4bfb03cd9fcd48f883b8d700aeb66c
-SHA256: 5372ac97e00431c30cd3aa0f56896b27444caaeaf1a539bc541005ce17874a01
+Size: 628698
+MD5sum: 67eb3190da449ba63ac0ca83730ad2ec
+SHA256: 84dbdf3287d33491c164695c4c81816abc826c119d5490cd7e5d3fcb918a4790
 Description: Completely free, modern clone of Pico.
  GNU nano is an easy-to-use text editor originally
  designed as a replacement for Pico, the ncurses-based
@@ -1219,10 +1274,10 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: important
+Installed-Size: 852
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6 (= 6.4-2)
 Conflicts: ncurses (<< 6.4-2)
 Replaces: ncurses (<< 6.4-2)
-Installed-Size: 852
 Filename: ./ncurses-bin_6.4-2_iphoneos-arm64e.deb
 Size: 358858
 MD5sum: f43b95e59caaf5832dccfb843d5f69d7
@@ -1235,10 +1290,10 @@ Architecture: all
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: System
 Priority: required
+Installed-Size: 11784
 Depends: roothide (>= 0.1.0-5), libncursesw6 (= 6.4-2)
 Conflicts: ncurses (<< 6.4-2)
 Replaces: ncurses (<< 6.4-2)
-Installed-Size: 11784
 Filename: ./ncurses-term_6.4-2_all.deb
 Size: 476536
 MD5sum: a12a2547956bb0a658c1807b1bd76e23
@@ -1251,10 +1306,10 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Networking
 Priority: important
+Installed-Size: 4336
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libssl3, libcrypt2, libmd0
 Conflicts: openssh (<< 1:0)
 Replaces: openssh (<< 1:0)
-Installed-Size: 4336
 Filename: ./openssh-client_9.7p1-1_iphoneos-arm64e.deb
 Size: 740628
 MD5sum: 88957c23adc1f2ca6f8317e617c6f96f
@@ -1267,10 +1322,10 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Networking
 Priority: important
+Installed-Size: 1508
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libssl3, openssh-client (= 9.7p1-1), openssh-sftp-server, libcrypt2, libpam2, libmd0
 Conflicts: com.midnightchips.localhostssh, openssh (<< 1:0)
 Replaces: openssh (<< 1:0)
-Installed-Size: 1508
 Filename: ./openssh-server_9.7p1-1_iphoneos-arm64e.deb
 Size: 369692
 MD5sum: 4f4bd879fe75a21161e84211f0dadbe3
@@ -1283,10 +1338,10 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Networking
 Priority: important
+Installed-Size: 192
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libssl3, openssh-client (= 9.7p1-1), libcrypt2, libmd0
 Conflicts: openssh (<< 1:0)
 Replaces: openssh (<< 1:0)
-Installed-Size: 192
 Filename: ./openssh-sftp-server_9.7p1-1_iphoneos-arm64e.deb
 Size: 59076
 MD5sum: 2ef6e8ca2aca6f6aa4e11fefaf409578
@@ -1296,11 +1351,12 @@ Description: secure shell (SSH) sftp server module, for SFTP access from remote 
 Package: procursus-keyring
 Version: 2020.05.09-4
 Architecture: all
+Essential: yes
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Keyrings
 Priority: required
-Depends: roothide (>= 0.1.0-5), chariz-keyring, havoc-keyring
 Installed-Size: 4
+Depends: roothide (>= 0.1.0-5), chariz-keyring, havoc-keyring
 Filename: ./procursus-keyring_2020.05.09-4_all.deb
 Size: 1718
 MD5sum: c8be1a52a48ccf6da7b296e31581dfe2
@@ -1313,9 +1369,9 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Administration
 Priority: standard
-Depends: roothide (>= 0.1.0-5), zsh
-Pre-Depends: system-cmds (>=805.220.1)
 Installed-Size: 12
+Pre-Depends: system-cmds (>=805.220.1)
+Depends: roothide (>= 0.1.0-5), zsh
 Filename: ./profile.d_0-7_iphoneos-arm64e.deb
 Size: 1130
 MD5sum: a93ae2cca2a2f3f7139d4b6b3b81caad
@@ -1325,6 +1381,7 @@ Description: makes packaging for /etc/profile reasonable
 Package: roothide
 Version: 0.1.0-5
 Architecture: iphoneos-arm64e
+Essential: yes
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: System
 Priority: required
@@ -1340,13 +1397,15 @@ Description: roothide core package
 Package: sed
 Version: 4.9
 Architecture: iphoneos-arm64e
+Multi-Arch: foreign
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: important
+Installed-Size: 260
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
 Conflicts: text-cmds (<< 1:0)
 Replaces: text-cmds (<< 1:0)
-Installed-Size: 260
+Homepage: http://www.gnu.org/software/sed/
 Filename: ./sed_4.9_iphoneos-arm64e.deb
 Size: 102768
 MD5sum: c3df164528204beccc3c5b8badcb630f
@@ -1359,10 +1418,10 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Administration
 Priority: important
+Installed-Size: 1260
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libpam2, libxo0
 Conflicts: coreutils (<< 8.32-9)
 Provides: killall, which
-Installed-Size: 1260
 Filename: ./shell-cmds_309-2_iphoneos-arm64e.deb
 Size: 94400
 MD5sum: fcb5c3928d9781dce47863f968187c50
@@ -1372,11 +1431,12 @@ Description: killall, renice, script, time, which, getopt, what, hexdump, su, ap
 Package: sudo
 Version: 1.9.15p5-2
 Architecture: iphoneos-arm64e
+Essential: yes
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Administration
 Priority: required
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8, libpam2
 Installed-Size: 5888
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8, libpam2
 Filename: ./sudo_1.9.15p5-2_iphoneos-arm64e.deb
 Size: 1225008
 MD5sum: b95ce46ef5b368678249ecbe52d2a002
@@ -1386,12 +1446,14 @@ Description: temporarily assume root priviledges
 Package: system-cmds
 Version: 979.100.8
 Architecture: iphoneos-arm64e
+Essential: yes
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Administration
 Priority: required
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), file-cmds, libcrypt2, libpam2
-Provides: login, passwd, reboot
 Installed-Size: 3204
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), file-cmds, libcrypt2, libpam2
+Recommends: vi
+Provides: login, passwd, reboot
 Filename: ./system-cmds_979.100.8_iphoneos-arm64e.deb
 Size: 353618
 MD5sum: e3825118c60f18e41279847815b71243
@@ -1404,8 +1466,10 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Archiving
 Priority: required
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
 Installed-Size: 2804
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
+Recommends: bzip2, gzip, xz-utils, zstd
+Homepage: http://www.gnu.org/software/tar/
 Filename: ./tar_1.35_iphoneos-arm64e.deb
 Size: 641744
 MD5sum: 36dc269011c49a4d367ca6e6f6453e6c
@@ -1415,15 +1479,18 @@ Description: tool for making tape archives
 Package: uikittools
 Version: 2.1.8+rb1
 Architecture: iphoneos-arm64e
+Essential: yes
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: required
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Installed-Size: 820
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
+Suggests: uikittools-extra (= 2.1.8)
+Breaks: uikittools-extra (<< 2.1.6)
 Filename: ./uikittools_2.1.8+rb1_iphoneos-arm64e.deb
-Size: 77266
-MD5sum: 8b939a0539181ac36e2975e3da6510be
-SHA256: 2b48f91ef6e69b6983662fb0111452fdc99b854563e87837f7883aa949c7ab8f
+Size: 77228
+MD5sum: 5187c14f63b3f64eb29529d71bf8b34d
+SHA256: afa4d04450171d9b5ba372041a7f342e8f64da40d9ee7a45afa06193f21acd31
 Description: Command line access for UIKit/LaunchServices/CoreServices
 
 Package: vim
@@ -1432,12 +1499,12 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Text_Editors
 Priority: standard
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6, xxd, libintl8, libsodium23
 Installed-Size: 42660
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6, xxd, libintl8, libsodium23
 Filename: ./vim_9.0.1000+rb1_iphoneos-arm64e.deb
-Size: 8493354
-MD5sum: 46ef00f6feb5d42b796ee6e38c8aa837
-SHA256: c4e10f5554772aa99e83b7a6ebe196dfaa4a9f17f34000d96383d395ba64e70d
+Size: 8493346
+MD5sum: 99d150052b66ec8d53a6b29f25e7da8c
+SHA256: 516c4b93e222f26ed824369454b55bba18c32041512343824cc11328986646ee
 Description: Vi IMproved - enhanced vi editor
  Vim is an almost compatible version of the UNIX editor Vi.
  .
@@ -1449,8 +1516,8 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Networking
 Priority: important
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libssl3, libpcre2-8-0, libintl8, libunistring5, libidn2-0
 Installed-Size: 604
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libssl3, libpcre2-8-0, libintl8, libunistring5, libidn2-0
 Filename: ./wget_1.24.5_iphoneos-arm64e.deb
 Size: 279004
 MD5sum: 0eddbec1a7b563384e5cc4e4f19281df
@@ -1468,8 +1535,8 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: optional
-Depends: firmware (>= 15.0)
 Installed-Size: 1888
+Depends: firmware (>= 15.0)
 Author: Carter Li <https://github.com/fastfetch-cli/fastfetch>
 Name: fastfetch
 Filename: ./wiki.qaq.fastfetch_2.74.0_iphoneos-arm64e.deb
@@ -1488,11 +1555,11 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Terminal_Support
 Priority: optional
+Installed-Size: 9668
 Depends: firmware (>= 15.0)
 Conflicts: fish
 Replaces: fish
 Provides: fish
-Installed-Size: 9668
 Author: fish-shell contributors <https://fishshell.com>
 Name: fish
 Filename: ./wiki.qaq.fish_4.10.0_iphoneos-arm64e.deb
@@ -1512,10 +1579,13 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: optional
-Depends: firmware (>= 15.0), uikittools, com.icli.icli (>= 1.2.0), shell-cmds
 Installed-Size: 18328
+Depends: firmware (>= 15.0), uikittools, com.icli.icli (>= 1.2.0), shell-cmds
 Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Name: iGhostVT
+Icon: https://owngoal-dev.github.io/iGhostVT/icon.png
+Depiction: https://owngoal-dev.github.io/iGhostVT/
+SileoDepiction: https://owngoal-dev.github.io/iGhostVT/depiction.json
 Filename: ./wiki.qaq.ighostvt_1.7.8-483_iphoneos-arm64e.deb
 Size: 7183796
 MD5sum: db1a78f2257ff7c884b6e38c593ad93a
@@ -1532,10 +1602,13 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: optional
-Depends: firmware (>= 15.0), uikittools, com.icli.icli (>= 1.2.0)
 Installed-Size: 2792
+Depends: firmware (>= 15.0), uikittools, com.icli.icli (>= 1.2.0)
 Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Name: Inspector
+Icon: https://owngoal-dev.github.io/Inspector/icon.png
+Depiction: https://owngoal-dev.github.io/Inspector/
+SileoDepiction: https://owngoal-dev.github.io/Inspector/depiction.json
 Filename: ./wiki.qaq.inspector_0.6.12_iphoneos-arm64e.deb
 Size: 1052578
 MD5sum: d9e19445f70a0b471e0a4455d5d377e5
@@ -1557,10 +1630,14 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <no-reply@owngoal.dev>
 Section: Applications
 Priority: optional
-Depends: firmware (>= 15.0)
 Installed-Size: 20020
+Depends: firmware (>= 15.0)
+Homepage: https://github.com/Lakr233/Irisin
 Author: OwnGoal Studio <no-reply@owngoal.dev>
 Name: Irisin
+Icon: https://lakr233.github.io/Irisin/icon.png
+Depiction: https://lakr233.github.io/Irisin/
+SileoDepiction: https://lakr233.github.io/Irisin/depiction.json
 Filename: ./wiki.qaq.irisin_5.3.2_iphoneos-arm64e.deb
 Size: 5112744
 MD5sum: 1631d16cc10cb509911fe59ba96fe8e7
@@ -1578,13 +1655,15 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: standard
+Installed-Size: 10612
 Depends: firmware (>= 15.0)
 Conflicts: coreutils, shell-cmds (<< 207.40.1), text-cmds (<< 1:0), file-cmds (<< 272.250.1-1), system-cmds (<< 854.40.2-3)
 Replaces: coreutils, system-cmds, shell-cmds (<< 207.40.1), text-cmds (<< 1:0), file-cmds (<< 272.250.1-1)
 Provides: md5sum, sha1sum, dirname, kill, mktemp
-Installed-Size: 10612
 Author: uutils developers <https://github.com/uutils/coreutils>
 Name: uutils coreutils
+Depiction: https://owngoal-dev.github.io/coreutils/
+SileoDepiction: https://owngoal-dev.github.io/coreutils/depiction.json
 Filename: ./wiki.qaq.uutils_0.13.0_iphoneos-arm64e.deb
 Size: 4456714
 MD5sum: 73cd2730df2aa9625d9fce1fbe935312
@@ -1604,10 +1683,13 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Utilities
 Priority: optional
-Depends: firmware (>= 15.0), uikittools, com.icli.icli (>= 1.2.0)
 Installed-Size: 7300
+Depends: firmware (>= 15.0), uikittools, com.icli.icli (>= 1.2.0)
 Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Name: Xrash
+Icon: https://owngoal-dev.github.io/Xrash/icon.png
+Depiction: https://owngoal-dev.github.io/Xrash/
+SileoDepiction: https://owngoal-dev.github.io/Xrash/depiction.json
 Filename: ./wiki.qaq.xrash_0.5.13_iphoneos-arm64e.deb
 Size: 2700118
 MD5sum: 5d56471be874067bdad08f5f0f9b39a2
@@ -1623,9 +1705,9 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Text_Editors
 Priority: standard
+Installed-Size: 120
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8
 Conflicts: vim (<< 8.2.0650)
-Installed-Size: 120
 Filename: ./xxd_9.0.1000_iphoneos-arm64e.deb
 Size: 35670
 MD5sum: 7c769a1a95d67aa8df629432585937ae
@@ -1639,11 +1721,12 @@ Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Archiving
 Priority: standard
+Installed-Size: 1024
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), liblzma5 (>= 5.4.4-1), libintl8
 Conflicts: xz (<<1:0), lzma (<<3:0)
 Replaces: xz, lzma
 Provides: xz (=1:0), lzma (=3:0)
-Installed-Size: 1024
+Homepage: https://tukaani.org/xz/
 Filename: ./xz-utils_5.4.4-1_iphoneos-arm64e.deb
 Size: 192118
 MD5sum: e2cfdd532b5ecd2294507831bbc5987a
@@ -1671,14 +1754,15 @@ Description: XZ-format compression utilities
 Package: zsh
 Version: 5.9-2+rb1
 Architecture: iphoneos-arm64e
+Essential: yes
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Terminal_Support
 Priority: required
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6, libpcre1, debianutils (>= 4.11.2)
-Pre-Depends: debianutils (>= 4.11.2)
 Installed-Size: 12192
+Pre-Depends: debianutils (>= 4.11.2)
+Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6, libpcre1, debianutils (>= 4.11.2)
 Filename: ./zsh_5.9-2+rb1_iphoneos-arm64e.deb
-Size: 2214398
-MD5sum: 61bd29385964db1e186059d0be53594a
-SHA256: 3e6978e88d0fa6d22dd8b3bcb7e9e6d3fcff0ca09f16b4380569529f640b1490
+Size: 2214406
+MD5sum: 97a3db6eb03c869b87be7cfb2cbd6a32
+SHA256: 1024cee70b423d444c5f049720bfefed5a60a50ccb7bf35ccdec8324fa90b180
 Description: a shell with interactive features

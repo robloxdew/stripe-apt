@@ -82,8 +82,12 @@ for f in names:
         elif ':' in l: k,v=l.split(':',1); k=k.strip(); dd[k]=v.strip()
     b=open(f,'rb').read()
     s=[]
-    for kk in ['Package','Version','Architecture','Maintainer','Section','Priority','Depends','Pre-Depends','Conflicts','Replaces','Provides','Installed-Size','Author','Name']:
+    order=['Package','Source','Version','Architecture','Multi-Arch','Essential','Maintainer','Section','Priority','Installed-Size','Pre-Depends','Depends','Recommends','Suggests','Conflicts','Breaks','Replaces','Provides','Homepage','Author','Name','Tag','Origin']
+    for kk in order:
         if dd.get(kk): s.append(kk+': '+dd[kk])
+    for kk in dd:
+        if kk in order or kk in ('Description',): continue
+        s.append(kk+': '+dd[kk])
     s+=['Filename: ./'+f,'Size: %d'%len(b),'MD5sum: '+hashlib.md5(b).hexdigest(),
         'SHA256: '+hashlib.sha256(b).hexdigest(),'Description: '+dd.get('Description','').strip()]
     ents.append('\n'.join(s))
