@@ -30,9 +30,9 @@ Pre-Depends: dash (>= 0.5.11.3-1), libreadline8 (>= 8.2), profile.d (>= 0-5), de
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), grep, libncursesw6, libreadline8 (>= 8.2), sed, debianutils (>= 4.11.2)
 Homepage: http://www.gnu.org/software/bash/
 Filename: ./bash_5.2.21+rb1_iphoneos-arm64e.deb
-Size: 578150
-MD5sum: 821b65b1cac0c5ac076df7cf4e271204
-SHA256: 5ea230a0a481b8c5e86557bfcc5829c1c123b2ef052e80a6f7292f50c4b3d13a
+Size: 578054
+MD5sum: 49902d80d7d586e12b5350caefa061cf
+SHA256: e4998bc6ed67071a6473a1e8842837bd591db66cda32c824d6cf711f21cd042c
 Description: the best shell ever written by Brian Fox
 
 Package: ca-certificates
@@ -92,9 +92,9 @@ Depends: apt, dpkg, bash, zsh, dash, sudo, coreutils, debianutils, shell-cmds, s
 Author: robloxdew
 Name: 基础命令行环境
 Filename: ./com.robloxdew.bootstrap_1.0.1_iphoneos-arm64e.deb
-Size: 920
-MD5sum: aaf5d32fe467b57991bbb6d4d88e3b63
-SHA256: a8a0b2fab1cc0315365983816a53bec321bb2ad3987153e4cb49032ab25e2108
+Size: 918
+MD5sum: 750f0718ff39ba5a1a1845e86618e95f
+SHA256: 3554da7800b8de07689a99299c4fcda91bb4191532e8398dac4946dc207ec00e
 Description: 一键装好 apt/dpkg/sudo 与常用命令行工具（Stripe 镜像）
  本包不含文件，只做依赖聚合。
 
@@ -159,9 +159,9 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), debianutils (>= 4.11.2
 Provides: sh
 Homepage: http://gondor.apana.org.au/~herbert/dash/
 Filename: ./dash_0.5.12+rb1_iphoneos-arm64e.deb
-Size: 74388
-MD5sum: 1ccbb7d741f8f54d7609ba4f1788cbba
-SHA256: d782807836e79ef6df2b38d263cfef7a06cc92caec406bb3627d57abdc9ef75e
+Size: 74346
+MD5sum: 6859e0c9b38e15729dc31d1e1f9642ed
+SHA256: e979dd127756073282fec18b8f2df792b5ed0ed3341352e5c2755401dcf13357
 Description: POSIX-compliant shell
  The Debian Almquist Shell (dash) is a POSIX-compliant shell derived
  from ash.
@@ -180,9 +180,9 @@ Priority: required
 Installed-Size: 324
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Filename: ./debianutils_5.19-1+rb1_iphoneos-arm64e.deb
-Size: 63940
-MD5sum: f35e3ff7e12eb45319ac29d1be9623a1
-SHA256: 8e2486619003dd05c14b040b53b7eed5d478e676584404cee7b09c6a7f7f203a
+Size: 63902
+MD5sum: fdd4051d5c27a733f4e8f173610fc8b5
+SHA256: 71a6e2a2fc7f1f46beece0edf28e33945be9545beb5b9d5060933de7c8b642e9
 Description: Miscellaneous utilities specific to Debian
  This package provides a number of small utilities which are used
  primarily by the installation scripts of Debian packages, although
@@ -289,9 +289,9 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8, libreadline8
 Provides: awk
 Homepage: http://www.gnu.org/software/gawk/
 Filename: ./gawk_5.3.0-1+rb1_iphoneos-arm64e.deb
-Size: 646394
-MD5sum: b128364f920a1cad9f035500b5306f78
-SHA256: c1f11785b38fabe33688899ff7a0ba16ae25d9befe940fc687c703112e0b2c36
+Size: 646448
+MD5sum: ea191e5d8865eae3484919f830b1b31c
+SHA256: 6272a9b70514a37efa76c894a5df219abc64be16d3e93649579bf2154751f137
 Description: GNU awk, a pattern scanning and processing language
  `awk', a program that you can use to select particular records in a
  file and perform operations upon them.
@@ -446,9 +446,9 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6, libpcre2
 Replaces: system-cmds (<= 433.4-11)
 Provides: more, pager
 Filename: ./less_643+rb1_iphoneos-arm64e.deb
-Size: 145136
-MD5sum: 3b0ee00e821072d5aafbf6bbf5820f0d
-SHA256: 1d467e2629f6a248146d578743e348ae08c9fdc7d54706455c3fe79bffb6a41b
+Size: 145070
+MD5sum: 98609de7292dfdf8efdc2224873dc1e2
+SHA256: b086f290516b26c632e09def8decae94f13743a487f12739a21ed9bd97b4dfc6
 Description: provides less information than more does
 
 Package: libapt-pkg6.0
@@ -1245,9 +1245,9 @@ Installed-Size: 2780
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libmagic1, libncursesw6, libintl8
 Homepage: https://www.nano-editor.org/
 Filename: ./nano_7.2+rb1_iphoneos-arm64e.deb
-Size: 628698
-MD5sum: 67eb3190da449ba63ac0ca83730ad2ec
-SHA256: 84dbdf3287d33491c164695c4c81816abc826c119d5490cd7e5d3fcb918a4790
+Size: 628536
+MD5sum: b6c6849de074484620cb4da8936c6036
+SHA256: 89d750f2f1c36c29242e9c7bd7f98b9caf87590ceba33b72f3c1722d26297a2e
 Description: Completely free, modern clone of Pico.
  GNU nano is an easy-to-use text editor originally
  designed as a replacement for Pico, the ncurses-based
@@ -1488,9 +1488,9 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Suggests: uikittools-extra (= 2.1.8)
 Breaks: uikittools-extra (<< 2.1.6)
 Filename: ./uikittools_2.1.8+rb1_iphoneos-arm64e.deb
-Size: 77228
-MD5sum: 5187c14f63b3f64eb29529d71bf8b34d
-SHA256: afa4d04450171d9b5ba372041a7f342e8f64da40d9ee7a45afa06193f21acd31
+Size: 77168
+MD5sum: 6868b63b7fe96cd7d2515a773f364a31
+SHA256: c6657e46148c1b9707b07fab1462556ee6437f7b5ce43e968a3f54c92ec80fac
 Description: Command line access for UIKit/LaunchServices/CoreServices
 
 Package: vim
@@ -1502,9 +1502,9 @@ Priority: standard
 Installed-Size: 42660
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6, xxd, libintl8, libsodium23
 Filename: ./vim_9.0.1000+rb1_iphoneos-arm64e.deb
-Size: 8493346
-MD5sum: 99d150052b66ec8d53a6b29f25e7da8c
-SHA256: 516c4b93e222f26ed824369454b55bba18c32041512343824cc11328986646ee
+Size: 8493642
+MD5sum: 68d6600b2878cbe8ee0f177778dc88c8
+SHA256: 96f0fcb408993aa4732ca6748a2c1b1e050ace8e8c034d6770e0fc232f245899
 Description: Vi IMproved - enhanced vi editor
  Vim is an almost compatible version of the UNIX editor Vi.
  .
@@ -1762,7 +1762,7 @@ Installed-Size: 12192
 Pre-Depends: debianutils (>= 4.11.2)
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6, libpcre1, debianutils (>= 4.11.2)
 Filename: ./zsh_5.9-2+rb1_iphoneos-arm64e.deb
-Size: 2214406
-MD5sum: 97a3db6eb03c869b87be7cfb2cbd6a32
-SHA256: 1024cee70b423d444c5f049720bfefed5a60a50ccb7bf35ccdec8324fa90b180
+Size: 2213430
+MD5sum: b22252c3dbbc8f009304fa6677f43b6e
+SHA256: 7964ddee83a2828c9ad6466de49707dcf2792e0c5450b50f78ba3f2e6d8c1c1a
 Description: a shell with interactive features

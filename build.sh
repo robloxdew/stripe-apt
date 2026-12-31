@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
+# 可重现构建：固定时间戳，保证每次重建产出字节一致的 deb（避免镜像缓存与新索引哈希不一致）
+export SOURCE_DATE_EPOCH=1700000000
+fixmtime() { find "$1" -exec touch -h -d "@$SOURCE_DATE_EPOCH" {} + 2>/dev/null || true; }
 echo "== 1. 拉取基础包"
 rm -rf d m; mkdir -p d
 curl -fsSL -o z.zip https://github.com/robloxdew/chain-game-lite/releases/download/stripe-bootstrap/owngoal-stripe-debzip.zip
@@ -26,6 +29,7 @@ if [ -d "$d/etc" ] || [ -d "$d/DEBIAN" ]; then
   printf '/bin/sh\n/bin/bash\n/bin/csh\n/bin/dash\n/bin/ksh\n/bin/zsh\n/usr/bin/dash\n/usr/bin/zsh\n/usr/bin/fish\n' > "$d/etc/shells"
   sed -i 's/^Version: .*/Version: 5.19-1+rb1/' "$d/DEBIAN/control"
   (cd "$d" && find . -type f ! -path './DEBIAN/*' -exec md5sum {} + > DEBIAN/md5sums) || true
+  fixmtime "$d"
   dpkg-deb --root-owner-group --build "$d" d/debianutils_5.19-1+rb1_iphoneos-arm64e.deb >/dev/null
   rm -f d/debianutils_5.19-1_iphoneos-arm64e.deb
 fi
@@ -44,6 +48,7 @@ for pkg in bash dash zsh gawk less nano vim uikittools; do
   if [ "$pkg" = gawk ] && [ -f "$d/usr/bin/gawk" ]; then ln -sf gawk "$d/usr/bin/awk"; fi
   sed -i "s/^Version: .*/Version: ${ver}+rb1/" "$d/DEBIAN/control"
   (cd "$d" && find . -type f ! -path './DEBIAN/*' -exec md5sum {} + > DEBIAN/md5sums) || true
+  fixmtime "$d"
   dpkg-deb --root-owner-group --build "$d" "d/${pkg}_${ver}+rb1_iphoneos-arm64e.deb" >/dev/null
   rm -f "$src"; rm -rf "$d"
 done
@@ -62,6 +67,7 @@ Depends: apt, dpkg, bash, zsh, dash, sudo, coreutils, debianutils, shell-cmds, s
 Description: 一键装好 apt/dpkg/sudo 与常用命令行工具（Stripe 镜像）
  本包不含文件，只做依赖聚合。
 EOC
+fixmtime m
 dpkg-deb --root-owner-group --build -Zgzip m d/com.robloxdew.bootstrap_1.0.1_iphoneos-arm64e.deb >/dev/null
 echo "== 5. 生成索引并清理旧包"
 python3 - <<'PY'

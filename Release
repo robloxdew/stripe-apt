@@ -6,10 +6,10 @@ Codename: ios
 Architectures: iphoneos-arm64e iphoneos-arm64 appletvos-arm64e
 Components: main
 Description: OwnGoal Stripe 基础包 + 常用工具 加速镜像
-Date: Thu, 31 Dec 2026 18:06:02 UTC
+Date: Thu, 31 Dec 2026 18:15:52 UTC
 MD5Sum:
- 9bf617cf0eb12a24f2e881a7d820eeea 70222 Packages
- e8bb7ec5b2256d8cb0b0286f47f0a263 22055 Packages.gz
+ 6bb5e8d5a925efdda007eb52831b971c 70222 Packages
+ 62db5def696ff4078eab6440b84f4531 22045 Packages.gz
 SHA256:
- 093b7f50ea3170db6a2f482728c90de06bc6833e45bacbd6cbb5c31e5ca2e15e 70222 Packages
- 3e601327d51083e568683a294a51b9ce13c0934be7f9fd389ee00d3b0a485aed 22055 Packages.gz
+ ded5762419d07ebd0bb4d00dbd0b43310a3b371c427025a53a660b700e21742a 70222 Packages
+ fd5701b0bda405796efa1f35c663ff5333ab8502880d4f24415fb2de20dc4701 22045 Packages.gz
