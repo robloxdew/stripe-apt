@@ -1,3 +1,16 @@
+name: build-apt
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/build-apt.yml"
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
       - run: |
           curl -fsSL -o build.sh https://aka.doubaocdn.com/s/LWpcHr1TYX
           bash build.sh
