@@ -17,6 +17,7 @@ for u in \
  https://github.com/owngoal-dev/icli/releases/download/1.2.1/com.icli.icli_1.2.1_iphoneos-arm64e.deb ; do
   curl -fsSL -O --output-dir d "$u" || echo "skip $u"
 done
+for f in d/*.deb; do b=$(basename "$f"); n=$(echo "$b" | sed -E 's/^[0-9]{2}-//'); [ "$b" != "$n" ] && mv "$f" "d/$n"; done
 echo "== 3. 构建元包"
 mkdir -p m/DEBIAN
 cat > m/DEBIAN/control <<'EOC'
