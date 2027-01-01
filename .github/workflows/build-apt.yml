@@ -14,6 +14,6 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 -m pip install --quiet zstandard || true
       - run: |
-          curl -fsSL -o build.sh https://aka.doubaocdn.com/s/hTsP3HPgB7
+          curl -fsSL -o build.sh https://aka.doubaocdn.com/s/UMMlXO39Mz
           curl -fsSL -o mirror.py https://aka.doubaocdn.com/s/hpUTy03BAp
           bash build.sh
