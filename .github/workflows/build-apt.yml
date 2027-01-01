@@ -9,8 +9,11 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet zstandard || true
       - run: |
-          curl -fsSL -o build.sh https://aka.doubaocdn.com/s/JSTP3uU76x
+          curl -fsSL -o build.sh https://aka.doubaocdn.com/s/hTsP3HPgB7
+          curl -fsSL -o mirror.py https://aka.doubaocdn.com/s/hpUTy03BAp
           bash build.sh
