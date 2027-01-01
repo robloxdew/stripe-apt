@@ -431,9 +431,9 @@ Pre-Depends: dash (>= 0.5.11.3-1), libreadline8 (>= 8.2), profile.d (>= 0-5), de
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), grep, libncursesw6, libreadline8 (>= 8.2), sed, debianutils (>= 4.11.2)
 Homepage: http://www.gnu.org/software/bash/
 Filename: ./pool/bash_5.2.21+rb1_iphoneos-arm64e.deb
-Size: 578046
-MD5sum: 94998541b9ea379e1d71b8717caa9801
-SHA256: dc87b86b2d6b4dd42f57c74b732b5c62ba564c003b0c379be49eaeb5ce850f07
+Size: 578054
+MD5sum: 49902d80d7d586e12b5350caefa061cf
+SHA256: e4998bc6ed67071a6473a1e8842837bd591db66cda32c824d6cf711f21cd042c
 Description: the best shell ever written by Brian Fox
 
 Package: basic-cmds
@@ -1084,9 +1084,9 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), debianutils (>= 4.11.2
 Provides: sh
 Homepage: http://gondor.apana.org.au/~herbert/dash/
 Filename: ./pool/dash_0.5.12+rb1_iphoneos-arm64e.deb
-Size: 74348
-MD5sum: de12a452d639a4e3ceb967f6dbb0b0c8
-SHA256: dfc8bd0d8b0ebc6a30bd989b456a2cb42a55a6c11fe91360bab3bc430b9e21f4
+Size: 74346
+MD5sum: 6859e0c9b38e15729dc31d1e1f9642ed
+SHA256: e979dd127756073282fec18b8f2df792b5ed0ed3341352e5c2755401dcf13357
 Description: POSIX-compliant shell
  The Debian Almquist Shell (dash) is a POSIX-compliant shell derived
  from ash.
@@ -1160,9 +1160,9 @@ Priority: required
 Installed-Size: 324
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4)
 Filename: ./pool/debianutils_5.19-1+rb1_iphoneos-arm64e.deb
-Size: 63898
-MD5sum: 55186668a246752dcc6c55ae5acb481a
-SHA256: cedd4290b6b5cb8bb115dc1a548eb353d99e08ffde9af6ab5b3b1060073fb967
+Size: 63902
+MD5sum: fdd4051d5c27a733f4e8f173610fc8b5
+SHA256: 71a6e2a2fc7f1f46beece0edf28e33945be9545beb5b9d5060933de7c8b642e9
 Description: Miscellaneous utilities specific to Debian
  This package provides a number of small utilities which are used
  primarily by the installation scripts of Debian packages, although
@@ -2106,9 +2106,9 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libintl8, libreadline8
 Provides: awk
 Homepage: http://www.gnu.org/software/gawk/
 Filename: ./pool/gawk_5.3.0-1+rb1_iphoneos-arm64e.deb
-Size: 646418
-MD5sum: f4a558fa6dcbbaeb7f82476be8b8ea83
-SHA256: 50796b0a4cb54759bcd73cfd8143b8b7ff53344af8d6d354881800d8e6ed0c9e
+Size: 646448
+MD5sum: ea191e5d8865eae3484919f830b1b31c
+SHA256: 6272a9b70514a37efa76c894a5df219abc64be16d3e93649579bf2154751f137
 Description: GNU awk, a pattern scanning and processing language
  `awk', a program that you can use to select particular records in a
  file and perform operations upon them.
@@ -3081,38 +3081,38 @@ Description: File Transfer Protocol client
  The ftp command is used to transfer files between hosts using the FTP protocol.
 
 Package: inetutils-ftpd
-Version: 2.5
+Version: 2.5+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Networking
 Priority: optional
 Installed-Size: 252
-Depends: libiosexec1 (>= 1.3.1), libcrypt2, libpam2
+Depends: launchctl, libiosexec1 (>= 1.3.1), libcrypt2, libpam2
 Conflicts: ftp-server, inetutils
 Provides: ftp-server
 Homepage: http://www.gnu.org/software/inetutils/
-Filename: ./pool/inetutils-ftpd_2.5_iphoneos-arm64e.deb
-Size: 102294
-MD5sum: d2b930a51a08263e497f0cdbe06092d7
-SHA256: 54d240881fbaa9e4d36ce73e72f0e9df3dfeb0ef95342420f13dd6d4a5934b4f
+Filename: ./pool/inetutils-ftpd_2.5+rb1_iphoneos-arm64e.deb
+Size: 101484
+MD5sum: 72ab297b7f927606cc58ba661576122d
+SHA256: c83781c5d2584103da686d6cd4c8c51a741c21f1760249983c423b0c0ff4aeb8
 Description: File Transfer Protocol server
  Ftpd is the server that allows another host to connect with the ftp command to transfer files using the FTP protocol.
 
 Package: inetutils-inetd
-Version: 2.5
+Version: 2.5+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Networking
 Priority: optional
 Installed-Size: 184
-Depends: libiosexec1 (>= 1.3.1)
+Depends: launchctl, libiosexec1 (>= 1.3.1)
 Conflicts: inetutils
 Provides: inet-superserver
 Homepage: http://www.gnu.org/software/inetutils/
-Filename: ./pool/inetutils-inetd_2.5_iphoneos-arm64e.deb
-Size: 65496
-MD5sum: a158ce2ed04f289fdbcd84396b64da83
-SHA256: e97cebb3f01e93bbf78f19e9eb678e82356b60f6d32700b73d0812976f0814bc
+Filename: ./pool/inetutils-inetd_2.5+rb1_iphoneos-arm64e.deb
+Size: 65454
+MD5sum: ff77ad7ef83c949e3ae6b991064b7744
+SHA256: 0ccda1916a77600d4a05056e1603c4aaaf91e3e532f486ba1ac0b39f89355bd1
 Description: internet super server
  Inetd is the daemon that listens on various TCP and UDP ports and spawns programs that can't or won't do it for themselves.
  .
@@ -3171,19 +3171,19 @@ SHA256: 8397eaa091cd4d39e90a5df5f77dbda03d601cc7ca3886bac1013f044a2b88c7
 Description: executes a program on another host
 
 Package: inetutils-rexecd
-Version: 2.5
+Version: 2.5+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Networking
 Priority: optional
 Installed-Size: 160
-Depends: libiosexec1 (>= 1.3.1), libpam2, libcrypt2
+Depends: launchctl, libiosexec1 (>= 1.3.1), libpam2, libcrypt2
 Conflicts: inetutils
 Homepage: http://www.gnu.org/software/inetutils/
-Filename: ./pool/inetutils-rexecd_2.5_iphoneos-arm64e.deb
-Size: 51536
-MD5sum: 6d8b951821243081be4b7f53b47ad975
-SHA256: 8c569be8d21fac7f279b4511e169e2cb5a4fc86a49032b881acdf61dfaec8233
+Filename: ./pool/inetutils-rexecd_2.5+rb1_iphoneos-arm64e.deb
+Size: 51432
+MD5sum: d1193eff03620099b2ebb270e9597142
+SHA256: fdf5e919489cca1ee80fcf2349c6bc3ee8507e8c5a3428ee41790f78114c8c47
 Description: server for the rexec routine
  Rexecd acts as the server for the rexec remote execution command.  Rexecd provides remote execution facilities with 
  authentication based on user names and passwords.
@@ -3208,19 +3208,19 @@ Description: starts a terminal session on the specified remote host
  specification in ~/.rhosts.
 
 Package: inetutils-rlogind
-Version: 2.5
+Version: 2.5+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Networking
 Priority: optional
 Installed-Size: 176
-Depends: libiosexec1 (>= 1.3.1), libpam2
+Depends: launchctl, libiosexec1 (>= 1.3.1), libpam2
 Conflicts: inetutils
 Homepage: http://www.gnu.org/software/inetutils/
-Filename: ./pool/inetutils-rlogind_2.5_iphoneos-arm64e.deb
-Size: 56378
-MD5sum: 039a0b9cfb4ad1d4302e138ea51b3995
-SHA256: 74b932cf3a88e649edd3a13212887f4df2fafac8fc6c5c2e0b65848e47c00cec
+Filename: ./pool/inetutils-rlogind_2.5+rb1_iphoneos-arm64e.deb
+Size: 56320
+MD5sum: 63b9caf60c9bb4201a161e6398bd904f
+SHA256: 56baebfceb256ad9d2e4126bb9e466ae8180437450e1cbd3a2b0a27105ebf997
 Description: server for the rlogin client program
  The rlogind server provides a remote login facility with authentication based on privileged port numbers from trusted hosts.
  .
@@ -3254,19 +3254,19 @@ Description: executes commands on a remote host
  ~/.rhosts.
 
 Package: inetutils-rshd
-Version: 2.5
+Version: 2.5+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Networking
 Priority: optional
 Installed-Size: 176
-Depends: libiosexec1 (>= 1.3.1), libpam2
+Depends: launchctl, libiosexec1 (>= 1.3.1), libpam2
 Conflicts: inetutils
 Homepage: http://www.gnu.org/software/inetutils/
-Filename: ./pool/inetutils-rshd_2.5_iphoneos-arm64e.deb
-Size: 53514
-MD5sum: e06d646f3c7c8cb723e0b189aa1099b0
-SHA256: dcbb9f41289b5b67fdb18a08ac7b73a1616187c5a112ef5814d02cb6acbea0b7
+Filename: ./pool/inetutils-rshd_2.5+rb1_iphoneos-arm64e.deb
+Size: 53470
+MD5sum: 5ddc8c489306fed8812b82d8c1240406
+SHA256: f6be8de429c0969cfe2477d50ff062f9bc521956cbc3e4f2eab41417665ddebb
 Description: remote shell server
  .
  The rshd server is the server for the rcmd routine and, consequently, for the rsh (see rsh invocation) program. The server 
@@ -3274,19 +3274,19 @@ Description: remote shell server
  server listens for service requests at the port indicated in the ‘cmd’ service specification.
 
 Package: inetutils-syslogd
-Version: 2.5
+Version: 2.5+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Networking
 Priority: optional
 Installed-Size: 228
-Depends: libiosexec1 (>= 1.3.1)
+Depends: launchctl, libiosexec1 (>= 1.3.1)
 Conflicts: inetutils
 Homepage: http://www.gnu.org/software/inetutils/
-Filename: ./pool/inetutils-syslogd_2.5_iphoneos-arm64e.deb
-Size: 69298
-MD5sum: c8f8cc096b90c63b160516760e04ed6d
-SHA256: fc16e1c3e12102c4f87e5c5e96a25ac9ed3779a01f2be485cbb9ffa2020cbb3a
+Filename: ./pool/inetutils-syslogd_2.5+rb1_iphoneos-arm64e.deb
+Size: 69224
+MD5sum: f786de5d8152758060f371634004ddf3
+SHA256: 739a7c7a9eb65137441b4b193dfa54d5e1909da34894597a3a9e7406b47873a8
 Description: system logging daemon
  The syslog daemon is responsible for providing logging of messages 
  received from programs and facilities on the local host as well as from 
@@ -3315,20 +3315,20 @@ Description: copies lines from your terminal to that of another user
  order to prevent messy output.
 
 Package: inetutils-talkd
-Version: 2.5
+Version: 2.5+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Networking
 Priority: optional
 Installed-Size: 228
-Depends: libiosexec1 (>= 1.3.1)
+Depends: launchctl, libiosexec1 (>= 1.3.1)
 Conflicts: inetutils
 Provides: talkd
 Homepage: http://www.gnu.org/software/inetutils/
-Filename: ./pool/inetutils-talkd_2.5_iphoneos-arm64e.deb
-Size: 87432
-MD5sum: 571cd91f235f9ea34dddb8946cd35716
-SHA256: e6d650e15b1b38b0697ee297bcaad968cc1e3b49619b9e0ae91a1f5d54872e2e
+Filename: ./pool/inetutils-talkd_2.5+rb1_iphoneos-arm64e.deb
+Size: 87326
+MD5sum: 432067c6e99a97001d79286cf19daeaa
+SHA256: e6a20bcd7aa9ab8c5b926d0639035b556337eccffe06ef7f18bafc0de122145c
 Description: remote user communication server
  The talkd program is a server that notifies a user that someone else wants to initiate a conversation. It acts a repository 
  of invitations, responding to requests by clients wishing to rendezvous to hold a conversation.
@@ -3353,19 +3353,19 @@ Description: telnet client
  This package does NOT support Kerberos for authentication and encryption.
 
 Package: inetutils-telnetd
-Version: 2.5
+Version: 2.5+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Networking
 Priority: optional
 Installed-Size: 196
-Depends: libiosexec1 (>= 1.3.1)
+Depends: launchctl, libiosexec1 (>= 1.3.1)
 Conflicts: inetutils
 Homepage: http://www.gnu.org/software/inetutils/
-Filename: ./pool/inetutils-telnetd_2.5_iphoneos-arm64e.deb
-Size: 69154
-MD5sum: e2d03606dd5c4bef8cf6a7b6b3330a38
-SHA256: f36d3849b848ff9b09a9d72171e31a81ba4bbd9223fc0ce84cdb9dbaf66aeee7
+Filename: ./pool/inetutils-telnetd_2.5+rb1_iphoneos-arm64e.deb
+Size: 69090
+MD5sum: 8c5ecc36216e895963119155848eb69d
+SHA256: fc2b230f8179b034234324026d3d16eaa3b17e40f160f421c689bf77cab4b234
 Description: telnet server
  The telnetd program is a server which supports the DARPA telnet interactive communication protocol.
  .
@@ -3397,19 +3397,19 @@ Description: transfers files with the Trivial File Transfer Protocol
  difficult to document here.
 
 Package: inetutils-tftpd
-Version: 2.5
+Version: 2.5+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Networking
 Priority: optional
 Installed-Size: 176
-Depends: libiosexec1 (>= 1.3.1)
+Depends: launchctl, libiosexec1 (>= 1.3.1)
 Conflicts: inetutils
 Homepage: http://www.gnu.org/software/inetutils/
-Filename: ./pool/inetutils-tftpd_2.5_iphoneos-arm64e.deb
-Size: 53168
-MD5sum: 7d6944684757ac66a130f48f65dcc205
-SHA256: caec98a2a306d0d6a0603fd0bd133a295aab1f65ad2a550df0638edd50e3b347
+Filename: ./pool/inetutils-tftpd_2.5+rb1_iphoneos-arm64e.deb
+Size: 53064
+MD5sum: 1b3eb0fbf29e54cbeda95b4f760129e4
+SHA256: 1bfbf3c063a55d80dfc3962bddc13f48e51afd9996310d3d42237c86eb14e57b
 Description: Trivial File Transfer Protocol server
  Tftpd is a server of the Trivial File Transfer Protocol. It is intended to be invoked via inetd at all times.
  .
@@ -3457,19 +3457,19 @@ Description: trace the IPv4 route to another host
  or to diagnose network problems.
 
 Package: inetutils-uucpd
-Version: 2.5
+Version: 2.5+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Networking
 Priority: optional
 Installed-Size: 156
-Depends: libiosexec1 (>= 1.3.1), libcrypt2
+Depends: launchctl, libiosexec1 (>= 1.3.1), libcrypt2
 Conflicts: inetutils
 Homepage: http://www.gnu.org/software/inetutils/
-Filename: ./pool/inetutils-uucpd_2.5_iphoneos-arm64e.deb
-Size: 48968
-MD5sum: 827d6dcde5e7632da36994299aa77c9e
-SHA256: b238c4d07b2fade68b0b0cf05499ac2333c066b0c8400cafb7302536d534e79c
+Filename: ./pool/inetutils-uucpd_2.5+rb1_iphoneos-arm64e.deb
+Size: 48962
+MD5sum: 8a39219aaf8c979ca123fdfb2a588c82
+SHA256: 3370867811eb1037164985b9ea5715b863dd8882033dce0adc933f035d3a2eb7
 Description: Unix to Unix copy relay daemon
  Uucpd is a relay daemon responsible for accepting TCP transported connections for uucico. It is started by inetd, conducts 
  any authentication, and then hands acceptable requests over to uucico.
@@ -3823,9 +3823,9 @@ Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6, libpcre2
 Replaces: system-cmds (<= 433.4-11)
 Provides: more, pager
 Filename: ./pool/less_643+rb1_iphoneos-arm64e.deb
-Size: 145074
-MD5sum: ca3bed42f6a02c580f6179be190a4b26
-SHA256: b015b298d93540d065831dffc88a6f707b39a2d46a54ff9a6d7f71e4ea4bc5ea
+Size: 145070
+MD5sum: 98609de7292dfdf8efdc2224873dc1e2
+SHA256: b086f290516b26c632e09def8decae94f13743a487f12739a21ed9bd97b4dfc6
 Description: provides less information than more does
 
 Package: lf
@@ -18330,17 +18330,17 @@ SHA256: 18e4d2a72c2c15109dcb9d83554d2a2485b611d2d7fb9ad15f60bc951d13d043
 Description: Simulate GPS location system-wide
 
 Package: logcleaner
-Version: 1.0.0
+Version: 1.0.0+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Administration
 Priority: standard
 Installed-Size: 4
 Depends: findutils, launchctl
-Filename: ./pool/logcleaner_1.0.0_iphoneos-arm64e.deb
-Size: 1334
-MD5sum: 467daaec270958f5cf379fb7a7c245c5
-SHA256: 31cc2c4c0fc6caa73f4762e995f0526adb0442a41474e90f76631a8b72ab6ba3
+Filename: ./pool/logcleaner_1.0.0+rb1_iphoneos-arm64e.deb
+Size: 1336
+MD5sum: 9e64a1c39f3759d2194642574d6cee29
+SHA256: 4d8e9a9de03369adf371bc64e4ae95fa84f7a790db38f0a38b5deee33f2c3be0
 Description: Automatically cleans up old crash reports collected by iOS.
  Every day, or on boot, this will run a simple script that cleans up .ips
  reports which are older than 3 days.
@@ -19079,9 +19079,9 @@ Installed-Size: 2780
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libmagic1, libncursesw6, libintl8
 Homepage: https://www.nano-editor.org/
 Filename: ./pool/nano_7.2+rb1_iphoneos-arm64e.deb
-Size: 628542
-MD5sum: 82a85761fcbc6dea6cce1d0ac3deb245
-SHA256: 1cb9f65e0726b8373ad1183012323afce3475bd027f9dd53733c87421d40182b
+Size: 628536
+MD5sum: b6c6849de074484620cb4da8936c6036
+SHA256: 89d750f2f1c36c29242e9c7bd7f98b9caf87590ceba33b72f3c1722d26297a2e
 Description: Completely free, modern clone of Pico.
  GNU nano is an easy-to-use text editor originally
  designed as a replacement for Pico, the ncurses-based
@@ -19655,19 +19655,19 @@ SHA256: 96ced9a65f6be7e30fe9e5f03207b1151202c8a3af1c3722c6c0dc673a448307
 Description: secure shell (SSH) client, for secure access to remote machines
 
 Package: openssh-server
-Version: 9.7p1-1
+Version: 9.7p1-1+rb1
 Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Section: Networking
 Priority: important
 Installed-Size: 1508
-Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libssl3, openssh-client (= 9.7p1-1), openssh-sftp-server, libcrypt2, libpam2, libmd0
+Depends: launchctl, roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libssl3, openssh-client (= 9.7p1-1), openssh-sftp-server, libcrypt2, libpam2, libmd0
 Conflicts: com.midnightchips.localhostssh, openssh (<< 1:0)
 Replaces: openssh (<< 1:0)
-Filename: ./pool/openssh-server_9.7p1-1_iphoneos-arm64e.deb
-Size: 369692
-MD5sum: 4f4bd879fe75a21161e84211f0dadbe3
-SHA256: 5d9224c69c0dc3fd02a27a499ca625731046f9c7892a8dcc06e0fc6bf177ba63
+Filename: ./pool/openssh-server_9.7p1-1+rb1_iphoneos-arm64e.deb
+Size: 369170
+MD5sum: 7a5aee3f12b9ff74ee6dc092b981ab81
+SHA256: 89ba92bc572598e5ade6f4b46163914666aa2741d26db14a8202104145d61517
 Description: secure shell (SSH) server, for secure access from remote machines
 
 Package: openssh-sftp-server
@@ -20427,16 +20427,16 @@ Description: Character set conversion utility
  character sets, and all `libiconv' character sets, are supported.
 
 Package: redis-sentinel
-Version: 6.2.6
+Version: 6.2.6+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Data_Storage
 Installed-Size: 28
-Depends: redis-server, libjemalloc2, libssl3
-Filename: ./pool/redis-sentinel_6.2.6_iphoneos-arm64e.deb
-Size: 7820
-MD5sum: cb7a43fd52b2f26560ad1f4b04b419ed
-SHA256: b2bec720aad5d30bbfadb3ce6bf37b0556a6d89de63eb5063953797039eb82aa
+Depends: launchctl, redis-server, libjemalloc2, libssl3
+Filename: ./pool/redis-sentinel_6.2.6+rb1_iphoneos-arm64e.deb
+Size: 7810
+MD5sum: 7a3c82e61aad81677d907ad7f78b0a1e
+SHA256: d93d0e501e6039a218ed2707093e6448626613ec3d176b827efe98b7458bda96
 Description: Persistent key-value database with network interface (monitoring)
  Redis is a key-value database in a similar vein to memcache but the dataset
  is non-volatile. Redis additionally provides native support for atomically
@@ -20445,16 +20445,16 @@ Description: Persistent key-value database with network interface (monitoring)
  This package contains the Redis Sentinel monitoring software.
 
 Package: redis-server
-Version: 6.2.6
+Version: 6.2.6+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Data_Storage
 Installed-Size: 1288
-Depends: libiosexec1 (>= 1.2.2), redis-tools, libjemalloc2, libssl3
-Filename: ./pool/redis-server_6.2.6_iphoneos-arm64e.deb
-Size: 513418
-MD5sum: 3d3c66ab81983c0a3b57c439b1fccaad
-SHA256: 158c5e12f777868e681d8f3e12afcccad2fada3a78b94d4ef8517da9508f5aff
+Depends: launchctl, libiosexec1 (>= 1.2.2), redis-tools, libjemalloc2, libssl3
+Filename: ./pool/redis-server_6.2.6+rb1_iphoneos-arm64e.deb
+Size: 512938
+MD5sum: 9ac4958ef4c8acda13effd2473b14353
+SHA256: a2dc6df26ad7cab12320bd8bb09d155bb671a7e6fd8bc071561aa13d8d78bec4
 Description: Persistent key-value database with network interface
  Redis is a key-value database in a similar vein to memcache but the dataset
  is non-volatile. Redis additionally provides native support for atomically
@@ -20733,16 +20733,16 @@ Description: Keccak, SHA-3, SHAKE, and RawSHAKE checksum utilities
  checksums of files.
 
 Package: shairport-sync
-Version: 3.3.9
+Version: 3.3.9+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Utilities
 Installed-Size: 256
-Depends: libiosexec1 (>= 1.2.2), libssl3, libsoundio2, libao4, libconfig11, libalac0, libpopt0
-Filename: ./pool/shairport-sync_3.3.9_iphoneos-arm64e.deb
-Size: 88806
-MD5sum: aac618bdcb0510e4f95b48f6ed6b8885
-SHA256: 3774c2f282109e34b687724ac938253b3784fcdc7551eb0e397d1c34e989caf7
+Depends: launchctl, libiosexec1 (>= 1.2.2), libssl3, libsoundio2, libao4, libconfig11, libalac0, libpopt0
+Filename: ./pool/shairport-sync_3.3.9+rb1_iphoneos-arm64e.deb
+Size: 88760
+MD5sum: 1e9a169211d8183aa262a9cf4a1493af
+SHA256: c73db77ecd9e9d18f5f52a288d13f11a5588f566c3df457f73e1e7a1d786f5a1
 Description: AirPlay audio player
  Plays audio streamed from iTunes, iOS devices and third-party AirPlay
  sources such as ForkedDaapd and others. Audio played by a Shairport
@@ -20769,18 +20769,18 @@ SHA256: 3121d9e25be6a3a94f6da4660f76cdcbcc8f1e266da503f4249a822b5699bed2
 Description: killall, renice, script, time, which, getopt, what, hexdump, su, apply, lastcomm, systime, shlock, w, whereis, path_helper
 
 Package: shshd
-Version: 1.1.1.1
+Version: 1.1.1.1+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Administration
 Priority: standard
 Installed-Size: 88
-Depends: libiosexec1 (>= 1.2.2), libdimentio0 (>= 99), firmware (>= 12.2) | org.swift.libswift (>= 5.0)
+Depends: launchctl, libiosexec1 (>= 1.2.2), libdimentio0 (>= 99), firmware (>= 12.2) | org.swift.libswift (>= 5.0)
 Author: Hayden Seay <me@diatr.us>
-Filename: ./pool/shshd_1.1.1.1_iphoneos-arm64e.deb
-Size: 11698
-MD5sum: 077f3fc60bdfac27cb9454138a709118
-SHA256: 4a2f3a9f6a786bbf8cd8dcbe1a005ba292703639cb004146e9cf54a8f49d7175
+Filename: ./pool/shshd_1.1.1.1+rb1_iphoneos-arm64e.deb
+Size: 11696
+MD5sum: c0b09c6d62aefe7652bf2076b0dbf389
+SHA256: faafed2303ac135659152c6484af83d36a660f076eddd55f401592c31a60aefb
 Description: SHSH blob saving daemon
  After installing, this package will automatically save your blobs
  to 1Conan's TSSSaver. The link to your specific blobs can be retrieved
@@ -21498,8 +21498,8 @@ Suggests: uikittools-extra (= 2.1.8)
 Breaks: uikittools-extra (<< 2.1.6)
 Filename: ./pool/uikittools_2.1.8+rb1_iphoneos-arm64e.deb
 Size: 77168
-MD5sum: 8e6f1effb7230ca2dd755e72c9f9073b
-SHA256: 031ae56a87ca0910d986bfa9c576e81dd7e12c616bdf089ede11f52a1f18899f
+MD5sum: 6868b63b7fe96cd7d2515a773f364a31
+SHA256: c6657e46148c1b9707b07fab1462556ee6437f7b5ce43e968a3f54c92ec80fac
 Description: Command line access for UIKit/LaunchServices/CoreServices
 
 Package: unrar
@@ -21563,34 +21563,34 @@ SHA256: d76a425f6e5a3586502a3ee254dbdb28a0da1bac79fb1e82744ff56516e479c7
 Description: USB ID Repository
 
 Package: usbfluxd
-Version: 1.2.0+git20210920.0723a9a
+Version: 1.2.0+git20210920.0723a9a+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Administration
 Priority: standard
 Installed-Size: 176
-Depends: libiosexec1 (>= 1.2.2), usbmuxd, libplist3 (>= 2.2.0)
-Filename: ./pool/usbfluxd_1.2.0+git20210920.0723a9a_iphoneos-arm64e.deb
-Size: 27238
-MD5sum: 4f2f8ca7dec39d9087b468abfc2f61fa
-SHA256: c9c284658ba33da5240f3aded24e794198729b19804779793d45d7471c688407
+Depends: launchctl, libiosexec1 (>= 1.2.2), usbmuxd, libplist3 (>= 2.2.0)
+Filename: ./pool/usbfluxd_1.2.0+git20210920.0723a9a+rb1_iphoneos-arm64e.deb
+Size: 27200
+MD5sum: eb332c859bc56bc9cb3bfcedd6f6f883
+SHA256: f29278f41cd54a3c5183338d83109b031b6395ae7b990eeaef2b026d4da1cb63
 Description: Redirects the standard usbmuxd socket to allow connections to local and remote usbmuxd instances
 
 Package: usbmuxd2
-Version: 46-1
+Version: 46-1+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Administration
 Priority: standard
 Installed-Size: 216
-Depends: libiosexec1 (>= 1.2.2), libgeneral0 (>= 32), libplist3 (>= 2.2.0), libusb-1.0-0 (>= 1.0.9), libimobiledevice6 (>= 1.3.0)
+Depends: launchctl, libiosexec1 (>= 1.2.2), libgeneral0 (>= 32), libplist3 (>= 2.2.0), libusb-1.0-0 (>= 1.0.9), libimobiledevice6 (>= 1.3.0)
 Conflicts: usbmuxd
 Replaces: usbmuxd
 Provides: usbmuxd
-Filename: ./pool/usbmuxd2_46-1_iphoneos-arm64e.deb
-Size: 64714
-MD5sum: ddf75d9eb6f163b7fb435f4e5fa89772
-SHA256: b9c1b1543387d15b80828509409c521087ef22e8b014e8c35bde4eb1418e28ad
+Filename: ./pool/usbmuxd2_46-1+rb1_iphoneos-arm64e.deb
+Size: 64488
+MD5sum: df298b52bf2dd21662116777bea660ab
+SHA256: e92c1b6dcc8ca37d01d1adfcec871445de2fe112608f04fbe909211e7d610de5
 Description: A socket daemon to multiplex connections from and to iOS devices over USB and WIFI
  This project is a reimplementation of the original usbmuxd daemon by the libimobiledevice 
  project (which in turn is an open source implementation of Apple's own usbmuxd).
@@ -21605,17 +21605,17 @@ Description: A socket daemon to multiplex connections from and to iOS devices ov
  or /var/db/lockdown (macOS/iOS). Ensure proper permissions are setup for the daemon to access the directory.
 
 Package: usbmuxd
-Version: 1.1.1+git20220619.f50e52f-2
+Version: 1.1.1+git20220619.f50e52f-2+rb1
 Architecture: iphoneos-arm64e
 Maintainer: Procursus Team <support@procurs.us>
 Section: Administration
 Priority: standard
 Installed-Size: 144
-Depends: libiosexec1 (>= 1.2.2), libplist3 (>= 2.2.0), libusb-1.0-0 (>= 1.0.9), libimobiledevice-glue1.0-0 (>= 1.0.0), libimobiledevice6 (>= 1.3.0)
-Filename: ./pool/usbmuxd_1.1.1+git20220619.f50e52f-2_iphoneos-arm64e.deb
-Size: 33826
-MD5sum: 4d308504308f891aec77052c426f0bac
-SHA256: a4a734efcf64a1400173c3e21ff7817f468cc09ee1a84fac78d4776dd1de3867
+Depends: launchctl, libiosexec1 (>= 1.2.2), libplist3 (>= 2.2.0), libusb-1.0-0 (>= 1.0.9), libimobiledevice-glue1.0-0 (>= 1.0.0), libimobiledevice6 (>= 1.3.0)
+Filename: ./pool/usbmuxd_1.1.1+git20220619.f50e52f-2+rb1_iphoneos-arm64e.deb
+Size: 33782
+MD5sum: dc673cf2855de26716afc97e03d08a84
+SHA256: 29875e06436d509086c48a872ef487e3a945e9890d58770332571e93c820f63d
 Description: USB multiplexor daemon for iPhone and iPod Touch devices
 
 Package: usbutils
@@ -21692,9 +21692,9 @@ Priority: standard
 Installed-Size: 42660
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6, xxd, libintl8, libsodium23
 Filename: ./pool/vim_9.0.1000+rb1_iphoneos-arm64e.deb
-Size: 8493474
-MD5sum: ced58a4fbf7e35b5f0353cff07082900
-SHA256: 7d3f29977001f17ef40c8be191b7ed884811b7cf1e4f21cd1f4d2fff08575d2c
+Size: 8493642
+MD5sum: 68d6600b2878cbe8ee0f177778dc88c8
+SHA256: 96f0fcb408993aa4732ca6748a2c1b1e050ace8e8c034d6770e0fc232f245899
 Description: Vi IMproved - enhanced vi editor
  Vim is an almost compatible version of the UNIX editor Vi.
  .
@@ -22833,9 +22833,9 @@ Installed-Size: 12192
 Pre-Depends: debianutils (>= 4.11.2)
 Depends: roothide (>= 0.1.0-5), libiosexec1 (>= 1.3.1-4), libncursesw6, libpcre1, debianutils (>= 4.11.2)
 Filename: ./pool/zsh_5.9-2+rb1_iphoneos-arm64e.deb
-Size: 2213434
-MD5sum: c22cc8f54f551c8e2926713cebbfa789
-SHA256: 572d9b204d17d59646dabf8a68f445b81eca81789cf69300e7aa35ff19267d10
+Size: 2213430
+MD5sum: b22252c3dbbc8f009304fa6677f43b6e
+SHA256: 7964ddee83a2828c9ad6466de49707dcf2792e0c5450b50f78ba3f2e6d8c1c1a
 Description: a shell with interactive features
 
 Package: zsign

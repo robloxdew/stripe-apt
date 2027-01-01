@@ -6,10 +6,10 @@ Codename: ios
 Architectures: iphoneos-arm64e iphoneos-arm64 appletvos-arm64e
 Components: main
 Description: OwnGoal Stripe 基础包 + Procursus 镜像 + 常用工具
-Date: Fri, 01 Jan 2027 01:20:28 UTC
+Date: Fri, 01 Jan 2027 02:04:16 UTC
 MD5Sum:
- 5e00cd139c40b98265db2945cafa7644 897731 Packages
- a082228d8a4ca95157a894ad6bd45e59 226299 Packages.gz
+ c1498a38a3a6d54ce29710db4c3b012a 898081 Packages
+ e26a2d6ac6006b8fda56cc79f36cd1be 226387 Packages.gz
 SHA256:
- 7adefe1a763deaf9dc74636718b2f15feb58242aa8c00114c3c2e88b068e70ae 897731 Packages
- cb5b97eabcf7d71af745d061eb32528c1147562a19cd29f429f5336041876316 226299 Packages.gz
+ 9dae43bc4acea49212a1d996c8e266ca24012f5ab400bbc78aeaf963c56b2ed4 898081 Packages
+ b874401475b463465901c6ff86a590945bab7772de3b68a795c9ec78b27c6ef3 226387 Packages.gz
