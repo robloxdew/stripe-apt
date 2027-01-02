@@ -1,0 +1,1580 @@
+Package: apt
+Priority: required
+Section: Packaging
+Maintainer: Procursus Team <support@procurs.us>
+Architecture: iphoneos-arm64
+Version: 2.9.4-1
+Pre-Depends: dpkg (>= 1.14.25-8), system-cmds (>= 854.40.2-2)
+Depends: libiosexec1 (>= 1.3.1), libapt-pkg6.0 (= 2.9.4-1), libgnutls30, gpgv, dpkg (>= 1.19.0), coreutils, procursus-keyring
+Replaces: apt1.8, apt1.4, libapt, libapt-pkg5.0, apt-lib, apt-key
+Conflicts: apt7 (<<1:0), apt1.4 (<<1:0), apt1.8, libapt-pkg5.0 (<<1:0), libapt (<<1:0), apt-key (<<1:0)
+Provides: apt1.8 (= 1:0), apt-lib (= 1:0), libapt (=1:0), apt-key (= 1:0)
+Description: commandline package manager
+ This package provides commandline tools for searching and
+ managing as well as querying information about packages
+ as a low-level access to all features of the libapt-pkg library.
+Installed-Size: 4916
+Filename: pool/apt_2.9.4-1_iphoneos-arm64.deb
+Size: 1417374
+MD5sum: 16464e0be44b547eda8e6a54a1dd7a58
+SHA256: 909670f0b0dcc445c6540e7c58a89c219f11d1a187e13c0a67726463036f33c5
+
+Package: bash
+Version: 5.2.21+rb1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Pre-Depends: dash (>= 0.5.11.3-1), libreadline8 (>= 8.2), profile.d (>= 0-5), debianutils (>= 4.11.2)
+Depends: launchctl, libiosexec1 (>= 1.3.1), grep, libncursesw6, libreadline8 (>= 8.2), sed, debianutils (>= 4.11.2)
+Section: Terminal_Support
+Priority: optional
+Homepage: http://www.gnu.org/software/bash/
+Description: the best shell ever written by Brian Fox
+Installed-Size: 4704
+Filename: pool/bash_5.2.21+rb1_iphoneos-arm64.deb
+Size: 801812
+MD5sum: f8b06a00124d217e3fdfb1c55a04d286
+SHA256: af934fa20d094795b08eb0529a3248b8e2afad6dd0c37ce7cb976b9ae222e24f
+
+Package: ca-certificates
+Version: 20240604
+Architecture: all
+Maintainer: Procursus Team <support@procurs.us>
+Section: Utilities
+Priority: optional
+Multi-Arch: foreign
+Description: Common CA certificates
+ Contains the certificate authorities shipped with Mozilla's browser to allow SSL-based applications to check for the authenticity of SSL connections.
+ .
+ Please note that Procursus can neither confirm nor deny whether the certificate authorities whose certificates are included in this package have in any way been audited for trustworthiness or RFC 3647 compliance. Full responsibility to assess them belongs to the local system administrator.
+Installed-Size: 232
+Filename: pool/ca-certificates_20240604_all.deb
+Size: 128772
+MD5sum: 3e3ddecf0aa9e740301dee4a3a405542
+SHA256: 03835a9bbf25478e4d9255fe1497030fe4a340310948fb31e5c41fd863f66e16
+
+Package: chariz-keyring
+Version: 2021.07.18
+Replaces: procursus-keyring (<< 2020.05.09-1)
+Conflicts: procursus-keyring (<< 2020.05.09-1)
+Architecture: all
+Maintainer: Procursus Team <support@procurs.us>
+Section: Keyrings
+Priority: optional
+Description: GnuPG keys for the Chariz repository
+Installed-Size: 4
+Filename: pool/chariz-keyring_2021.07.18_all.deb
+Size: 3282
+MD5sum: 3e69bec9f95436a8a8347e59bc02f374
+SHA256: f35bfbefa72aff92c323815084fba914dcaafc0a1c24b6f8b4352a44a4cede9b
+
+Package: com.robloxdew.bootstrap-full
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: robloxdew <robloxdew@users.noreply.github.com>
+Section: System
+Priority: optional
+Name: 完整命令行环境
+Author: robloxdew
+Depends: apt, dpkg, bash, dash, coreutils, debianutils, diffutils, findutils, grep, sed, gawk, gzip, tar, xz-utils, less, ncurses-bin, ca-certificates, curl, wget, profile.d, shell-cmds, system-cmds, file-cmds, libiosexec1, launchctl, zsh, sudo, openssh-server, nano, vim, htop, git, ncurses-term, psmisc, unzip, zip, make
+Description: 完整命令行环境
+ 在 com.robloxdew.bootstrap 之上再加 zsh/sudo/openssh/git/vim/htop。
+Filename: pool/com.robloxdew.bootstrap-full_1.0.0_iphoneos-arm64.deb
+Size: 864
+MD5sum: 76355a0414c75e715fd838abd8979aa3
+SHA256: 9c74b334fb95c0ef4d87935a163587edaf8c97a7c8bb090ef6c6fac7f2a0c4df
+
+Package: com.robloxdew.bootstrap
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: robloxdew <robloxdew@users.noreply.github.com>
+Section: System
+Priority: optional
+Name: 基础命令行环境
+Author: robloxdew
+Depends: apt, dpkg, bash, dash, coreutils, debianutils, diffutils, findutils, grep, sed, gawk, gzip, tar, xz-utils, less, ncurses-bin, ca-certificates, curl, wget, profile.d, shell-cmds, system-cmds, file-cmds, libiosexec1, launchctl
+Description: 基础命令行环境
+ 一键装好 apt/dpkg/curl 与常用命令行工具（rootless，装在 /var/jb）。本包不含文件，只做依赖聚合。
+Filename: pool/com.robloxdew.bootstrap_1.0.0_iphoneos-arm64.deb
+Size: 882
+MD5sum: 5ad45648973f54aa3c244f5a5f031929
+SHA256: e322056e08ca6ebd2a4f23e053547afb059e80ef8e01633c5fd8c4ea1ed18481
+
+Package: coreutils
+Version: 9.5
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), sh, profile.d, libssl3, libintl8 (>= 0.20.0), libgmp10, libcrypt2
+Conflicts: coreutils-bin (<<1:0), shell-cmds (<< 207.40.1), text-cmds (<< 1:0), file-cmds (<< 272.250.1-1), system-cmds (<< 854.40.2-3)
+Replaces: netatalk (<= 2.0.3-6), coreutils-bin, shell-cmds (<< 207.40.1), text-cmds (<< 1:0), file-cmds (<< 272.250.1-1)
+Provides: md5sum, sha1sum, coreutils-bin (=9.5), dirname, kill, mktemp, su
+Section: Utilities
+Priority: standard
+Homepage: http://www.gnu.org/software/coreutils/
+Description: GNU core utilities
+ This package contains the basic file, shell and text manipulation
+ utilities which are expected to exist on every operating system.
+ .
+ Specifically, this package includes: 
+ arch base64 basename cat chcon chgrp chmod chown chroot cksum comm cp
+ csplit cut date dd df dir dircolors dirname du echo env expand expr
+ factor false flock fmt fold groups head hostid id install join link ln
+ logname ls md5sum mkdir mkfifo mknod mktemp mv nice nl nohup nproc numfmt
+ od paste pathchk pinky pr printenv printf ptx pwd readlink realpath rm 
+ rmdir runcon sha*sum seq shred sleep sort split stat stty sum sync tac 
+ tail tee test timeout touch tr true truncate tsort tty uname unexpand 
+ uniq unlink users vdir wc who whoami yes
+Installed-Size: 26652
+Filename: pool/coreutils_9.5_iphoneos-arm64.deb
+Size: 2870216
+MD5sum: fcf08213ba536dd5ba3495a18e95c2d0
+SHA256: 74f6507a44c4886d25d2d76194b37df6780868ee4f82384cdafd3bfcea729e8f
+
+Package: curl
+Version: 8.7.1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libcurl4 (= 8.7.1), libc-ares2, libnghttp2-14, libidn2-0, librtmp1, libgmp10, libgnutls30, libhogweed6, libnettle8, libssh2-1, libssl3, libzstd1, libbrotli1
+Section: Networking
+Priority: standard
+Homepage: http://curl.haxx.se/
+Description: command line tool for transferring data with URL syntax
+ curl is a command line tool for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, POP3, POP3S, RTMP, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET and TFTP.
+ .
+ curl supports SSL certificates, HTTP POST, HTTP PUT, FTP uploading, HTTP form based upload, proxies, cookies, user+password authentication (Basic, Digest, NTLM, Negotiate, kerberos...), file transfer resume, proxy tunneling and a busload of other useful tricks.
+Installed-Size: 364
+Filename: pool/curl_8.7.1_iphoneos-arm64.deb
+Size: 198660
+MD5sum: 2439d49d319d838212d8c3573316897e
+SHA256: c5d33cee82fc216beccd09d7a7722f20043151b1c2e69ff544b048dcff7634f5
+
+Package: dash
+Essential: yes
+Version: 0.5.12+rb1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Pre-Depends: debianutils (>= 4.11.2)
+Depends: launchctl, libiosexec1 (>= 1.2.2), debianutils (>= 4.11.2), libedit0
+Provides: sh
+Section: Terminal_Support
+Priority: required
+Homepage: http://gondor.apana.org.au/~herbert/dash/
+Description: POSIX-compliant shell
+ The Debian Almquist Shell (dash) is a POSIX-compliant shell derived
+ from ash.
+ .
+ Since it executes scripts faster than bash, and has fewer library
+ dependencies (making it more robust against software or hardware
+ failures), it is used as the default system shell on Debian systems.
+Installed-Size: 188
+Filename: pool/dash_0.5.12+rb1_iphoneos-arm64.deb
+Size: 80132
+MD5sum: 826cd3fc6f99c03d78f27cf72c8b9f6e
+SHA256: c311c13b362421c96fb0e9acc61dcbcbd5ee949328139be74bc51c4e2e29908e
+
+Package: debianutils
+Version: 5.19+rb1
+Architecture: iphoneos-arm64
+Essential: yes
+Maintainer: Procursus Team <support@procurs.us>
+Section: Utilities
+Priority: required
+Description: Miscellaneous utilities specific to Debian
+ This package provides a number of small utilities which are used
+ primarily by the installation scripts of Debian packages, although
+ you may use them directly.
+ .
+ The specific utilities included are:
+ add-shell remove-shell run-parts
+Depends: launchctl, libiosexec1 (>= 1.3.1)
+Installed-Size: 352
+Filename: pool/debianutils_5.19+rb1_iphoneos-arm64.deb
+Size: 71458
+MD5sum: 6e67c9746e84d62af765880c1064d76c
+SHA256: adc5150beb1176422105f8e3805844bcee0bcb68bd0f68d84d617e89255545d6
+
+Package: diffutils
+Version: 3.10
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libintl8
+Section: Development
+Priority: important
+Multi-Arch: foreign
+Homepage: http://www.gnu.org/software/diffutils/
+Description: compare two files for differences
+Installed-Size: 1944
+Filename: pool/diffutils_3.10_iphoneos-arm64.deb
+Size: 334510
+MD5sum: a3c3e3889a25b96e2a4bace0e1b81a52
+SHA256: 64c76afd2de914fdf178ab17fbd1dfff045f9942d1b6367efe305849e8dd52fc
+
+Package: dpkg
+Version: 1.22.6
+Architecture: iphoneos-arm64
+Essential: yes
+Maintainer: Procursus Team <support@procurs.us>
+Pre-Depends: tar (>= 1.23), libintl8 (>= 0.20)
+Depends: libiosexec1 (>= 1.3.1), sh, coreutils, diffutils, tar, liblzma5 (>= 5.2.5), libintl8, libz-ng2, libzstd1, libmd0
+Section: Packaging
+Priority: required
+Homepage: http://wiki.debian.org/Teams/Dpkg
+Description: package maintainance tools from Debian
+Installed-Size: 6292
+Filename: pool/dpkg_1.22.6_iphoneos-arm64.deb
+Size: 1238342
+MD5sum: 86d629c01d73b5a7f429005028f54a30
+SHA256: 525ec7efe4585ee21c7a056356f35b1b8c885cc1b7175a727514eb11d1ba16c8
+
+Package: file-cmds
+Version: 430.100.5
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Utilities
+Priority: important
+Description: chflags, compress, ipcrm, ipcs, pax
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 624
+Filename: pool/file-cmds_430.100.5_iphoneos-arm64.deb
+Size: 91196
+MD5sum: bf998e3553432456f24ab5f388e3832b
+SHA256: 9bf82679db1f561cf8ee583be93f3062e0ec68428a5781442553766b58c52875
+
+Package: findutils
+Version: 4.9.0-1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Replaces: shell-cmds (<< 207.40.1)
+Conflicts: shell-cmds (<< 207.40.1)
+Depends: libiosexec1 (>= 1.3.1), sh, sed, shell-cmds, libintl8
+Section: Utilities
+Priority: important
+Multi-Arch: foreign
+Homepage: http://www.gnu.org/software/findutils/
+Description: indexes and searches filesystems
+Installed-Size: 1912
+Filename: pool/findutils_4.9.0-1_iphoneos-arm64.deb
+Size: 412404
+MD5sum: 537455278b0b6af4eba61ad316b3448e
+SHA256: 8bf0dd02c5ae06730c639bd4c821e9b7375dbfec1330c701d4e98249ec8d4dd0
+
+Package: gawk
+Version: 5.3.0+rb1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Provides: awk
+Depends: launchctl, libiosexec1 (>= 1.3.1), libintl8, libreadline8, libmpfr6, libgmp10
+Section: Utilities
+Priority: important
+Multi-Arch: foreign
+Homepage: http://www.gnu.org/software/gawk/
+Description: GNU awk, a pattern scanning and processing language
+ `awk', a program that you can use to select particular records in a
+ file and perform operations upon them.
+ .
+ Gawk is the GNU Project's implementation of the AWK programming language.
+ It conforms to the definition of the language in the POSIX 1003.2 Command
+ Language And Utilities Standard. This version in turn is based on the
+ description in The AWK Programming Language, by Aho, Kernighan, and
+ Weinberger, with the additional features defined in the System V Release
+ 4 version of UNIX awk. Gawk also provides more recent Bell Labs awk
+ extensions, and some GNU-specific extensions.
+Installed-Size: 3888
+Filename: pool/gawk_5.3.0+rb1_iphoneos-arm64.deb
+Size: 1130822
+MD5sum: feb064a551bcbcd22754934b855850fd
+SHA256: f49b20afea6b990a0b4cf735e36a9717c88247d1b26747ee825aa2a87fddd10a
+
+Package: git
+Version: 2.39.1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.2.2), libcurl4, libssl3, libintl8, libpcre2-8-0, libidn2-0, firmware (>= 14.0) | libexpat1, pager
+Section: Data_Storage
+Priority: optional
+Description: fast, scalable, distributed revision control system
+ Git is popular version control system designed to handle very large
+ projects with speed and efficiency; it is used for many high profile
+ open source projects, most notably the Linux kernel.
+ .
+ Git falls in the category of distributed source code management tools.
+ Every Git working directory is a full-fledged repository with full
+ revision tracking capabilities, not dependent on network access or a
+ central server.
+Installed-Size: 29680
+Filename: pool/git_2.39.1_iphoneos-arm64.deb
+Size: 5887110
+MD5sum: 47c74acd68bf2f62b9f14b55d8d224eb
+SHA256: 297ac51e0f01fa9f1b5c60128b05f80a796781475f651bb83e42f795bb1f07e1
+
+Package: gpgv
+Maintainer: Procursus Team <support@procurs.us>
+Architecture: iphoneos-arm64
+Version: 2.4.5
+Depends: libiosexec1 (>= 1.3.1), libassuan0, libgcrypt20 (>= 1.10.3), libgpg-error0, libintl8, libnpth0
+Conflicts: gnupg2, gnupg (<< 2.4.5)
+Replaces: gnupg2
+Section: Security
+Priority: standard
+Description: GNU privacy guard - signature verification tool
+ GnuPG is GNU's tool for secure communication and data storage.
+ .
+ gpgv is actually a stripped-down version of gpg which is only able
+ to check signatures. It is somewhat smaller than the fully-blown gpg
+ and uses a different (and simpler) way to check that the public keys
+ used to make the signature are valid. There are no configuration
+ files and only a few options are implemented.
+Installed-Size: 480
+Filename: pool/gpgv_2.4.5_iphoneos-arm64.deb
+Size: 214830
+MD5sum: f044cf9e21a64e8bf93a332149438e59
+SHA256: 8ced6e6dfbb3a114218595791e2e1b1cfeb9708ffffde119df7536883d37eead
+
+Package: grep
+Version: 3.11
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Replaces: text-cmds (<< 1:0)
+Conflicts: text-cmds (<< 1:0)
+Depends: libiosexec1 (>= 1.3.1), libpcre2-8-0
+Section: Utilities
+Priority: important
+Multi-Arch: foreign
+Homepage: http://www.gnu.org/software/grep/
+Description: searches files for regular expressions
+Installed-Size: 1124
+Filename: pool/grep_3.11_iphoneos-arm64.deb
+Size: 307558
+MD5sum: bb87f68952a42c300836f1fe47c8f5fb
+SHA256: b48717f707dda9619073933a1175322136aeecbb06d3ceb3bf7b9f0632c69b98
+
+Package: gzip
+Version: 1.13
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Archiving
+Priority: standard
+Multi-Arch: foreign
+Homepage: http://www.gzip.org/
+Description: GNU compression utilities
+ This package provides the standard GNU file compression utilities, which
+ are also the default compression tools for Debian.  They typically operate
+ on files with names ending in '.gz', but can also decompress files ending
+ in '.Z' created with 'compress'.
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 324
+Filename: pool/gzip_1.13_iphoneos-arm64.deb
+Size: 115108
+MD5sum: c4791b7860544296c5ebfbe86da4b939
+SHA256: e9a31cf2e7616e22c5db0cb66a86306c295561c82503bf7474f058971ea0bce2
+
+Package: havoc-keyring
+Version: 2022.06.03
+Architecture: all
+Maintainer: Procursus Team <support@procurs.us>
+Section: Keyrings
+Priority: optional
+Description: GnuPG keys for the Havoc repository
+Installed-Size: 4
+Filename: pool/havoc-keyring_2022.06.03_all.deb
+Size: 1156
+MD5sum: 7485a8b796aa01565b49628f621c6150
+SHA256: 769f69d1b8ec8b29a2327404647fcde65d78a770c36968c84ce75192da92fc49
+
+Package: htop
+Version: 3.3.0
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libncursesw6 (>= 6.0)
+Section: Administration
+Priority: important
+Description: interactive processes viewer
+ Htop is an ncursed-based process viewer similar to top, but it allows one to scroll the list vertically and horizontally to see all processes and their full command lines.
+ .
+ Tasks related to processes (killing, renicing) can be done without entering their PIDs.
+Installed-Size: 316
+Filename: pool/htop_3.3.0_iphoneos-arm64.deb
+Size: 102840
+MD5sum: e30c3435108c4cccff80db77b175544e
+SHA256: 076b41031679720faa24c00270ccdbe4ad02f84c98054d0de4b404224c62e6d4
+
+Package: launchctl
+Essential: yes
+Priority: required
+Section: System
+Maintainer: Procursus Team <support@procurs.us>
+Architecture: iphoneos-arm64
+Version: 1:1.2.0
+Homepage: https://github.com/ProcursusTeam/launchctl
+Description: Tells launchd what to do
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 152
+Filename: pool/launchctl_1:1.2.0_iphoneos-arm64.deb
+Size: 51976
+MD5sum: b23c53f036cd3c34d65d5b5ef56aac86
+SHA256: b8f715bc0cbccae2adac1d208707c760130568fbc3387054f4c981564bdd8bda
+
+Package: less
+Maintainer: Procursus Team <support@procurs.us>
+Architecture: iphoneos-arm64
+Version: 643+rb1
+Depends: launchctl, libiosexec1 (>= 1.3.1), libncursesw6, libpcre2-8-0
+Replaces: system-cmds (<= 433.4-11)
+Provides: more, pager
+Section: Utilities
+Priority: important
+Description: provides less information than more does
+Installed-Size: 536
+Filename: pool/less_643+rb1_iphoneos-arm64.deb
+Size: 168454
+MD5sum: 2bcc336db7a465ee94de28472b6d29cb
+SHA256: 07b69106450b4286e66e79baf2f4d1c81a9d5489d42e5da9496edaf91214d67b
+
+Package: libapt-pkg6.0
+Priority: required
+Section: Libraries
+Maintainer: Procursus Team <support@procurs.us>
+Architecture: iphoneos-arm64
+Version: 2.9.4-1
+Depends: libiosexec1 (>= 1.3.1), libgcrypt20, liblz4-1, liblzma5 (>= 5.2.5), libxxhash0, libzstd1
+Replaces: apt1.8, apt1.4, libapt, libapt-pkg5.0, apt-lib, apt-key, apt (<< 2.1.10-2)
+Conflicts: apt7 (<<1:0), apt1.4 (<<1:0), apt1.8 (<<1:0), libapt-pkg5.0 (<<1:0), libapt (<<1:0), apt-key (<<1:0), apt (<< 2.1.10-2)
+Provides: libapt-pkg (=2.9.4-1)
+Description: commandline package manager
+ This package provides commandline tools for searching and
+ managing as well as querying information about packages
+ as a low-level access to all features of the libapt-pkg library.
+Installed-Size: 3068
+Filename: pool/libapt-pkg6.0_2.9.4-1_iphoneos-arm64.deb
+Size: 1152248
+MD5sum: 0b24faafe20204d538d06b2afbcdedcd
+SHA256: 6cd725bb75f428262d286e034fd0495ae58601d5bc57866fbf71a24dd48125b7
+
+Package: libassuan0
+Version: 2.5.7
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libgpg-error0
+Section: Libraries
+Priority: optional
+Description: IPC library for the GnuPG components
+ Libassuan is a small library implementing the so-called "Assuan
+ protocol". This protocol is used for IPC between most newer GnuPG
+ components. Both server and client side functions are provided.
+Installed-Size: 172
+Filename: pool/libassuan0_2.5.7_iphoneos-arm64.deb
+Size: 47052
+MD5sum: 5cb2a37485395b1770a055f1d3b23fc9
+SHA256: 848095df3ecf714fdea2b0e198605c9749b439000a8a9f840a96ba2950f064da
+
+Package: libbrotli1
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Development
+Priority: optional
+Homepage: https://www.brotli.org/
+Description: Shared libraries for the Brotli compression format
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 988
+Filename: pool/libbrotli1_1.1.0_iphoneos-arm64.deb
+Size: 428024
+MD5sum: dff17b11fe421f21c87e92bfb363c89e
+SHA256: 3a9e02d4b2b0ab03a4d9b3ab42d692dfe44b3badee837d67022862011e626dda
+
+Package: libc-ares2
+Version: 1.31.0
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Development
+Priority: optional
+Homepage: https://c-ares.haxx.se/
+Description: Shared libraries for the c-ares asynchronous name resolver library.
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 188
+Filename: pool/libc-ares2_1.31.0_iphoneos-arm64.deb
+Size: 63608
+MD5sum: 8e7a43e86587582ce9fbcdc65fc1ccf8
+SHA256: 5a5c4237c330670be67b69055554f738389df629397b968e52b7ae2266b57a41
+
+Package: libcrypt2
+Version: 4.4.36
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Libraries
+Priority: optional
+Description: libcrypt shared library
+ libxcrypt is a modern library for one-way hashing of passwords.
+ It supports DES, MD5, NTHASH, SUNMD5, SHA-2-256, SHA-2-512, and
+ bcrypt-based password hashes
+ It provides the traditional Unix 'crypt' and 'crypt_r' interfaces,
+ as well as a set of extended interfaces like 'crypt_gensalt'.
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 252
+Filename: pool/libcrypt2_4.4.36_iphoneos-arm64.deb
+Size: 102910
+MD5sum: b61154961681af02414b7d086af96c8b
+SHA256: 93dd7e17654f064a15f86b40053ccae4493804a1f6bf46eb9946e58005c98ba7
+
+Package: libcurl4
+Version: 8.7.1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libcurl4 (= 8.7.1), libc-ares2, libnghttp2-14, libidn2-0, librtmp1, libgmp10, libgnutls30, libhogweed6, libnettle8, libssh2-1, libssl3, libzstd1, libbrotli1
+Replaces: curl (<< 8.7.1)
+Conflicts: curl (<< 8.7.1)
+Section: Libraries
+Priority: standard
+Homepage: http://curl.haxx.se/
+Description: easy-to-use client-side URL transfer library (OpenSSL flavour)
+ libcurl is an easy-to-use client-side URL transfer library, supporting DICT, FILE, FTP, FTPS, GOPHER, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, POP3, POP3S, RTMP, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET and TFTP.
+ .
+ libcurl supports SSL certificates, HTTP POST, HTTP PUT, FTP uploading, HTTP form based upload, proxies, cookies, user+password authentication (Basic, Digest, NTLM, Negotiate, Kerberos), file transfer resume, http proxy tunneling and more!
+ .
+ libcurl is free, thread-safe, IPv6 compatible, feature rich, well supported, fast, thoroughly documented and is already used by many known, big and successful companies and numerous applications.
+ . 
+ SSL support is provided by OpenSSL
+Installed-Size: 596
+Filename: pool/libcurl4_8.7.1_iphoneos-arm64.deb
+Size: 245770
+MD5sum: f5ecade698bdd6acc9269f7293e8bb48
+SHA256: f8067a85c0eca420439f08377cab6011a7480496cba6b8b96a32364c1ea301f3
+
+Package: libedit0
+Version: 3.1-20230828
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Libraries
+Priority: optional
+Depends: libiosexec1 (>= 1.3.1), libncursesw6 (>= 6.0)
+Description: BSD editline and history libraries
+ Command line editor library provides generic line editing,
+ history, and tokenization functions.
+ .
+ It slightly resembles GNU readline.
+Installed-Size: 216
+Filename: pool/libedit0_3.1-20230828_iphoneos-arm64.deb
+Size: 82192
+MD5sum: 35d2e71828a7fe8c78d3310054696df2
+SHA256: 6d68cf1db4fb317fe27c215da6e534ac73991193647baf54ee94761703166833
+
+Package: libffi8
+Maintainer: Procursus Team <support@procurs.us>
+Architecture: iphoneos-arm64
+Version: 3.4.6
+Section: Libraries
+Priority: optional
+Multi-Arch: foreign
+Description: Foreign Function Interface library runtime
+ A foreign function interface is the popular name for the interface that
+ allows code written in one language to call code written in another
+ language.
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 108
+Filename: pool/libffi8_3.4.6_iphoneos-arm64.deb
+Size: 8436
+MD5sum: 981a16261160f3d3c96c5c6ea4d13002
+SHA256: f8044beff2ecb507e319823b73aa38c35476995e5c5d5c8d1b6f0256bedc43fa
+
+Package: libgcrypt20
+Version: 1.10.3
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libgpg-error0 (>= 1.37)
+Section: Libraries
+Priority: optional
+Multi-Arch: foreign
+Description: LGPL cryptographic algorithm library (Libraries)
+Replaces: gcrypt, libgcrypt
+Conflicts: gcrypt (<<1:0), libgcrypt (<<1:0)
+Provides: gcrypt (=1.10.3), libgcrypt (=1.10.3)
+Installed-Size: 856
+Filename: pool/libgcrypt20_1.10.3_iphoneos-arm64.deb
+Size: 396280
+MD5sum: dc13227614d721533876d5d8b3811998
+SHA256: 7882440a8a6575e7776d7d38ff304dbd0dd3286aa75fe1298e69ff9440c3e1c3
+
+Package: libgmp10
+Version: 6.3.0
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Libraries
+Priority: optional
+Homepage: https://gmplib.org/
+Description: Multiprecision arithmetic library
+ GNU MP is a programmer's library for arbitrary precision
+ arithmetic (ie, a bignum package).  It can operate on signed
+ integer, rational, and floating point numeric types.
+ .
+ It has a rich set of functions, and the functions have a regular
+ interface.
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 576
+Filename: pool/libgmp10_6.3.0_iphoneos-arm64.deb
+Size: 292388
+MD5sum: 5e3e0f9115bc375e872e6b8812177bef
+SHA256: 833e5094d518b7529faae34324432c871effb5b73a5bdbb25e8e3eed4e1a1e50
+
+Package: libgnutls30
+Maintainer: Procursus Team <support@procurs.us>
+Architecture: iphoneos-arm64
+Version: 3.8.5
+Provides: gnutls (= 1:0)
+Conflicts: gnutls (<< 1:0)
+Replaces: gnutls (<< 1:0)
+Depends: libiosexec1 (>= 1.3.1), libintl8 (>= 0.20.0), libgmp10, libidn2-0, libunistring5, libnettle8, libhogweed6, libp11-kit0, libtasn1-6, libzstd1, libbrotli1
+Section: Libraries
+Priority: optional
+Homepage: http://www.gnu.org/software/gnutls/
+Description: GNU TLS library - main runtime library
+ GnuTLS is a portable library which implements the Transport Layer
+ Security (TLS 1.0, 1.1, 1.2, 1.3) and Datagram
+ Transport Layer Security (DTLS 1.0, 1.2) protocols.
+ .
+ GnuTLS features support for:
+  - certificate path validation, as well as DANE and trust on first use.
+  - the Online Certificate Status Protocol (OCSP).
+  - public key methods, including RSA and Elliptic curves, as well as password
+    and key authentication methods such as SRP and PSK protocols.
+  - all the strong encryption algorithms, including AES and Camellia.
+  - CPU-assisted cryptography with VIA padlock and AES-NI instruction sets.
+  - HSMs and cryptographic tokens, via PKCS #11.
+ .
+ This package contains the main runtime library.
+Installed-Size: 1908
+Filename: pool/libgnutls30_3.8.5_iphoneos-arm64.deb
+Size: 793044
+MD5sum: c2bd668072de879abaf28aed57ed0f81
+SHA256: 18ed7953a5202fcd8390090748e6eba2693b54129483c1f57922106c0c3af4df
+
+Package: libgpg-error0
+Version: 1.48
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libintl8
+Section: Libraries
+Priority: optional
+Description: GnuPG development runtime library
+ Library that defines common error values, messages, and common
+ runtime functionality for all GnuPG components.  Among these are GPG,
+ GPGSM, GPGME, GPG-Agent, libgcrypt, pinentry, SmartCard Daemon and
+ possibly more in the future.
+ .
+ It will likely be renamed "gpgrt" in the future.
+Installed-Size: 216
+Filename: pool/libgpg-error0_1.48_iphoneos-arm64.deb
+Size: 74422
+MD5sum: 07a4a25b0d4e5bb3f352f75930e1af0b
+SHA256: 9940eda397ae56cc1f6a2742a844693d9bfd040e2bad8b4873f4a3c89a499f26
+
+Package: libhogweed6
+Version: 3.9.1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libgmp10, libnettle8 (= 3.9.1)
+Section: Libraries
+Priority: optional
+Homepage: http://www.lysator.liu.se/~nisse/nettle/
+Description: low level cryptographic library (public-key cryptos)
+Installed-Size: 320
+Filename: pool/libhogweed6_3.9.1_iphoneos-arm64.deb
+Size: 216186
+MD5sum: 634733246e3ab4ba08e979845abb8238
+SHA256: 7f0ecec64c20427f005eec38440ba6b4eb0eb2869770d0ef40ab60f8a5794d81
+
+Package: libidn2-0
+Version: 2.3.7
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libintl8, libunistring5
+Replaces: libidn2 (<< 2.3.7)
+Conflicts: libidn2 (<< 2.3.7)
+Provides: libidn2 (= 2.3.7)
+Section: Libraries
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://www.gnu.org/software/libidn/#libidn2
+Description: Internationalized domain names (IDNA2008/TR46) library
+Installed-Size: 380
+Filename: pool/libidn2-0_2.3.7_iphoneos-arm64.deb
+Size: 92072
+MD5sum: 4552e77dc0de0a59a299143ad9104bff
+SHA256: 351e7aa408a817b51008fac60528e8f0a1c3f7bddfba0e4af6e6178b9e4d6bb1
+
+Package: libintl8
+Essental: yes
+Version: 0.22
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: System
+Homepage: http://www.gnu.org/software/gettext/
+Description: internationalization helper for strings
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 208
+Filename: pool/libintl8_0.22_iphoneos-arm64.deb
+Size: 86762
+MD5sum: b1765f0f3f0c94e41866ce6f868e2c2c
+SHA256: cf92de8901afdd365c2a5e9ced2e55d20c762e7d52e81fe6850f6a56c904763a
+
+Package: libiosexec1
+Essential: yes
+Version: 1.3.1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Libraries
+Priority: required
+Homepage: http://github.com/ProcursusTeam/libiosexec
+Description: shim for execve w/ shell script support
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 76
+Filename: pool/libiosexec1_1.3.1_iphoneos-arm64.deb
+Size: 9312
+MD5sum: fe55e63c546937714501a1e5c8637c69
+SHA256: fa219a841c7852a293e62f1fce83fc975f272b4875e258575943d4b6d6df10d3
+
+Package: liblz4-1
+Maintainer: Procursus Team <support@procurs.us>
+Architecture: iphoneos-arm64
+Version: 1.9.4
+Conflicts: lz4 (<< 1.9.4)
+Section: Libraries
+Priority: important
+Homepage: http://tukaani.org/lzma/
+Description: Fast LZ compression algorithm library - runtime
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 164
+Filename: pool/liblz4-1_1.9.4_iphoneos-arm64.deb
+Size: 63988
+MD5sum: 2f3110570b86db9e00e2e60dd39c3fdb
+SHA256: b4a08fbd8bdb92ecbf7d4ef47b612aed84a31e15ad48d93fdcc9419337b3527b
+
+Package: liblzma5
+Version: 5.4.4
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Replaces: xz, lzma
+Conflicts: xz (<<1:0), lzma (<<3:0)
+Section: Libraries
+Priority: standard
+Homepage: https://tukaani.org/xz/
+Description: XZ-format compression library
+ XZ is the successor to the Lempel-Ziv/Markov-chain Algorithm
+ compression format, which provides memory-hungry but powerful
+ compression (often better than bzip2) and fast, easy decompression.
+ .
+ The native format of liblzma is XZ; it also supports raw (headerless)
+ streams and the older LZMA format used by lzma. (For 7-Zip's related
+ format, use the p7zip package instead.)
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 232
+Filename: pool/liblzma5_5.4.4_iphoneos-arm64.deb
+Size: 116662
+MD5sum: deabe401717dcd4f408a26f5fe7db130
+SHA256: 9c6c606fe1bf1f7546f24f13e29dcc595e0e9be652cc3b28bc3ddf232b46879d
+
+Package: libmagic1
+Maintainer: Procursus Team <support@procurs.us>
+Architecture: iphoneos-arm64
+Version: 5.45
+Replaces: file (<< 5.45)
+Conflicts: file (<< 5.45)
+Depends: libiosexec1 (>= 1.3.1), liblzma5 (>= 5.2.5)
+Section: Libraries
+Priority: important
+Description: Recognize the type of data in a file using "magic" numbers - library
+ This library can be used to classify files according to magic number
+ tests. It implements the core functionality of the file command.
+Installed-Size: 8512
+Filename: pool/libmagic1_5.45_iphoneos-arm64.deb
+Size: 366608
+MD5sum: 15174199937a60b680fa737b713cd5cd
+SHA256: 83200dace878f824eb49ec82f11649d7af5e296a1a73c39836fff823ef3449d0
+
+Package: libmd0
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Libraries
+Priority: optional
+Description: message digest functions from BSD systems - shared library
+ The libmd library provides various message digest ("hash") functions,
+ as found on various BSDs on a library with the same name and with a
+ compatible API.
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 100
+Filename: pool/libmd0_1.1.0_iphoneos-arm64.deb
+Size: 23378
+MD5sum: 91b3ef4167a0a2842abc674b51298803
+SHA256: 3c7644b30fd6498b995ed73763b5667f7183a986efdace8309aa8731421cc507
+
+Package: libmpfr6
+Version: 4.1.0
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.2.2), libgmp10
+Section: Libraries
+Priority: optional
+Homepage: https://www.mpfr.org
+Description: multiple precision floating-point computation
+ MPFR provides a library for multiple-precision floating-point computation
+ with correct rounding.  The computation is both efficient and has a
+ well-defined semantics. It copies the good ideas from the
+ ANSI/IEEE-754 standard for double-precision floating-point arithmetic
+ (53-bit mantissa).
+Installed-Size: 516
+Filename: pool/libmpfr6_4.1.0_iphoneos-arm64.deb
+Size: 208510
+MD5sum: 00d950373b088328fb3930e66ff6aeac
+SHA256: f1f3207a095591c4b3fda250032bba2bc29f913ade170bc2510658898b986a12
+
+Package: libncursesw6
+Version: 6.4
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.2.2), ncurses-term (= 6.4)
+Provides: ncurses (= 6.4)
+Replaces: ncurses (<< 6.4)
+Conflicts: ncurses (<< 6.4)
+Section: Libraries
+Priority: required
+Description: shared libraries for terminal handling (wide character support)
+Installed-Size: 776
+Filename: pool/libncursesw6_6.4_iphoneos-arm64.deb
+Size: 394734
+MD5sum: 6c00725346fab2c9089ea881f1120bd1
+SHA256: 55fc8a78f478bcc44fea6f28fd857ea2f2559f64a2a4f57d21fe9f2bb5683a47
+
+Package: libnettle8
+Version: 3.9.1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Libraries
+Priority: optional
+Homepage: http://www.lysator.liu.se/~nisse/nettle/
+Description: low level cryptographic library (symmetric and one-way cryptos)
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 348
+Filename: pool/libnettle8_3.9.1_iphoneos-arm64.deb
+Size: 186514
+MD5sum: c95be4686a09b1c0fdd9147719bf0c2b
+SHA256: cc55855e561cfac794950518a35dbb1d8eb84325de9e8d5d9f3a810de3a19766
+
+Package: libnghttp2-14
+Version: 1.61.0
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Libraries
+Priority: standard
+Homepage: https://nghttp2.org/
+Description: library implementing HTTP/2 protocol (shared library)
+ This is an implementation of the Hypertext Transfer Protocol version
+ 2 in C. The framing layer of HTTP/2 is implemented as a reusable C
+ library.
+ .
+ This package installs a shared library.
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 196
+Filename: pool/libnghttp2-14_1.61.0_iphoneos-arm64.deb
+Size: 56402
+MD5sum: d27644cce3c6864312714197558124ff
+SHA256: 5652b9d9fd9f22bd75a30b17654308c7663ad0cea286612e16fd21e71fb16d14
+
+Package: libnpth0
+Version: 1.7
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Conflicts: gnupth, npth (<< 1.7)
+Replaces: npth (<< 1.7)
+Provides: npth (= 1.7)
+Section: Libraries
+Priority: optional
+Multi-Arch: foreign
+Description: replacement for GNU Pth using system threads
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 84
+Filename: pool/libnpth0_1.7_iphoneos-arm64.deb
+Size: 8100
+MD5sum: 249d2b5157c094664bfbdb3523bc30fe
+SHA256: 479a00544060e433835b52cba90845c95903e3667930b72aaa6a434a2d507b68
+
+Package: libp11-kit0
+Version: 0.25.3
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Conflicts: p11-kit (<< 0.25.3)
+Replaces: p11-kit (<< 0.25.3)
+Depends: libiosexec1 (>= 1.3.1), libintl8, libffi8, ca-certificates
+Section: Libraries
+Priority: standard
+Multi-Arch: foreign
+Homepage: https://p11-glue.github.io/p11-glue/p11-kit.html
+Description: library for loading and coordinating access to PKCS#11 modules - runtime
+ The p11-kit library provides a way to load and enumerate Public-Key
+ Cryptography Standard #11 modules, along with a standard configuration
+ setup for installing PKCS#11 modules so that they're discoverable. It
+ also solves problems with coordinating the use of PKCS#11 by different
+ components or libraries living in the same process.
+ .
+ This package contains the shared library required for applications loading
+ and accessing PKCS#11 modules.
+Installed-Size: 1140
+Filename: pool/libp11-kit0_0.25.3_iphoneos-arm64.deb
+Size: 169012
+MD5sum: 0d361bcd250948ba70aee4c1543d3a9d
+SHA256: f675fcd7b55a81678dba0516d1a3062ba5e7f6234ca27bae32d349274544d010
+
+Package: libpam-modules
+Version: 1000.0
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.0), libpam2
+Section: Administration
+Description: Pluggable Authentication Modules for PAM
+ This package completes the set of modules for PAM. It includes the
+  pam_unix.so module as well as some specialty modules.
+Installed-Size: 616
+Filename: pool/libpam-modules_1000.0_iphoneos-arm64.deb
+Size: 42122
+MD5sum: f159d587dbd3361c43a5eeb01b43db2d
+SHA256: b46abd78deed752cc037993b12b4b17d6591b137c131f4e57a793ae05d7bf8f0
+
+Package: libpam2
+Version: 20230627
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libpam-modules
+Section: Administration
+Description: Pluggable Authentication Modules library
+ Contains the shared library for OpenPAM, a library that enables the
+ local system administrator to choose how applications authenticate users.
+ In other words, without rewriting or recompiling a PAM-aware application,
+ it is possible to switch between the authentication mechanism(s) it uses.
+ One may entirely upgrade the local authentication system without touching
+ the applications themselves.
+Installed-Size: 104
+Filename: pool/libpam2_20230627_iphoneos-arm64.deb
+Size: 20114
+MD5sum: b3ee5492e6afb52a1e78ae37e4b7c108
+SHA256: 322667722c013ac94f887de75050ae0b58b1669ed6e280412a6cf71323fb4d06
+
+Package: libpcre1
+Version: 8.45-1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Replaces: pcre, libpcre
+Provides: pcre (= 1:0), libpcre (= 8.45-1)
+Conflicts: pcre (<< 1:0), libpcre (<< 1:0)
+Section: Libraries
+Priority: standard
+Multi-Arch: foreign
+Description: Old Perl 5 Compatible Regular Expression Library - runtime library
+ This is a library of functions to support regular expressions whose syntax 
+ and semantics are as close as possible to those of the Perl 5 language.
+ .
+ New packages should use the newer pcre2 packages, and existing
+ packages should migrate to pcre2.
+ .
+ This package contains the runtime library.
+Depends: libiosexec1 (>= 1.2.2)
+Installed-Size: 460
+Filename: pool/libpcre1_8.45-1_iphoneos-arm64.deb
+Size: 156212
+MD5sum: 47ed3e368f4db7b5fc477af9f3e12701
+SHA256: b59bc333af810459ec5a52ea745081caed66a51e706b213400f6f93d36ada4ff
+
+Package: libpcre2-8-0
+Version: 10.43
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Replaces: pcre2, libpcre2
+Provides: pcre2 (= 1:0), libpcre2 (= 10.43)
+Conflicts: pcre2 (<< 1:0), libpcre2 (<< 1:0)
+Section: Libraries
+Priority: standard
+Multi-Arch: foreign
+Description: New Perl Compatible Regular Expression Library- 8 bit runtime files
+ This is PCRE2, the new implementation of PCRE, a library of functions
+ to support regular expressions whose syntax and semantics are as
+ close as possible to those of the Perl 5 language. New projects
+ should use this library in preference to the older library.
+ .
+ This package contains the 8 bit runtime library.
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 556
+Filename: pool/libpcre2-8-0_10.43_iphoneos-arm64.deb
+Size: 197954
+MD5sum: a16a1a15cd7633849c22e234185f13c5
+SHA256: 88b18464ee570e9efda89843a2e0255fa5793dd95c934eeebe1ccd128c6e976e
+
+Package: libreadline8
+Version: 8.2.0-1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Provides: readline (= 8.2.0-1)
+Replaces: readline (<< 8.2.0-1)
+Conflicts: readline (<< 8.2.0-1)
+Depends: libiosexec1 (>= 1.2.2), libncursesw6
+Section: Libraries
+Priority: required
+Description: GNU readline and history libraries, run-time libraries
+Installed-Size: 428
+Filename: pool/libreadline8_8.2.0-1_iphoneos-arm64.deb
+Size: 135244
+MD5sum: ad06885388bc069613cd3529d0163159
+SHA256: 90dba95d506418631aa613192dead6d6950c658b95c86845c12e95cbd5d74748
+
+Package: librtmp1
+Version: 2.4+20151223.gitfa8646d.1-1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libgnutls30, libhogweed6, libnettle8, libgmp10
+Section: Libraries
+Priority: standard
+Description: toolkit for RTMP streams (shared library)
+ A small dumper for media content streamed over the RTMP protocol (like BBC's
+ iPlayer high quality streams). Supplying an RTMP URL will result in a dumped
+ flv file, which can be played/transcoded with standard tools.
+ .
+ This package contains the shared libraries, header files needed by
+ programs that want to use librtmp.
+Installed-Size: 200
+Filename: pool/librtmp1_2.4+20151223.gitfa8646d.1-1_iphoneos-arm64.deb
+Size: 64834
+MD5sum: 0ed9f1127e2b208d4d65e96f682afc4b
+SHA256: f1afc471f38632a52d0b5d0d0b6c00359bbb1d2f7d258aa84c2306f8b49790b1
+
+Package: libsodium23
+Maintainer: Procursus Team <support@procurs.us>
+Architecture: iphoneos-arm64
+Version: 1.0.18
+Section: Libraries
+Description: Network communication, cryptography and signaturing library
+ NaCl (pronounced "salt") is a new easy-to-use high-speed software library for
+ network communication, encryption, decryption, signatures, etc.
+ .
+ NaCl's goal is to provide all of the core operations needed to build
+ higher-level cryptographic tools.
+ .
+ Sodium is a portable, cross-compilable, installable, packageable fork of NaCl,
+ with a compatible API.
+Homepage: https://doc.libsodium.org/
+Depends: libiosexec1 (>= 1.2.2)
+Installed-Size: 256
+Filename: pool/libsodium23_1.0.18_iphoneos-arm64.deb
+Size: 97982
+MD5sum: 33dbb933999247dde9c6d70bc601da73
+SHA256: 4d034ad915f20f345d2319aaae81ffea539f9e3e4fe259c7d30a2253fecb781d
+
+Package: libssh2-1
+Version: 1.11.0
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libssl3
+Section: Libraries
+Priority: optional
+Homepage: https://www.libssh2.org/
+Description: SSH2 client-side library
+Replaces: libssh2 (<< 1.11.0)
+Conflicts: libssh2 (<< 1.11.0)
+Provides: libssh2 (= 1.11.0)
+Installed-Size: 348
+Filename: pool/libssh2-1_1.11.0_iphoneos-arm64.deb
+Size: 177366
+MD5sum: 2da3afa9cb0d19e1820b93c1d6ec4b44
+SHA256: c96917bb23fa1fda08cf8a19c0ac5bfda023699f25adc37fc48b16dbd0954b9d
+
+Package: libssl3
+Version: 3.2.1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), ca-certificates
+Section: Libraries
+Priority: standard
+Description: Secure Sockets Layer toolkit - shared libraries
+ This package is part of the OpenSSL project's implementation of the SSL
+ and TLS cryptographic protocols for secure communication over the
+ Internet.
+ .
+ It provides the libssl and libcrypto shared libraries.
+Installed-Size: 5056
+Filename: pool/libssl3_3.2.1_iphoneos-arm64.deb
+Size: 2202956
+MD5sum: 0f28287c301a0022af074ada001dacdc
+SHA256: 2758e00db68fc77757f63d6f6d9bc9903aafab9b6548af52e4b7d6fa9d8bdec4
+
+Package: libtasn1-6
+Version: 4.19.0
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Replaces: libtasn1 (<< 1:0)
+Conflicts: libtasn1 (<< 1:0)
+Provides: libtasn1 (= 4.19.0)
+Section: Libraries
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://www.gnu.org/software/libtasn1
+Description: Manage ASN.1 structures (runtime)
+ Manage ASN1 (Abstract Syntax Notation One) structures.
+ The main features of this library are:
+   * on-line ASN1 structure management that doesn't require any C code
+     file generation.
+   * off-line ASN1 structure management with C code file generation
+     containing an array.
+   * DER (Distinguish Encoding Rules) encoding
+   * no limits for INTEGER and ENUMERATED values
+ .
+ This package contains runtime libraries.
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 132
+Filename: pool/libtasn1-6_4.19.0_iphoneos-arm64.deb
+Size: 44354
+MD5sum: 366d6e4d413156069b3b5a147c5444d7
+SHA256: a14c0c3a9bd7d7bd49ec1c09e090ea33a96fd35e89926e9a839f361117640b19
+
+Package: libunistring5
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Libraries
+Priority: optional
+Multi-Arch: foreign
+Description: Unicode string library for C
+Homepage: https://www.gnu.org/software/libunistring/
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 1828
+Filename: pool/libunistring5_1.2_iphoneos-arm64.deb
+Size: 554646
+MD5sum: 5416b7b8869d9d39f7c363e804645df5
+SHA256: bb4a113a8b5b572429ce19d8f5c763aa25679942a9cdbad81462bcba176397c6
+
+Package: libxxhash0
+Version: 0.8.2
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Libraries
+Description: shared library for xxhash
+ xxHash is an Extremely fast Hash algorithm, running at RAM speed limits.
+ It successfully completes the SMHasher test suite which evaluates collision,
+ dispersion and randomness qualities of hash functions. Code is highly portable,
+ and hashes are identical on all platforms (little / big endian).
+ .
+ This package contains the shared library.
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 56
+Filename: pool/libxxhash0_0.8.2_iphoneos-arm64.deb
+Size: 11188
+MD5sum: 9c5d8eb52afba6e848e608855f93d28e
+SHA256: 6d85b7d8284f688d31954e8296673fc2ff291cc6e0f587e409283c0eb7120e4b
+
+Package: libz-ng2
+Version: 2.1.6
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Libraries
+Priority: standard
+Description: next gen zlib compression library - runtime
+ next generation zlib library implementing the deflate compression method
+ found in gzip and PKZIP. This package includes the shared library.
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 168
+Filename: pool/libz-ng2_2.1.6_iphoneos-arm64.deb
+Size: 52152
+MD5sum: a46972c27ec73dca55575265e02112ad
+SHA256: d598f9ef668e48508539c3f4a7858bc584c6b91cb2a513d53b99dd07d90bfb35
+
+Package: libzstd1
+Section: Libraries
+Maintainer: Procursus Team <support@procurs.us>
+Architecture: iphoneos-arm64
+Version: 1.5.5
+Depends: libiosexec1 (>= 1.2.2), liblz4-1, liblzma5 (>= 5.2.5)
+Description: fast lossless compression algorithm
+ Zstd, short for Zstandard, is a fast lossless compression algorithm, targeting
+ real-time compression scenarios at zlib-level compression ratio.
+ .
+ This package contains the shared library.
+Installed-Size: 668
+Filename: pool/libzstd1_1.5.5_iphoneos-arm64.deb
+Size: 251542
+MD5sum: 90d144ad83e95430e735c67b9b338600
+SHA256: 67e44abb830a25b8419abaa913e016f8c78861ec900e898ffde1bcf12dfc9119
+
+Package: make
+Maintainer: Procursus Team <support@procurs.us>
+Architecture: iphoneos-arm64
+Version: 4.4.1
+Depends: libiosexec1 (>= 1.3.1), libintl8
+Section: Development
+Priority: important
+Description: utility for directing compilation
+ GNU Make is a utility which controls the generation of executables
+ and other target files of a program from the program's source
+ files. It determines automatically which pieces of a large program
+ need to be (re)created, and issues the commands to (re)create
+ them. Make can be used to organize any task in which targets (files)
+ are to be automatically updated based on input files whenever the
+ corresponding input is newer --- it is not limited to building
+ computer programs. Indeed, Make is a general purpose dependency
+ solver.
+Installed-Size: 1644
+Filename: pool/make_4.4.1_iphoneos-arm64.deb
+Size: 442026
+MD5sum: 89e8467a6852c94fd74981138d584eb7
+SHA256: d0be002057cc1c5e1c91c1bcd0044b71994d827f4aa39bef4e5f93e74df8f9fc
+
+Package: nano
+Version: 7.2+rb1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: launchctl, libiosexec1 (>= 1.2.2), libmagic1, libncursesw6, libintl8
+Section: Text_Editors
+Priority: standard
+Homepage: https://www.nano-editor.org/
+Description: Completely free, modern clone of Pico.
+ GNU nano is an easy-to-use text editor originally
+ designed as a replacement for Pico, the ncurses-based
+ editor from the non-free mailer package Pine (itself now
+ available under the Apache License as Alpine). However,
+ GNU nano also implements many features missing ih Pico,
+ including:
+ - Undo/redo
+ - Line numbering
+ - Syntax coloring
+ - Soft-wrapping of overlong lines
+ - Selecting text by holding Shift
+ - Interactive search and replace
+ - A go-to line (and column) command
+ - Support for multiple file buffers
+ - Auto-identation
+ - Tab completion of filenames and search terms
+ - Toggling features while running
+ - Full internationalization support
+Installed-Size: 2760
+Filename: pool/nano_7.2+rb1_iphoneos-arm64.deb
+Size: 1051304
+MD5sum: e13e55c2e43859f327b4ab677a61eca1
+SHA256: ccec854796c0d88af83c0145e32dcf95252c826028790af7dc5452250df951af
+
+Package: ncurses-bin
+Version: 6.4
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.2.2), libncursesw6 (= 6.4)
+Replaces: ncurses (<< 6.4)
+Conflicts: ncurses (<< 6.4)
+Section: Utilities
+Priority: important
+Description: terminal-related programs and man pages
+Installed-Size: 820
+Filename: pool/ncurses-bin_6.4_iphoneos-arm64.deb
+Size: 366016
+MD5sum: e16f31a86e60828b5c7beeb873d95335
+SHA256: c493f0eba7e4c546a3c7a3243922d33a9a9d525ba9b9dc256b819fa836c82735
+
+Package: ncurses-term
+Version: 6.4
+Architecture: all
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libncursesw6 (= 6.4)
+Replaces: ncurses (<< 6.4)
+Conflicts: ncurses (<< 6.4)
+Section: System
+Priority: required
+Description: This package contains terminfo data files to support most types of terminals.
+Installed-Size: 7452
+Filename: pool/ncurses-term_6.4_all.deb
+Size: 548274
+MD5sum: a6e84690782d3810f6ee06cb76cc528d
+SHA256: bf7bbcda060ffb9a23ae5f346e44ae36c306abbdcb01d9dc808b581080bac5d7
+
+Package: openssh-client
+Version: 9.7p1-1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libssl3, libcrypt2, libmd0
+Conflicts: openssh (<< 1:0)
+Replaces: openssh (<< 1:0)
+Section: Networking
+Priority: important
+Description: secure shell (SSH) client, for secure access to remote machines
+Installed-Size: 3688
+Filename: pool/openssh-client_9.7p1-1_iphoneos-arm64.deb
+Size: 740002
+MD5sum: 2c9bb27e220d2b643d6ad1d4fe904e32
+SHA256: deafb689997363b3d86e0f5616c6878299fefb2ad292b6aede4227c2bb64af5d
+
+Package: openssh-server
+Version: 9.7p1-1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libssl3, openssh-client (= 9.7p1-1), openssh-sftp-server, libcrypt2, libpam2, libmd0
+Replaces: openssh (<< 1:0)
+Conflicts: com.midnightchips.localhostssh, openssh (<< 1:0)
+Section: Networking
+Priority: important
+Description: secure shell (SSH) server, for secure access from remote machines
+Installed-Size: 1452
+Filename: pool/openssh-server_9.7p1-1_iphoneos-arm64.deb
+Size: 381412
+MD5sum: 5294820b2cdb147ee5255709c2817e01
+SHA256: 578a172e679c961d2966caaf300bd0a43cfdf0a311741712690cfdb6e16eca54
+
+Package: openssh-sftp-server
+Version: 9.7p1-1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libssl3, openssh-client (= 9.7p1-1), libcrypt2, libmd0
+Conflicts: openssh (<< 1:0)
+Replaces: openssh (<< 1:0)
+Section: Networking
+Priority: important
+Description: secure shell (SSH) sftp server module, for SFTP access from remote machines
+Installed-Size: 160
+Filename: pool/openssh-sftp-server_9.7p1-1_iphoneos-arm64.deb
+Size: 40630
+MD5sum: 9d66c2025e9eeafbbc421d7f34b79157
+SHA256: d31534b270710381ddf5763f38458498c6bfe7308cbe09d1c45a1109d40dfb19
+
+Package: procursus-keyring
+Version: 2020.05.09-4
+Architecture: all
+Essential: yes
+Maintainer: Procursus Team <support@procurs.us>
+Depends: chariz-keyring, havoc-keyring
+Section: Keyrings
+Priority: required
+Description: GnuPG keys for the Procursus repo
+Installed-Size: 4
+Filename: pool/procursus-keyring_2020.05.09-4_all.deb
+Size: 3030
+MD5sum: db4dd5d71207b1fac75b81c0e2386061
+SHA256: a2199d76ddd02d5cc78fb2c86de09e5e7e9730bc621fb9482468b1877f79071b
+
+Package: profile.d
+Priority: standard
+Section: Administration
+Maintainer: Procursus Team <support@procurs.us>
+Architecture: iphoneos-arm64
+Version: 0-7
+Pre-Depends: system-cmds (>=805.220.1)
+Depends: zsh
+Description: makes packaging for /etc/profile reasonable
+Installed-Size: 12
+Filename: pool/profile.d_0-7_iphoneos-arm64.deb
+Size: 1122
+MD5sum: 2b2fe410a35284be0df22c8f8580ee61
+SHA256: ce68383c86d0d568208822777644a533fd8803e324983429938544f1e2eb3d58
+
+Package: sed
+Version: 4.9
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Replaces: text-cmds (<< 1:0)
+Conflicts: text-cmds (<< 1:0)
+Depends: libiosexec1 (>= 1.2.2), libintl8
+Section: Utilities
+Priority: important
+Multi-Arch: foreign
+Homepage: http://www.gnu.org/software/sed/
+Description: edits streams of text using patterns
+Installed-Size: 256
+Filename: pool/sed_4.9_iphoneos-arm64.deb
+Size: 113232
+MD5sum: d7703e24e5a1caa02135cc7f7ca55981
+SHA256: 39089e556c1fb0c286cba4489a46905ad742447a64cd5a46f1727473feaf40d6
+
+Package: shell-cmds
+Version: 278-2
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), libpam2
+Conflicts: coreutils (<< 8.32-9)
+Provides: killall, which
+Section: Administration
+Priority: important
+Description: killall, renice, script, time, which, getopt, what, hexdump, su
+Installed-Size: 1032
+Filename: pool/shell-cmds_278-2_iphoneos-arm64.deb
+Size: 90150
+MD5sum: 9aa4aef507ecba0a1b43cea38195bb02
+SHA256: 56a2df9e8334484b5c4705e3ef49f6168d9452145017eecf478c8b4f64d9ccc5
+
+Package: sudo
+Essential: yes
+Maintainer: Procursus Team <support@procurs.us>
+Architecture: iphoneos-arm64
+Version: 1.9.15p5
+Depends: libiosexec1 (>= 1.3.1), libintl8, libpam2
+Section: Administration
+Priority: required
+Description: temporarily assume root priviledges
+Installed-Size: 5944
+Filename: pool/sudo_1.9.15p5_iphoneos-arm64.deb
+Size: 1275224
+MD5sum: f8b18f035967c4dc556d171272be0d98
+SHA256: 35128df978dd2b68c61ba19f84585daad0702c25e430f46505163b307248f94b
+
+Package: system-cmds
+Version: 979.100.8
+Architecture: iphoneos-arm64
+Essential: yes
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.3.1), file-cmds, libcrypt2, libpam2
+Recommends: vi
+Provides: login, passwd, reboot
+Section: Administration
+Priority: required
+Description: iostat, login, passwd, sync, sysctl, pw
+Installed-Size: 3616
+Filename: pool/system-cmds_979.100.8_iphoneos-arm64.deb
+Size: 333838
+MD5sum: 2d79a3e7287dd76693003a940fb7bfa6
+SHA256: f9ff2e6363b6ffe7511bd9c32f0e3084530fbc59575356bdfd5748e5529cfac8
+
+Package: tar
+Version: 1.35
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Recommends: bzip2, gzip, xz-utils, zstd
+Depends: libiosexec1 (>= 1.3.1), libintl8
+Section: Archiving
+Priority: required
+Homepage: http://www.gnu.org/software/tar/
+Description: tool for making tape archives
+Installed-Size: 2808
+Filename: pool/tar_1.35_iphoneos-arm64.deb
+Size: 769174
+MD5sum: 58ec928940a8629160d94ffc27a62022
+SHA256: ce696b90f2d4edc1740b987c93c9040d02b088f66b6e2955ac5bbb8417ad0202
+
+Package: unzip
+Version: 6.0-28
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Archiving
+Priority: important
+Description: de-compesses files in zip format
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 620
+Filename: pool/unzip_6.0-28_iphoneos-arm64.deb
+Size: 148440
+MD5sum: cf6f3b3a9eeca71a1448ed25f5dbb24e
+SHA256: bb99bb63e5f3a9cac1da17816ed401f3c85c0ad16742943e6f95565a41395da9
+
+Package: vim
+Version: 9.0.1000+rb1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: launchctl, libiosexec1 (>= 1.2.2), libncursesw6, xxd, libintl8, libsodium23
+Section: Text_Editors
+Priority: standard
+Description: Vi IMproved - enhanced vi editor
+ Vim is an almost compatible version of the UNIX editor Vi.
+ .
+ Many new features have been added: multi level undo, syntax highlighting, command line history, on-line help, filename completion, block operations, folding, Unicode support, etc.
+Installed-Size: 42884
+Filename: pool/vim_9.0.1000+rb1_iphoneos-arm64.deb
+Size: 13016376
+MD5sum: 564e4b96a87e416fd2a92051e4e4c6a4
+SHA256: c475c4f731db5ac4c49cd279b2d6804247fc4e8e701193abf0991951d3831745
+
+Package: wget
+Maintainer: Procursus Team <support@procurs.us>
+Architecture: iphoneos-arm64
+Version: 1.24.5
+Depends: libiosexec1 (>= 1.3.1), libssl3, libpcre2-8-0, libintl8, libunistring5, libidn2-0
+Section: Networking
+Priority: important
+Description: retrieves files from the web
+ Wget is a network utility to retrieve files from the web using HTTP(S) and FTP, the two most widely used internet protocols. It works non-interactively, so it will work in the background, after having logged off. The program supports recursive retrieval of web-authoring pages as well as FTP sites -- you can use Wget to make mirrors of archives and home pages or to travel the web like a WWW robot.
+ .
+ Wget works particularly well with slow or unstable connections by continuing to retrieve a document until the document is fully downloaded. Re-getting files from where it left off works on servers (both HTTP and FTP) that support it. Both HTTP and FTP retrievals can be time stamped, so Wget can see if the remote file has changed since the last retrieval and automatically retrieve the new version if it has.
+ .
+ Wget supports proxy servers; this can lighten the network load, speed up retrieval, and provide access behind firewalls.
+Installed-Size: 632
+Filename: pool/wget_1.24.5_iphoneos-arm64.deb
+Size: 281808
+MD5sum: 503acf7f478e2ffcb3bc4934a6e193a9
+SHA256: f524f9e0f215b36dad33616926ac922ab90997ce807d9bec5e0c87e465f47bca
+
+Package: xxd
+Version: 9.0.1000
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: libiosexec1 (>= 1.2.2), libintl8
+Conflicts: vim (<< 8.2.0650)
+Section: Text_Editors
+Priority: standard
+Description: tool to make (or reverse) a hex dump
+ xxd creates a hex dump of a given file or standard input. It can also convert a hex dump back to its original binary form.
+Installed-Size: 116
+Filename: pool/xxd_9.0.1000_iphoneos-arm64.deb
+Size: 32914
+MD5sum: 040b89c3395d2ee35610226a59940d3a
+SHA256: aeb666d4ffbdf74be9b072c273942e57c436719a9b193ec193a25fce42c999bd
+
+Package: xz-utils
+Version: 5.4.4
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Replaces: xz, lzma
+Conflicts: xz (<<1:0), lzma (<<3:0)
+Provides: xz (=1:0), lzma (=3:0)
+Depends: libiosexec1 (>= 1.3.1), liblzma5 (>= 5.4.4), libintl8
+Section: Archiving
+Priority: standard
+Homepage: https://tukaani.org/xz/
+Description: XZ-format compression utilities
+ XZ is the successor to the Lempel-Ziv/Markov-chain Algorithm
+ compression format, which provides memory-hungry but powerful
+ compression (often better than bzip2) and fast, easy decompression.
+ .
+ This package provides the command line tools for working with XZ
+ compression, including xz, unxz, xzcat, xzgrep, and so on. They can
+ also handle the older LZMA format, and if invoked via appropriate
+ symlinks will emulate the behavior of the commands in the lzma
+ package.
+ .
+ The XZ format is similar to the older LZMA format but includes some
+ improvements for general use:
+ .
+  * 'file' magic for detecting XZ files;
+  * crc64 data integrity check;
+  * limited random-access reading support;
+  * improved support for multithreading (not used in xz-utils);
+  * support for flushing the encoder.
+Installed-Size: 900
+Filename: pool/xz-utils_5.4.4_iphoneos-arm64.deb
+Size: 218368
+MD5sum: 01898f1185dcfdbf53bd12e8ab777b2c
+SHA256: 09eca198353c7113619ff2f14f40a5225d87b1bc501500efa80ecc589b55745e
+
+Package: zip
+Version: 3.0-12
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Archiving
+Priority: important
+Multi-Arch: foreign
+Description: standard Windows compression tool
+Depends: libiosexec1 (>= 1.2.2)
+Installed-Size: 592
+Filename: pool/zip_3.0-12_iphoneos-arm64.deb
+Size: 141098
+MD5sum: 42a7dfd2c3ed98df15e7d3bd45ec236a
+SHA256: c0d5973f96b118199055de777e1c4f73d2c9fea66688f3819e68fcd9c5479090
+
+Package: zsh
+Essential: yes
+Version: 5.9+rb1
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Depends: launchctl, libiosexec1 (>= 1.2.2), libncursesw6, libpcre1, debianutils (>= 4.11.2)
+Pre-Depends: debianutils (>= 4.11.2)
+Section: Terminal_Support
+Priority: required
+Description: a shell with interactive features
+Installed-Size: 12052
+Filename: pool/zsh_5.9+rb1_iphoneos-arm64.deb
+Size: 2648126
+MD5sum: 32e8393108b0e8ffa0d05636e3b1eff9
+SHA256: f5d8b416709c749a7ba91cc22ff0397e482124f8edce8e469f23a667f49c486b
