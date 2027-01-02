@@ -1,0 +1,202 @@
+name: rootless apt repo
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: rootless-repo
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: build rootless repo
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/rl && mkdir -p /tmp/rl && cd /tmp/rl
+          cat > ci_build.py <<'PY'
+          # 构建 robloxdew rootless apt 仓库：从 apt.procurs.us 取 iphoneos-arm64 包，剔除会 fork 的维护脚本，出 Packages/Release
+          import os, re, sys, gzip, time, shutil, hashlib, subprocess, urllib.request
+          from concurrent.futures import ThreadPoolExecutor
+          EPOCH = 1700000000
+          os.environ['SOURCE_DATE_EPOCH'] = str(EPOCH)
+          SRC = 'https://apt.procurs.us'
+          WORK = os.path.dirname(os.path.abspath(__file__))
+          POOL = os.path.join(WORK, 'pool'); os.makedirs(POOL, exist_ok=True)
+          idxf = os.path.join(WORK, 'proc.txt')
+          UA = {'User-Agent': 'robloxdew-rootless-repo/1.0 (+https://github.com/robloxdew)'}
+          def fetch(url, dst):
+              req = urllib.request.Request(url, headers=UA)
+              with urllib.request.urlopen(req, timeout=180) as r, open(dst, 'wb') as fh:
+                  shutil.copyfileobj(r, fh)
+          if not os.path.exists(idxf):
+              fetch(SRC + '/dists/1900/main/binary-iphoneos-arm64/Packages', idxf)
+          txt = open(idxf, encoding='utf-8', errors='replace').read()
+          recs = {}; prov = {}
+          for blk in txt.split('\n\n'):
+              d = {}; k = None
+              for l in blk.splitlines():
+                  if l[:1] in ' \t' and k: d[k] += '\n' + l
+                  elif ':' in l:
+                      k, v = l.split(':', 1); d[k.strip()] = v.strip()
+              if 'Package' in d: recs.setdefault(d['Package'], []).append(d)
+          for p in recs: recs[p].sort(key=lambda d: d.get('Version', ''), reverse=True)
+          for p, ds in recs.items():
+              for pv in re.split(r',\s*', ds[0].get('Provides', '') or ''):
+                  pv = pv.split('(')[0].strip()
+                  if pv: prov.setdefault(pv, p)
+          def pick(n): return recs.get(prov.get(n, n), [None])[0]
+          BASE = "apt,dpkg,bash,dash,coreutils,debianutils,diffutils,findutils,grep,sed,gawk,gzip,tar,xz-utils,less,ncurses-bin,ca-certificates,curl,wget,profile.d,shell-cmds,system-cmds,file-cmds,libiosexec1,launchctl"
+          FULL = BASE + ",zsh,sudo,openssh-server,nano,vim,htop,git,ncurses-term,psmisc,unzip,zip,make"
+          need = []; seen = set()
+          def add(n):
+              d = pick(n)
+              if d is None: return False
+              if d['Package'] in seen: return True
+              seen.add(d['Package']); need.append(d)
+              for fld in ('Pre-Depends', 'Depends'):
+                  for dep in re.split(r',\s*', d.get(fld, '') or ''):
+                      dep = dep.strip()
+                      if not dep: continue
+                      for a in [re.split(r'[\s(|]', x.strip())[0] for x in dep.split('|')]:
+                          if a == 'firmware': continue
+                          add(a)
+              return True
+          for b in FULL.split(','): add(b)
+          def dl(d):
+              f = d['Filename'].split('/')[-1]; p = os.path.join(POOL, f)
+              if os.path.exists(p) and os.path.getsize(p) == int(d.get('Size', 0)): return f
+              tmp = p + '.part'
+              fetch(SRC + '/' + d['Filename'], tmp)
+              got = hashlib.sha256(open(tmp, 'rb').read()).hexdigest()
+              if d.get('SHA256') and got != d['SHA256']: raise SystemExit('sha mismatch ' + f)
+              os.replace(tmp, p); return f
+          with ThreadPoolExecutor(max_workers=8) as ex: list(ex.map(dl, need))
+          def ctl(p):
+              if p.endswith('.deb'):
+                  out = subprocess.run(['dpkg-deb', '-f', p], capture_output=True, text=True).stdout
+              else:
+                  out = open(p).read()
+              d = {}; k = None
+              for l in out.splitlines():
+                  if l[:1] in ' \t' and k: d[k] += '\n' + l
+                  elif ':' in l: k, v = l.split(':', 1); d[k.strip()] = v.strip()
+              return d
+          def fix(d): subprocess.run(['find', d, '-exec', 'touch', '-h', '-d', '@%d' % EPOCH, '{}', '+'], capture_output=True)
+          def rebuild(src, newver, blank=(), extra_awk=False, shells=False):
+              tmp = os.path.join(WORK, '.t'); shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
+              subprocess.run(['dpkg-deb', '-R', src, tmp], check=True)
+              c = os.path.join(tmp, 'DEBIAN', 'control'); lines = open(c).read().splitlines()
+              for i, l in enumerate(lines):
+                  if l.startswith('Version: '): lines[i] = 'Version: ' + newver
+                  elif l.startswith('Depends: ') and 'launchctl' not in l: lines[i] = l.replace('Depends: ', 'Depends: launchctl, ', 1)
+              if not any(l.startswith('Depends: ') for l in lines):
+                  lines.insert([i for i, l in enumerate(lines) if l.startswith('Description: ')][0], 'Depends: launchctl')
+              open(c, 'w').write('\n'.join(lines) + '\n')
+              for s in blank:
+                  f = os.path.join(tmp, 'DEBIAN', s)
+                  if os.path.exists(f): open(f, 'w').write('#!/bin/sh\nexit 0\n'); os.chmod(f, 0o755)
+              for s in os.listdir(os.path.join(tmp, 'DEBIAN')):
+                  if s in ('control', 'md5sums') or s in blank: continue
+                  f = os.path.join(tmp, 'DEBIAN', s)
+                  if not os.path.isfile(f): continue
+                  t = open(f, errors='replace').read()
+                  if '/bin/launchctl' in t and 'command -v /bin/launchctl' not in t:
+                      open(f, 'w').write(t.replace('\n', '\ncommand -v /bin/launchctl >/dev/null 2>&1 || exit 0\n', 1))
+              if shells:
+                  os.makedirs(os.path.join(tmp, 'etc'), exist_ok=True)
+                  open(os.path.join(tmp, 'etc', 'shells'), 'w').write('/bin/sh\n/bin/bash\n/bin/csh\n/bin/dash\n/bin/ksh\n/bin/zsh\n/usr/bin/dash\n/usr/bin/zsh\n/usr/bin/fish\n')
+              if extra_awk:
+                  os.makedirs(os.path.join(tmp, 'usr', 'bin'), exist_ok=True)
+                  if not os.path.exists(os.path.join(tmp, 'usr', 'bin', 'awk')): os.symlink('gawk', os.path.join(tmp, 'usr', 'bin', 'awk'))
+              d = ctl(c); out = '%s_%s_%s.deb' % (d['Package'], d['Version'], d['Architecture'])
+              subprocess.run(['bash', '-c', 'cd %s && find . -type f ! -path "./DEBIAN/*" -exec md5sum {} + > DEBIAN/md5sums' % tmp])
+              fix(tmp)
+              subprocess.run(['dpkg-deb', '--root-owner-group', '--build', '-Zgzip', tmp, out], check=True, capture_output=True)
+              shutil.rmtree(tmp)
+              return out
+          SAN = {'bash': ['postinst', 'prerm', 'postrm'], 'dash': ['postinst', 'prerm', 'postrm'], 'zsh': ['postinst', 'prerm', 'postrm'],
+                 'gawk': ['postinst'], 'less': ['postinst'], 'nano': ['postinst'], 'vim': ['postinst'], 'debianutils': ['postinst']}
+          for f in sorted(os.listdir(POOL)):
+              if not f.endswith('.deb'): continue
+              src = os.path.join(POOL, f); d = ctl(src); pkg = d['Package']
+              if pkg not in SAN: continue
+              ver = d['Version']
+              if ver.endswith('+rb1'): continue
+              out = rebuild(src, ver + '+rb1', blank=SAN[pkg], extra_awk=(pkg == 'gawk'), shells=(pkg == 'debianutils'))
+              if out != f: os.remove(src); shutil.move(out, os.path.join(POOL, out)); print('patched', pkg)
+          def meta(name, ver, depends, desc, longdesc):
+              tmp = os.path.join(WORK, '.m'); shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp + '/DEBIAN')
+              open(tmp + '/DEBIAN/control', 'w').write(
+                  "Package: %s\nVersion: %s\nArchitecture: iphoneos-arm64\nMaintainer: robloxdew <robloxdew@users.noreply.github.com>\n"
+                  "Section: System\nPriority: optional\nName: %s\nAuthor: robloxdew\nDepends: %s\nDescription: %s\n %s\n"
+                  % (name, ver, desc, depends, desc, longdesc))
+              fix(tmp); out = '%s_%s_iphoneos-arm64.deb' % (name, ver)
+              subprocess.run(['dpkg-deb', '--root-owner-group', '--build', '-Zgzip', tmp, out], check=True, capture_output=True)
+              shutil.rmtree(tmp); shutil.move(out, os.path.join(POOL, out))
+          meta('com.robloxdew.bootstrap', '1.0.0', ', '.join(BASE.split(',')), '基础命令行环境', '一键装好 apt/dpkg/curl 与常用命令行工具（rootless，装在 /var/jb）。本包不含文件，只做依赖聚合。')
+          meta('com.robloxdew.bootstrap-full', '1.0.0', ', '.join(FULL.split(',')), '完整命令行环境', '在 com.robloxdew.bootstrap 之上再加 zsh/sudo/openssh/git/vim/htop。')
+          recs2 = []
+          for f in sorted(os.listdir(POOL)):
+              if not f.endswith('.deb'): continue
+              p = os.path.join(POOL, f); raw = subprocess.run(['dpkg-deb', '-f', p], capture_output=True, text=True).stdout.strip()
+              b = open(p, 'rb').read()
+              recs2.append(raw + '\nFilename: pool/%s\nSize: %d\nMD5sum: %s\nSHA256: %s\n' % (f, len(b), hashlib.md5(b).hexdigest(), hashlib.sha256(b).hexdigest()))
+          open(os.path.join(WORK, 'Packages'), 'w').write('\n'.join(recs2))
+          with open(os.path.join(WORK, 'Packages.gz'), 'wb') as fh:
+              with gzip.GzipFile(filename='', mode='wb', fileobj=fh, mtime=EPOCH, compresslevel=9) as gz:
+                  gz.write(open(os.path.join(WORK, 'Packages'), 'rb').read())
+          pk = open(os.path.join(WORK, 'Packages.gz'), 'rb').read(); pp = open(os.path.join(WORK, 'Packages'), 'rb').read()
+          open(os.path.join(WORK, 'Release'), 'w').write(
+              "Origin: robloxdew\nLabel: robloxdew rootless base\nSuite: stable\nVersion: 1.0\nCodename: ios\n"
+              "Architectures: iphoneos-arm64\nComponents: main\n"
+              "Description: Procursus rootless 基础环境镜像（apt/dpkg/bash/curl…），架构 iphoneos-arm64\n"
+              "Date: %s\nMD5Sum:\n %s %d Packages.gz\n %s %d Packages\nSHA256:\n %s %d Packages.gz\n %s %d Packages\n"
+              % (time.strftime('%a, %d %b %Y %H:%M:%S UTC', time.gmtime(EPOCH)), hashlib.md5(pk).hexdigest(), len(pk), hashlib.md5(pp).hexdigest(), len(pp),
+                 hashlib.sha256(pk).hexdigest(), len(pk), hashlib.sha256(pp).hexdigest(), len(pp)))
+          print('ok', len(recs2), 'debs', sum(os.path.getsize(os.path.join(POOL, f)) for f in os.listdir(POOL)) // 1048576, 'MB')
+          PY
+          python3 ci_build.py
+      - name: publish into main:rootless/
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "robloxdew"
+          git config user.email "robloxdew@users.noreply.github.com"
+          rm -rf rootless
+          mkdir -p rootless
+          cp -a /tmp/rl/pool /tmp/rl/Packages /tmp/rl/Packages.gz /tmp/rl/Release rootless/
+          cat > rootless/README.md <<'MD'
+          # robloxdew rootless 源（iphoneos-arm64）
+          
+          Procursus rootless 基础环境镜像，给 iDroid 的 iOS 客体（rootless，装在 `/var/jb`）用。
+          与仓库根目录的 arm64e（RootHide）那套互不影响，也不可混装。
+          
+          ## 加源（Sileo / Irisin / Zebra → 软件源 → 添加）
+          
+          主用（国内加速）：
+          
+          ```
+          https://gh-proxy.com/https://raw.githubusercontent.com/robloxdew/stripe-apt/main/rootless/
+          ```
+          
+          备用：`https://robloxdew.github.io/stripe-apt/rootless/`
+          `https://raw.githubusercontent.com/robloxdew/stripe-apt/main/rootless/`
+          
+          ## 先装这一个
+          
+          - `com.robloxdew.bootstrap` — apt、dpkg、bash、dash、coreutils、curl、ca-certificates、launchctl…（约 22 MB）
+          - `com.robloxdew.bootstrap-full` — 再加 zsh、sudo、openssh-server、git、vim、htop、nano、make（约 45 MB）
+          
+          ## 说明
+          
+          - 架构字段是 `iphoneos-arm64`（rootless），设备侧 ABI 仍为 arm64e。
+          - 维护脚本里会 `fork()` 的（`add-shell`、`update-alternatives`、`uicache`、`launchctl`）已统一置空或加保护，版本号带 `+rb1`。
+          - 索引由 `.github/workflows/rootless-repo.yml` 每周自动重建，也可手动 Run workflow。
+          MD
+          git add -A rootless
+          git commit -m "rootless repo: $(date -u +%F)" -m "rebuilt from apt.procurs.us iphoneos-arm64" || echo "no changes"
+          git push origin HEAD:main
