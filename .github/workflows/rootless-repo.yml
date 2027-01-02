@@ -48,16 +48,34 @@ jobs:
               for pv in re.split(r',\s*', ds[0].get('Provides', '') or ''):
                   pv = pv.split('(')[0].strip()
                   if pv: prov.setdefault(pv, p)
+          # Filza is not in Procursus: TIGI Software ships its own iphoneos-arm64 (rootless) build. Read their
+          # index and take only the rootless records of names Procursus does not have, marking them with the
+          # repository they must be downloaded from.
+          TIGI = 'https://tigisoftware.com/cydia'
+          tigif = os.path.join(WORK, 'tigi.txt')
+          if not os.path.exists(tigif):
+              fetch(TIGI + '/Packages', tigif)
+          for blk in open(tigif, encoding='utf-8', errors='replace').read().split('\n\n'):
+              d = {}; k = None
+              for l in blk.splitlines():
+                  if l[:1] in ' \t' and k: d[k] += '\n' + l
+                  elif ':' in l:
+                      k, v = l.split(':', 1); d[k.strip()] = v.strip()
+              if d.get('Package') in recs or d.get('Architecture') != 'iphoneos-arm64': continue
+              d['_base'] = TIGI
+              recs[d['Package']] = [d]
           def pick(n): return recs.get(prov.get(n, n), [None])[0]
           BASE = "apt,dpkg,bash,dash,coreutils,debianutils,diffutils,findutils,grep,sed,gawk,gzip,tar,xz-utils,less,ncurses-bin,ca-certificates,curl,wget,profile.d,shell-cmds,system-cmds,file-cmds,libiosexec1,launchctl"
           FULL = BASE + ",zsh,sudo,openssh-server,nano,vim,htop,git,ncurses-term,unzip,zip,make"
+          # Filza plus what it recommends (the archive tools its own file manager shells out to).
+          EXTRA = "com.tigisoftware.filza,p7zip,unrar,xz-utils,zip,unzip,gzip"
           need = []; seen = set()
-          def add(n):
+          def add(n, recommends=False):
               d = pick(n)
               if d is None: return False
               if d['Package'] in seen: return True
               seen.add(d['Package']); need.append(d)
-              for fld in ('Pre-Depends', 'Depends'):
+              for fld in (('Pre-Depends', 'Depends', 'Recommends') if recommends else ('Pre-Depends', 'Depends')):
                   for dep in re.split(r',\s*', d.get(fld, '') or ''):
                       dep = dep.strip()
                       if not dep: continue
@@ -66,11 +84,12 @@ jobs:
                           add(a)
               return True
           for b in FULL.split(','): add(b)
+          for b in EXTRA.split(','): add(b, recommends=True)
           def dl(d):
               f = d['Filename'].split('/')[-1]; p = os.path.join(POOL, f)
               if os.path.exists(p) and os.path.getsize(p) == int(d.get('Size', 0)): return f
               tmp = p + '.part'
-              fetch(SRC + '/' + d['Filename'], tmp)
+              fetch(d.get('_base', SRC) + '/' + d['Filename'], tmp)
               got = hashlib.sha256(open(tmp, 'rb').read()).hexdigest()
               if d.get('SHA256') and got != d['SHA256']: raise SystemExit('sha mismatch ' + f)
               os.replace(tmp, p); return f
@@ -149,7 +168,9 @@ jobs:
               shutil.rmtree(tmp); shutil.move(out, os.path.join(POOL, out))
           placeholder('firmware', '16.0.0', 'firmware dependency placeholder')
           meta('com.robloxdew.bootstrap', '1.0.0', ', '.join(BASE.split(',')), '基础命令行环境', '一键装好 apt/dpkg/curl 与常用命令行工具（rootless，装在 /var/jb）。本包不含文件，只做依赖聚合。')
+
           meta('com.robloxdew.bootstrap-full', '1.0.0', ', '.join(FULL.split(',')), '完整命令行环境', '在 com.robloxdew.bootstrap 之上再加 zsh/sudo/openssh/git/vim/htop。')
+          meta('com.robloxdew.filza', '1.0.0', ', '.join(EXTRA.split(',')), 'Filza 文件管理器（正版）', '带回 zip/unzip/gzip/p7zip/unrar/xz 这些 Filza 自己会调用的解压工具；Filza 本体是 TIGI Software 的付费正版，装在 /var/jb。')
           def strays(p):
               out = []
               d = subprocess.run(['dpkg-deb', '-c', p], capture_output=True, text=True).stdout
@@ -157,8 +178,12 @@ jobs:
                   parts = line.split(None, 5)
                   if len(parts) < 6: continue
                   path = parts[5]
-                  if path in ('./', '/'): continue
-                  if not path.startswith('./var/jb') and not path.startswith('./var/'): out.append(path)
+                  if path in ('./', '/', '.', 'var'): continue
+                  # dpkg lists reasons' paths either as ./var/jb/x or as var/jb/x, depending on how the deb was
+                  # packed; both are inside the bootstrap, anything else is not.
+                  norm = path[2:] if path.startswith('./') else path
+                  if norm.startswith('var/jb') or norm == 'var' or norm.startswith('var/'): continue
+                  out.append(path)
               return out
           bad = {}
           for f in sorted(os.listdir(POOL)):
@@ -217,6 +242,7 @@ jobs:
           
           - `com.robloxdew.bootstrap` — apt、dpkg、bash、dash、coreutils、curl、ca-certificates、launchctl…（约 22 MB）
           - `com.robloxdew.bootstrap-full` — 再加 zsh、sudo、openssh-server、git、vim、htop、nano、make（约 45 MB）
+          - `com.robloxdew.filza` — Filza 文件管理器（TIGI 的 iphoneos-arm64 rootless 版，约 14 MB）+ zip/unzip/gzip/p7zip/unrar/xz-utils
           
           ## 说明
           
