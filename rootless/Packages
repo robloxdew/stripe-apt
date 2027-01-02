@@ -31,9 +31,9 @@ Homepage: http://www.gnu.org/software/bash/
 Description: the best shell ever written by Brian Fox
 Installed-Size: 4704
 Filename: pool/bash_5.2.21+rb2_iphoneos-arm64.deb
-Size: 801802
-MD5sum: d2017090bdf21b1ce535c95c0ea7fb06
-SHA256: d1df01d6cc663ea5c29d670b805f41b508732f7bb3026f59e397e0479348c3cf
+Size: 801812
+MD5sum: ba5539a6488fc4aeba53412ca92e8ecb
+SHA256: bf1a4fc5dc8d8a5565d17f8dd16c8c1c1056765c4e1ab0c27a91c0127bb0ba3a
 
 Package: ca-certificates
 Version: 20240604
@@ -98,6 +98,38 @@ Filename: pool/com.robloxdew.bootstrap_1.0.0_iphoneos-arm64.deb
 Size: 882
 MD5sum: 5ad45648973f54aa3c244f5a5f031929
 SHA256: e322056e08ca6ebd2a4f23e053547afb059e80ef8e01633c5fd8c4ea1ed18481
+
+Package: com.robloxdew.filza
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: robloxdew <robloxdew@users.noreply.github.com>
+Section: System
+Priority: optional
+Name: Filza 文件管理器（正版）
+Author: robloxdew
+Depends: com.tigisoftware.filza, p7zip, unrar, xz-utils, zip, unzip, gzip
+Description: Filza 文件管理器（正版）
+ 带回 zip/unzip/gzip/p7zip/unrar/xz 这些 Filza 自己会调用的解压工具；Filza 本体是 TIGI Software 的付费正版，装在 /var/jb。
+Filename: pool/com.robloxdew.filza_1.0.0_iphoneos-arm64.deb
+Size: 802
+MD5sum: be39d1fd112b7ec2180205c81a3553f6
+SHA256: 37347909b265642f5938be224cd27232b21aed68508289c05fb6578701ad11ae
+
+Package: com.tigisoftware.filza
+Name: Filza File Manager
+Recommends: zip, unzip, gzip, p7zip, unrar, xz-utils
+Conflicts: com.tigisoftware.filza64bit, com.tigisoftware.filza39
+Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 7+
+Maintainer: TIGI Software
+Author: TIGI Software
+Section: Utilities
+Architecture: iphoneos-arm64
+Version: 4.0.1-2
+Installed-Size: 34948
+Filename: pool/com.tigisoftware.filza_4.0.1-2_iphoneos-arm64.deb
+Size: 13930160
+MD5sum: 334436fb8aa3a8d8911f2c76afa9ef48
+SHA256: 0cefbaf52f293dca9a3068e4288e3e159e20d72b6d5047281608671944c08ad3
 
 Package: coreutils
 Version: 9.5
@@ -168,8 +200,8 @@ Description: POSIX-compliant shell
 Installed-Size: 188
 Filename: pool/dash_0.5.12+rb2_iphoneos-arm64.deb
 Size: 80132
-MD5sum: a8653437bda82f901e6b6e957a4d312d
-SHA256: 15298c1277179f9feb741f195c924d3a21337eacb7aee1aa231e2f3000ae6d68
+MD5sum: d3fdce65bbd1babdf5dc06d1f07ba719
+SHA256: 2546fb501d635989ed4bf64fc2b40ccd3a8bf78ab5a71b5383ff6b1adb0579b6
 
 Package: debianutils
 Version: 5.19+rb2
@@ -188,9 +220,9 @@ Description: Miscellaneous utilities specific to Debian
 Depends: launchctl, libiosexec1 (>= 1.3.1)
 Installed-Size: 352
 Filename: pool/debianutils_5.19+rb2_iphoneos-arm64.deb
-Size: 71446
-MD5sum: eacc7df563b531f1ae62215a4a1afa8e
-SHA256: a52ae6119e2cb4977f007894883e3812f93c1a25f773cd966febdfb7535e5817
+Size: 71450
+MD5sum: 6a073de9c45b8dd3e6ca9331e2a04cb1
+SHA256: 94e2b53c2f47dcbf73333be1d2d8680daf71b699bfe3b6627e714e00ac059140
 
 Package: diffutils
 Version: 3.10
@@ -293,9 +325,9 @@ Description: GNU awk, a pattern scanning and processing language
  extensions, and some GNU-specific extensions.
 Installed-Size: 3888
 Filename: pool/gawk_5.3.0+rb2_iphoneos-arm64.deb
-Size: 1130782
-MD5sum: da5d0213f6a052d1cbae0da4b8756f76
-SHA256: 5e4a2e14b8c2e45b89e264064e9a754c88181ef1b90c747211fdf51cdf4eb52a
+Size: 1130786
+MD5sum: 09edde6eac6b4e9cbd99294350d29888
+SHA256: a746e39bd9421d96551a6f27231f72439c4aef3c39468a322b4127d57029e9f3
 
 Package: git
 Version: 2.39.1
@@ -438,9 +470,9 @@ Priority: important
 Description: provides less information than more does
 Installed-Size: 536
 Filename: pool/less_643+rb2_iphoneos-arm64.deb
-Size: 168452
-MD5sum: ef03d3c9ac0bfc7d97c1ff8bfd593170
-SHA256: 1311659ce73a53e2874c7bf088704c143061fe7d73eaa2caeed7c75991cfa254
+Size: 168454
+MD5sum: d82811e312b71d5ad687e66f46466fce
+SHA256: 36ae31e0029723bb2ef4b517b1ce44fdead664f0b754880bcb12299da365e0c6
 
 Package: libapt-pkg6.0
 Priority: required
@@ -1263,9 +1295,9 @@ Description: Completely free, modern clone of Pico.
  - Full internationalization support
 Installed-Size: 2760
 Filename: pool/nano_7.2+rb2_iphoneos-arm64.deb
-Size: 1051302
-MD5sum: 6574dff0526cbf409a034ef44d68bbae
-SHA256: f037dd5178ea71431ffa15215d24dbc9098db9f8589d57abb8697000b98a5f5d
+Size: 1051304
+MD5sum: ef278075c5c7cb293a057e25f45409f2
+SHA256: 03d2fc83412dad78d471af0025fad4511c429633f773d05b41b29b6758fea177
 
 Package: ncurses-bin
 Version: 6.4
@@ -1346,6 +1378,34 @@ Filename: pool/openssh-sftp-server_9.7p1-1_iphoneos-arm64.deb
 Size: 40630
 MD5sum: 9d66c2025e9eeafbbc421d7f34b79157
 SHA256: d31534b270710381ddf5763f38458498c6bfe7308cbe09d1c45a1109d40dfb19
+
+Package: p7zip
+Version: 17.04
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Archiving
+Priority: optional
+Multi-Arch: foreign
+Description: 7z and 7za file archivers with high compression ratio
+ .
+ p7zip is the Unix command-line port of 7-Zip, a file archiver that handles the 7z format which features very high compression ratios.
+ .
+ p7zip provides utilities to pack and unpack 7z archives within a shell or using a GUI (such as Ark, File  Roller or Nautilus).
+ .
+ Installing p7zip-full allows File Roller to use the very efficient 7z compression format for packing and unpacking files and directories. Additionally, it provides the 7z and 7za commands.
+ .
+ List of supported formats:
+ . 
+  - Packing / unpacking: 7z, ZIP, GZIP, BZIP2, XZ and TAR
+  - Unpacking only: APM, ARJ, CAB, CHM, CPIO, CramFS, DEB, DMG, FAT,
+    HFS, ISO, LZH, LZMA, LZMA2, MBR, MSI, MSLZ, NSIS, NTFS, RPM, SquashFS, UDF,
+    VHD, WIM, XAR and Z.
+Depends: libiosexec1 (>= 1.2.2)
+Installed-Size: 9764
+Filename: pool/p7zip_17.04_iphoneos-arm64.deb
+Size: 2487332
+MD5sum: e39ab081aa39f203fca0ffb97f585118
+SHA256: ab3c26de7fc990f4df7ae4cb7c0bf7a09d4bfa1547ef20d02e84f8564e731974
 
 Package: procursus-keyring
 Version: 2020.05.09-4
@@ -1459,6 +1519,24 @@ Size: 769174
 MD5sum: 58ec928940a8629160d94ffc27a62022
 SHA256: ce696b90f2d4edc1740b987c93c9040d02b088f66b6e2955ac5bbb8417ad0202
 
+Package: unrar
+Version: 7.0.7
+Architecture: iphoneos-arm64
+Maintainer: Procursus Team <support@procurs.us>
+Section: Archiving
+Priority: optional
+Multi-Arch: foreign
+Homepage: http://www.rarlab.com/rar_add.htm
+Description: Unarchiver for .rar files (non-free version)
+ Unrar can extract files from .rar archives. If you want to create .rar
+ archives, install package rar.
+Depends: libiosexec1 (>= 1.3.1)
+Installed-Size: 464
+Filename: pool/unrar_7.0.7_iphoneos-arm64.deb
+Size: 171832
+MD5sum: d1b02350253b7f1d2afb07d59b9512ba
+SHA256: d1c9ab14c0fe593395d3145fc381bde71a6d56287ddc88d047a820c8ac8271f7
+
 Package: unzip
 Version: 6.0-28
 Architecture: iphoneos-arm64
@@ -1486,9 +1564,9 @@ Description: Vi IMproved - enhanced vi editor
  Many new features have been added: multi level undo, syntax highlighting, command line history, on-line help, filename completion, block operations, folding, Unicode support, etc.
 Installed-Size: 42884
 Filename: pool/vim_9.0.1000+rb2_iphoneos-arm64.deb
-Size: 13016220
-MD5sum: 581c0992824941668a07f99dba7540ee
-SHA256: 255a22ba5007b940dd2a424d04883f8a826b478c69ef86c10c152477c7172243
+Size: 13016376
+MD5sum: 3ac728bb13835210b227248568debf38
+SHA256: 5e7b76180a882da0c6a53a8dd812b9e0fc523a5a6914992e2eb1ba33607dce35
 
 Package: wget
 Maintainer: Procursus Team <support@procurs.us>
@@ -1588,6 +1666,6 @@ Priority: required
 Description: a shell with interactive features
 Installed-Size: 12052
 Filename: pool/zsh_5.9+rb2_iphoneos-arm64.deb
-Size: 2648058
-MD5sum: b703d1dff4fca95fede6d146cee52210
-SHA256: f88d7731955589fdae502e2f41a892454fdce8ee096370c0b79d2e4bfcb6926d
+Size: 2648126
+MD5sum: 929ec52372665e9106ddc65c8c261670
+SHA256: 9de90c071d75b4f6baa0f11fb2887e9bb273a78a2188b276b26927969dca5c74
