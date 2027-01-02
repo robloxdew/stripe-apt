@@ -106,12 +106,14 @@ jobs:
                   t = open(f, errors='replace').read()
                   if '/bin/launchctl' in t and 'command -v /bin/launchctl' not in t:
                       open(f, 'w').write(t.replace('\n', '\ncommand -v /bin/launchctl >/dev/null 2>&1 || exit 0\n', 1))
+              # Everything a rootless package ships has to stay inside the bootstrap (/var/jb), or
+              # Sileo refuses it with "Package path is outside the bootstrap".
               if shells:
-                  os.makedirs(os.path.join(tmp, 'etc'), exist_ok=True)
-                  open(os.path.join(tmp, 'etc', 'shells'), 'w').write('/bin/sh\n/bin/bash\n/bin/csh\n/bin/dash\n/bin/ksh\n/bin/zsh\n/usr/bin/dash\n/usr/bin/zsh\n/usr/bin/fish\n')
+                  jb = os.path.join(tmp, 'var', 'jb', 'etc'); os.makedirs(jb, exist_ok=True)
+                  open(os.path.join(jb, 'shells'), 'w').write('/bin/sh\n/bin/bash\n/bin/csh\n/bin/dash\n/bin/ksh\n/bin/zsh\n/usr/bin/dash\n/usr/bin/zsh\n/usr/bin/fish\n')
               if extra_awk:
-                  os.makedirs(os.path.join(tmp, 'usr', 'bin'), exist_ok=True)
-                  if not os.path.exists(os.path.join(tmp, 'usr', 'bin', 'awk')): os.symlink('gawk', os.path.join(tmp, 'usr', 'bin', 'awk'))
+                  jb = os.path.join(tmp, 'var', 'jb', 'usr', 'bin'); os.makedirs(jb, exist_ok=True)
+                  if not os.path.exists(os.path.join(jb, 'awk')): os.symlink('gawk', os.path.join(jb, 'awk'))
               d = ctl(c); out = '%s_%s_%s.deb' % (d['Package'], d['Version'], d['Architecture'])
               subprocess.run(['bash', '-c', 'cd %s && find . -type f ! -path "./DEBIAN/*" -exec md5sum {} + > DEBIAN/md5sums' % tmp])
               fix(tmp)
@@ -125,8 +127,8 @@ jobs:
               src = os.path.join(POOL, f); d = ctl(src); pkg = d['Package']
               if pkg not in SAN: continue
               ver = d['Version']
-              if ver.endswith('+rb1'): continue
-              out = rebuild(src, ver + '+rb1', blank=SAN[pkg], extra_awk=(pkg == 'gawk'), shells=(pkg == 'debianutils'))
+              if ver.endswith('+rb2'): continue
+              out = rebuild(src, ver + '+rb2', blank=SAN[pkg], extra_awk=(pkg == 'gawk'), shells=(pkg == 'debianutils'))
               if out != f: os.remove(src); shutil.move(out, os.path.join(POOL, out)); print('patched', pkg)
           def meta(name, ver, depends, desc, longdesc):
               tmp = os.path.join(WORK, '.m'); shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp + '/DEBIAN')
@@ -148,6 +150,22 @@ jobs:
           placeholder('firmware', '16.0.0', 'firmware dependency placeholder')
           meta('com.robloxdew.bootstrap', '1.0.0', ', '.join(BASE.split(',')), '基础命令行环境', '一键装好 apt/dpkg/curl 与常用命令行工具（rootless，装在 /var/jb）。本包不含文件，只做依赖聚合。')
           meta('com.robloxdew.bootstrap-full', '1.0.0', ', '.join(FULL.split(',')), '完整命令行环境', '在 com.robloxdew.bootstrap 之上再加 zsh/sudo/openssh/git/vim/htop。')
+          def strays(p):
+              out = []
+              d = subprocess.run(['dpkg-deb', '-c', p], capture_output=True, text=True).stdout
+              for line in d.splitlines():
+                  parts = line.split(None, 5)
+                  if len(parts) < 6: continue
+                  path = parts[5]
+                  if path in ('./', '/'): continue
+                  if not path.startswith('./var/jb') and not path.startswith('./var/'): out.append(path)
+              return out
+          bad = {}
+          for f in sorted(os.listdir(POOL)):
+              if not f.endswith('.deb'): continue
+              s2 = strays(os.path.join(POOL, f))
+              if s2: bad[f] = s2[:4]
+          if bad: raise SystemExit('outside the bootstrap (Sileo refuses these): %r' % bad)
           recs2 = []
           for f in sorted(os.listdir(POOL)):
               if not f.endswith('.deb'): continue
@@ -203,9 +221,10 @@ jobs:
           ## 说明
           
           - 架构字段是 `iphoneos-arm64`（rootless），设备侧 ABI 仍为 arm64e。
-          - 维护脚本里会 `fork()` 的（`add-shell`、`update-alternatives`、`uicache`、`launchctl`）已统一置空或加保护，版本号带 `+rb1`。
+          - 维护脚本里会 `fork()` 的（`add-shell`、`update-alternatives`、`uicache`、`launchctl`）已统一置空或加保护，版本号带 `+rb2`。
           - 索引由 `.github/workflows/rootless-repo.yml` 每周自动重建，也可手动 Run workflow。
           MD
           git add -A rootless
           git commit -m "rootless repo: $(date -u +%F)" -m "rebuilt from apt.procurs.us iphoneos-arm64" || echo "no changes"
           git push origin HEAD:main
+
