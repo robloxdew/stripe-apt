@@ -22,5 +22,5 @@ https://gh-proxy.com/https://raw.githubusercontent.com/robloxdew/stripe-apt/main
 ## 说明
 
 - 架构字段是 `iphoneos-arm64`（rootless），设备侧 ABI 仍为 arm64e。
-- 维护脚本里会 `fork()` 的（`add-shell`、`update-alternatives`、`uicache`、`launchctl`）已统一置空或加保护，版本号带 `+rb1`。
+- 维护脚本里会 `fork()` 的（`add-shell`、`update-alternatives`、`uicache`、`launchctl`）已统一置空或加保护，版本号带 `+rb2`。
 - 索引由 `.github/workflows/rootless-repo.yml` 每周自动重建，也可手动 Run workflow。
