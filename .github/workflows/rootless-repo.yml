@@ -218,6 +218,9 @@ jobs:
                  hashlib.sha256(pk).hexdigest(), len(pk), hashlib.sha256(pp).hexdigest(), len(pp)))
           print('ok', len(recs2), 'debs', sum(os.path.getsize(os.path.join(POOL, f)) for f in os.listdir(POOL)) // 1048576, 'MB')
           PY
+          # The debs kept in the repo (iAuth for iOS 18, ElleKit): the script indexes whatever is in its own
+          # extra/, and the build runs in /tmp/rl, so hand them over first.
+          if [ -d "$GITHUB_WORKSPACE/extra" ]; then cp -a "$GITHUB_WORKSPACE/extra" /tmp/rl/; fi
           python3 ci_build.py
       - name: publish into main:rootless/
         run: |
