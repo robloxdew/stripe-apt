@@ -115,6 +115,22 @@ Size: 802
 MD5sum: be39d1fd112b7ec2180205c81a3553f6
 SHA256: 37347909b265642f5938be224cd27232b21aed68508289c05fb6578701ad11ae
 
+Package: com.robloxdew.iauth
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: robloxdew <robloxdew@users.noreply.github.com>
+Section: System
+Priority: optional
+Name: iAuth（iOS 18 适配版）
+Author: robloxdew
+Depends: dev.idroid.ext.appleauth, ellekit
+Description: iAuth（iOS 18 适配版）
+ iDroid Apple Auth 0.9.0 的 iOS 18 重打包（对外最低系统版本从 26.0/27.0 降到 18.0）+ 它要的 ElleKit；装完在 iDroid 设置里打开插件注入并完全重启。
+Filename: pool/com.robloxdew.iauth_1.0.0_iphoneos-arm64.deb
+Size: 806
+MD5sum: 7fc0b86379638de035d6fbc10e2f0d28
+SHA256: 6c1ef5408db03c703d24a44e08f344c6fb4f3a6c159078ebd717dacb8405ad1f
+
 Package: com.tigisoftware.filza
 Name: Filza File Manager
 Recommends: zip, unzip, gzip, p7zip, unrar, xz-utils

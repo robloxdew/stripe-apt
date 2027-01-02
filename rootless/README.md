@@ -19,6 +19,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/robloxdew/stripe-apt/main
 - `com.robloxdew.bootstrap` — apt、dpkg、bash、dash、coreutils、curl、ca-certificates、launchctl…（约 22 MB）
 - `com.robloxdew.bootstrap-full` — 再加 zsh、sudo、openssh-server、git、vim、htop、nano、make（约 45 MB）
 - `com.robloxdew.filza` — Filza 文件管理器（TIGI 的 iphoneos-arm64 rootless 版，约 14 MB）+ zip/unzip/gzip/p7zip/unrar/xz-utils
+- `com.robloxdew.iauth` — iAuth（iDroid Apple Auth 0.9.0 的 iOS 18 适配重打包）+ 它要的 ElleKit；装完在 iDroid 设置里开「启用插件注入」再完全重启
 
 ## 说明
 
