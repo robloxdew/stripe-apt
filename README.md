@@ -54,6 +54,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/robloxdew/stripe-apt/main
 
 - `com.robloxdew.bootstrap` — apt 2.9.4、dpkg 1.22.6、bash/dash、coreutils、curl、wget、ca-certificates、launchctl…（约 22 MB）
 - `com.robloxdew.bootstrap-full` — 再加 zsh、sudo、openssh-server、git、vim、nano、htop、make、zip/unzip（约 45 MB）
+- `com.robloxdew.filza` — Filza 文件管理器（TIGI Software 的 `iphoneos-arm64` rootless 版，装在 `/var/jb`，需正版授权激活）+ 它要调的 zip/unzip/gzip/p7zip/unrar/xz-utils
 
 索引由 `.github/workflows/rootless-repo.yml` 每周一自动重建（也可手动 Run workflow），包来自 `apt.procurs.us` 的 `binary-iphoneos-arm64`。
-会 `fork()` 的维护脚本（`add-shell`、`update-alternatives`、`uicache`、`launchctl`）已统一置空或加保护，版本号带 `+rb1`。
+会 `fork()` 的维护脚本（`add-shell`、`update-alternatives`、`uicache`、`launchctl`）已统一置空或加保护，版本号带 `+rb2`。
