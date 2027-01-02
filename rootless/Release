@@ -6,10 +6,10 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: Procursus rootless 基础环境镜像（apt/dpkg/bash/curl…），架构 iphoneos-arm64
-Date: Tue, 14 Nov 2023 22:13:20 UTC
+Date: Sat, 02 Jan 2027 11:30:53 UTC
 MD5Sum:
- 851b9afbfd88e12218e31e2aaf5ba309 19277 Packages.gz
- 6b56f611f7c78177c870d93a3d0a73b9 59837 Packages
+ 8b07c0f11e905f7e467c2945caa0948c 19409 Packages.gz
+ 908820d0e776ca81e77268e3cf5c5504 60253 Packages
 SHA256:
- bb88c5b67b6d61529c777dcc5bc7a1e0a03248da8922b0ad2c76508d536c0ebe 19277 Packages.gz
- 20253c39aeecc64b731dc0037c0a3f83fb2ccd942100bd61f6fffe519aaf2481 59837 Packages
+ 223a5c8bd4d1bc1d177a7a6a65d8994a85b0f4e4126e7b186ecaa3f245352886 19409 Packages.gz
+ 1e1169a82a72fafeaa7f334cb951850558b54dc48e04bfa6a4a3a52e6f32b9c0 60253 Packages

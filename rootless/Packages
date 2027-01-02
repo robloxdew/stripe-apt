@@ -75,13 +75,13 @@ Section: System
 Priority: optional
 Name: 完整命令行环境
 Author: robloxdew
-Depends: apt, dpkg, bash, dash, coreutils, debianutils, diffutils, findutils, grep, sed, gawk, gzip, tar, xz-utils, less, ncurses-bin, ca-certificates, curl, wget, profile.d, shell-cmds, system-cmds, file-cmds, libiosexec1, launchctl, zsh, sudo, openssh-server, nano, vim, htop, git, ncurses-term, psmisc, unzip, zip, make
+Depends: apt, dpkg, bash, dash, coreutils, debianutils, diffutils, findutils, grep, sed, gawk, gzip, tar, xz-utils, less, ncurses-bin, ca-certificates, curl, wget, profile.d, shell-cmds, system-cmds, file-cmds, libiosexec1, launchctl, zsh, sudo, openssh-server, nano, vim, htop, git, ncurses-term, unzip, zip, make
 Description: 完整命令行环境
  在 com.robloxdew.bootstrap 之上再加 zsh/sudo/openssh/git/vim/htop。
 Filename: pool/com.robloxdew.bootstrap-full_1.0.0_iphoneos-arm64.deb
-Size: 864
-MD5sum: 76355a0414c75e715fd838abd8979aa3
-SHA256: 9c74b334fb95c0ef4d87935a163587edaf8c97a7c8bb090ef6c6fac7f2a0c4df
+Size: 858
+MD5sum: 47f9f146970a1756a6fd9d50be6a756b
+SHA256: 8c544472c69bc8f5d4049acdc08c9bdb61734b4741cd1922debfd12737bce069
 
 Package: com.robloxdew.bootstrap
 Version: 1.0.0
@@ -256,6 +256,19 @@ Filename: pool/findutils_4.9.0-1_iphoneos-arm64.deb
 Size: 412404
 MD5sum: 537455278b0b6af4eba61ad316b3448e
 SHA256: 8bf0dd02c5ae06730c639bd4c821e9b7375dbfec1330c701d4e98249ec8d4dd0
+
+Package: firmware
+Version: 16.0.0
+Architecture: iphoneos-arm64
+Maintainer: robloxdew <robloxdew@users.noreply.github.com>
+Section: System
+Priority: optional
+Description: firmware dependency placeholder
+ 占位包，不含文件，仅满足依赖。
+Filename: pool/firmware_16.0.0_iphoneos-arm64.deb
+Size: 646
+MD5sum: e73de65b8ee38c5a79b3968fafe2d579
+SHA256: b9fceb2d6bef521b6d4aa0cfeb5d4a8097b1d99e20ba89f4be5bdb2ef67bac75
 
 Package: gawk
 Version: 5.3.0+rb1
