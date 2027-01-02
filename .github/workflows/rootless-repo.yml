@@ -50,7 +50,7 @@ jobs:
                   if pv: prov.setdefault(pv, p)
           def pick(n): return recs.get(prov.get(n, n), [None])[0]
           BASE = "apt,dpkg,bash,dash,coreutils,debianutils,diffutils,findutils,grep,sed,gawk,gzip,tar,xz-utils,less,ncurses-bin,ca-certificates,curl,wget,profile.d,shell-cmds,system-cmds,file-cmds,libiosexec1,launchctl"
-          FULL = BASE + ",zsh,sudo,openssh-server,nano,vim,htop,git,ncurses-term,psmisc,unzip,zip,make"
+          FULL = BASE + ",zsh,sudo,openssh-server,nano,vim,htop,git,ncurses-term,unzip,zip,make"
           need = []; seen = set()
           def add(n):
               d = pick(n)
@@ -137,6 +137,15 @@ jobs:
               fix(tmp); out = '%s_%s_iphoneos-arm64.deb' % (name, ver)
               subprocess.run(['dpkg-deb', '--root-owner-group', '--build', '-Zgzip', tmp, out], check=True, capture_output=True)
               shutil.rmtree(tmp); shutil.move(out, os.path.join(POOL, out))
+          def placeholder(name, ver, desc):
+              tmp = os.path.join(WORK, '.f'); shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp + '/DEBIAN')
+              open(tmp + '/DEBIAN/control', 'w').write(
+                  'Package: %s\nVersion: %s\nArchitecture: iphoneos-arm64\nMaintainer: robloxdew <robloxdew@users.noreply.github.com>\n'
+                  'Section: System\nPriority: optional\nDescription: %s\n 占位包，不含文件，仅满足依赖。\n' % (name, ver, desc))
+              fix(tmp); out = '%s_%s_iphoneos-arm64.deb' % (name, ver)
+              subprocess.run(['dpkg-deb', '--root-owner-group', '--build', '-Zgzip', tmp, out], check=True, capture_output=True)
+              shutil.rmtree(tmp); shutil.move(out, os.path.join(POOL, out))
+          placeholder('firmware', '16.0.0', 'firmware dependency placeholder')
           meta('com.robloxdew.bootstrap', '1.0.0', ', '.join(BASE.split(',')), '基础命令行环境', '一键装好 apt/dpkg/curl 与常用命令行工具（rootless，装在 /var/jb）。本包不含文件，只做依赖聚合。')
           meta('com.robloxdew.bootstrap-full', '1.0.0', ', '.join(FULL.split(',')), '完整命令行环境', '在 com.robloxdew.bootstrap 之上再加 zsh/sudo/openssh/git/vim/htop。')
           recs2 = []
@@ -155,7 +164,7 @@ jobs:
               "Architectures: iphoneos-arm64\nComponents: main\n"
               "Description: Procursus rootless 基础环境镜像（apt/dpkg/bash/curl…），架构 iphoneos-arm64\n"
               "Date: %s\nMD5Sum:\n %s %d Packages.gz\n %s %d Packages\nSHA256:\n %s %d Packages.gz\n %s %d Packages\n"
-              % (time.strftime('%a, %d %b %Y %H:%M:%S UTC', time.gmtime(EPOCH)), hashlib.md5(pk).hexdigest(), len(pk), hashlib.md5(pp).hexdigest(), len(pp),
+              % (time.strftime('%a, %d %b %Y %H:%M:%S UTC', time.gmtime()), hashlib.md5(pk).hexdigest(), len(pk), hashlib.md5(pp).hexdigest(), len(pp),
                  hashlib.sha256(pk).hexdigest(), len(pk), hashlib.sha256(pp).hexdigest(), len(pp)))
           print('ok', len(recs2), 'debs', sum(os.path.getsize(os.path.join(POOL, f)) for f in os.listdir(POOL)) // 1048576, 'MB')
           PY
