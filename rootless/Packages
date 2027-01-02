@@ -240,6 +240,28 @@ Size: 71450
 MD5sum: 6a073de9c45b8dd3e6ca9331e2a04cb1
 SHA256: 94e2b53c2f47dcbf73333be1d2d8680daf71b699bfe3b6627e714e00ac059140
 
+Package: dev.idroid.ext.appleauth
+Name: iDroid Apple Auth
+Version: 0.9.0+ios18
+Architecture: iphoneos-arm64
+Depends: ellekit (>= 1.2)
+Maintainer: robloxdew <robloxdew@users.noreply.github.com>
+Author: weishu
+Section: System
+Homepage: https://github.com/tiann/iauth
+SileoDepiction: https://iauth.cc/depiction/dev.idroid.ext.appleauth.json
+Description: iDroid Apple Auth, repacked for iOS 18 guests. Standalone Apple Account, iCloud & App Store compatibility for iDroid.
+ Provides local Anisette/KBSYNC/SAP-200 daemon (idroid-anisetted), on-device
+ Absinthe/NAC daemon (idroid-nacd using Unicorn ARM64 + on-demand macOS 27
+ AppleAccount extraction, zero Apple binaries bundled), offline FairPlay IPA
+ decryption (idroid-fairplayd, opt-in with a user-imported .fpauth or iPhone
+ credential), iAuth authorization importer app, and AuthKit/iCloud/
+ Keychain/CDP/AMS compatibility hooks for iDroid.
+Filename: pool/dev.idroid.ext.appleauth_0.9.0+ios18_iphoneos-arm64.deb
+Size: 2504672
+MD5sum: 50472e97f46897011978a2f6e5c6c9da
+SHA256: 9408ee2e6ebd8d9754089fcd4473e2449ff418768039a51bcb91c93263dec22b
+
 Package: diffutils
 Version: 3.10
 Architecture: iphoneos-arm64
@@ -272,6 +294,24 @@ Filename: pool/dpkg_1.22.6_iphoneos-arm64.deb
 Size: 1238342
 MD5sum: 86d629c01d73b5a7f429005028f54a30
 SHA256: 525ec7efe4585ee21c7a056356f35b1b8c885cc1b7175a727514eb11d1ba16c8
+
+Package: ellekit
+Name: ElleKit
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Author: ElleKit Team
+Section: Tweak Injection
+Priority: optional
+Icon: https://ellekit.space/logos/logo.png
+Description: ElleKit tweak injection libraries and loader
+Filename: pool/ellekit.deb
+Size: 331444
+MD5sum: 08cc1616ce6387b573c7c9fd21ed5cf9
+SHA256: e21dc91bdc1be193dc915daecfff45256239b4fe583a36861e662ab1f43906dc
 
 Package: file-cmds
 Version: 430.100.5
