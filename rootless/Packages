@@ -284,6 +284,29 @@ Size: 2505030
 MD5sum: b5157462473b60c3fe038aa17ecf2337
 SHA256: a6f7f1ceae6ccbd88bdac4ede1fe098707f3da679ea249c718b510d2575bd8d7
 
+Package: dev.idroid.ext.appleauth
+Name: iDroid Apple Auth
+Version: 0.9.0+rb18.2
+Architecture: iphoneos-arm64
+Depends: ellekit (>= 1.2)
+Maintainer: robloxdew
+Author: weishu
+Section: System
+Homepage: https://github.com/tiann/iauth
+SileoDepiction: https://iauth.cc/depiction/dev.idroid.ext.appleauth.json
+Description: [robloxdew] rebuilt for iOS 18 guests (minos 18.0, no libc++20 from_chars)
+ Standalone Apple Account, iCloud & App Store compatibility for iDroid.
+ Provides local Anisette/KBSYNC/SAP-200 daemon (idroid-anisetted), on-device
+ Absinthe/NAC daemon (idroid-nacd using Unicorn ARM64 + on-demand macOS 27
+ AppleAccount extraction, zero Apple binaries bundled), offline FairPlay IPA
+ decryption (idroid-fairplayd, opt-in with a user-imported .fpauth or iPhone
+ credential), iAuth authorization importer app, and AuthKit/iCloud/
+ Keychain/CDP/AMS compatibility hooks for iDroid.
+Filename: pool/dev.idroid.ext.appleauth_0.9.0+rb18.2_iphoneos-arm64.deb
+Size: 2528436
+MD5sum: db083afde586e3194c7ca48f1570f612
+SHA256: 676ad4a76efc9184a802b327d2ac0c472e0a53370ce7e8ebbd407273bfaec813
+
 Package: diffutils
 Version: 3.10
 Architecture: iphoneos-arm64
